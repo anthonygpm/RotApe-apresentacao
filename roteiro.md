@@ -1,4 +1,4 @@
-# Roteiro de fala: RotApé (Equipe A)
+# Roteiro de fala: RotApé (Equipe RotApé)
 
 > **Rascunho para aprovação.** O tempo de cada bloco foi calculado a 140 palavras por minuto. Os campos em `[colchetes]` ainda precisam ser preenchidos. Falas marcadas com **[conferir na gravação]** só entram depois de alguém ouvir a entrevista.
 
@@ -33,9 +33,9 @@ Isso aconteceu aqui em Alagoas. Quem nos contou foi uma guia com vinte e três a
 Ninguém contou essas pessoas. Ninguém disse que a mata tinha limite.
 *Palavras-chave:* **300 pessoas · cachoeira · ninguém contou**
 
-**[Slide 3 · Equipe A]**
-Nós somos a Equipe A: Felipe, Fernando, Anthony, Pedro, Arthur e Anna. E viemos falar de Murici.
-*Palavras-chave:* **Equipe A · seis nomes · Murici**
+**[Slide 3 · Equipe RotApé]**
+Nós somos a equipe RotApé: Felipe, Fernando, Anthony, Pedro, Arthur e Anna. E viemos falar de Murici.
+*Palavras-chave:* **equipe RotApé · seis nomes · Murici**
 
 **[Slide 4 · Murici em números]**
 Murici tem IDHM de 0,527. É baixo.

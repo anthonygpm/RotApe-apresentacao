@@ -1,14 +1,14 @@
-/* RotApé, Equipe A: navegação dos slides, contagem animada e modo apresentador. */
+/* RotApé: navegação dos slides, contagem animada e modo apresentador. */
 (() => {
   'use strict';
 
   const SPEAKERS = [
-    { name: 'Felipe', topic: 'Abertura e problema', limit: 105 },
-    { name: 'Fernando', topic: 'Validação, dor e persona', limit: 105 },
-    { name: 'Anthony', topic: 'Solução e protótipo', limit: 120 },
-    { name: 'Pedro', topic: 'Diferenciais', limit: 60 },
-    { name: 'Arthur', topic: 'Modelo de negócio', limit: 75 },
-    { name: 'Anna', topic: 'Cidade inteligente, ODS 15 e fechamento', limit: 75 },
+    { name: 'Felipe', topic: 'Abertura e problema', section: 'O problema', limit: 105 },
+    { name: 'Fernando', topic: 'Validação, dor e persona', section: 'A escuta', limit: 105 },
+    { name: 'Anthony', topic: 'Solução e protótipo', section: 'O protótipo', limit: 120 },
+    { name: 'Pedro', topic: 'Diferenciais', section: 'Os diferenciais', limit: 60 },
+    { name: 'Arthur', topic: 'Modelo de negócio', section: 'O negócio', limit: 75 },
+    { name: 'Anna', topic: 'Cidade inteligente, ODS 15 e fechamento', section: 'O impacto', limit: 75 },
   ];
   const TOTAL_LIMIT = 600;
   const STEP_MS = 130;
@@ -37,7 +37,9 @@
     const logo = ownLogo.some((c) => s.classList.contains(c))
       ? ''
       : `<img class="chrome-logo" src="assets/logos/web/icone-${light ? 'positivo' : 'negativo'}.png" alt="">`;
-    chrome.innerHTML = `<span class="chrome-team">Equipe A</span><span class="chrome-right"><span class="chrome-num">${num}</span>${logo}</span>`;
+    const who = SPEAKERS.find((x) => x.name === s.dataset.speaker);
+    const section = support ? 'Perguntas' : (who && !s.classList.contains('s-cover') ? who.section : '');
+    chrome.innerHTML = `${section ? `<span class="chrome-team">${section}</span>` : '<span></span>'}<span class="chrome-right"><span class="chrome-num">${num}</span>${logo}</span>`;
     s.appendChild(chrome);
   });
 

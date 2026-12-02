@@ -306,6 +306,8 @@ html.js .slide.is-active [data-in][data-steps].is-dim { opacity: 0.32; }
 .team-name { font: 700 92px/1 var(--display); color: var(--ink); }
 .team-topic { font: 500 34px/1.2 var(--body); color: var(--green); }
 .s-team .team { row-gap: 64px; }
+.team-title { max-width: none; white-space: nowrap; }
+.title-logo { display: inline-block; height: 1.5em; width: auto; vertical-align: -0.36em; margin-left: 0.12em; }
 
 /* ---------- 4, 5 Split ---------- */
 .s-split { padding: 0; display: grid; grid-template-columns: 820px minmax(0, 1fr); }
