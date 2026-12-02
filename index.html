@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RotApé, Equipe A</title>
+<meta name="description" content="Apresentação final do RotApé, plataforma de gestão de trilhas da Equipe A no programa Discovery (UFAL e Edge Academy).">
+<link rel="preload" href="assets/fonts/outfit-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="deck-body">
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8"/><path d="M18 14.3c2.2.7 3.5 2.8 3.5 5.7"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2.8 4.5 5.6v6c0 4.6 3.1 8.3 7.5 9.6 4.4-1.3 7.5-5 7.5-9.6v-6z"/><path d="M12 8.5v6M9 11.5h6"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 15-14-.5 9.5-5.5 15-13 15"/><path d="M4 21c3-5 6-8 10-10"/></symbol>
+    <symbol id="i-cut" viewBox="0 0 24 24"><circle cx="6" cy="6.5" r="3"/><circle cx="6" cy="17.5" r="3"/><path d="M8.5 8.2 20 18M8.5 15.8 20 6"/></symbol>
+    <symbol id="i-offline" viewBox="0 0 24 24"><path d="M3 3l18 18"/><path d="M8.6 13.2a5 5 0 0 1 4.9-1.2"/><path d="M5 9.6a10 10 0 0 1 4-2.2M12 7a10 10 0 0 1 7 2.6"/><circle cx="12" cy="18" r="1"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3.5 20.5h17"/><path d="M6.5 17v-5M11 17V7M15.5 17v-8M20 17v-3"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><circle cx="5.5" cy="12" r="2.5"/><circle cx="18.5" cy="5.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/><path d="M7.8 10.9l8.4-4.2M7.8 13.1l8.4 4.2"/></symbol>
+    <symbol id="i-badge" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M9.2 9l2 2 3.6-3.8"/><path d="M8.5 14l-1.5 7 5-2.5 5 2.5-1.5-7"/></symbol>
+    <symbol id="i-aid" viewBox="0 0 24 24"><rect x="3.5" y="6.5" width="17" height="14" rx="2.5"/><path d="M9 6.5V4.5h6v2"/><path d="M12 10.5v6M9 13.5h6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.5s-7-6.4-7-12a7 7 0 0 1 14 0c0 5.6-7 12-7 12z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 9.5 5.5 4h13L20 9.5"/><path d="M4 9.5c0 1.6 1.3 2.8 2.7 2.8s2.6-1.2 2.6-2.8c0 1.6 1.2 2.8 2.7 2.8s2.7-1.2 2.7-2.8c0 1.6 1.2 2.8 2.6 2.8S20 11.1 20 9.5"/><path d="M5.5 12.3v8.2h13v-8.2"/><path d="M10 20.5v-4.5h4v4.5"/></symbol>
+    <symbol id="i-hiker" viewBox="0 0 24 24"><circle cx="13" cy="4.5" r="2"/><path d="M11.5 8.5 9 13l3 2.5-1 6"/><path d="M12 8.5l3 3.5 3 1"/><path d="M9 13l-2.5 8.5"/><path d="M19.5 9v12.5"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21.5v-18"/><path d="M5 4h12l-2.5 4 2.5 4H5"/></symbol>
+    <symbol id="i-ear" viewBox="0 0 24 24"><path d="M7 9a5 5 0 0 1 10 0c0 3-3 4-3 7a3 3 0 0 1-5.5 1.6"/><path d="M10 9.5a2 2 0 0 1 4 0c0 1.2-1 1.6-1.6 2.5"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3.5 12.5V4.5a1 1 0 0 1 1-1h8l8 8-9 9z"/><circle cx="8" cy="8" r="1.5"/></symbol>
+  </defs>
+</svg>
+
+<div class="progress" aria-hidden="true"><span class="progress-bar"></span></div>
+
+<main class="deck" aria-live="polite">
+<div class="stage" id="stage">
+
+<!-- ============ FELIPE ============ -->
+
+<section class="slide theme-dark s-cover" data-speaker="Felipe" data-title="Capa">
+  <div class="cover-panel">
+    <img class="cover-logo" data-in src="assets/logos/web/horizontal-negativa.png" alt="RotApé">
+    <p class="cover-line" data-in>Gestão de trilhas para quem gere e conserva.</p>
+    <p class="cover-meta" data-in>Equipe A, programa Discovery<br>UFAL e Edge Academy</p>
+  </div>
+  <figure class="cover-photo"><img src="assets/fotos/IMAGEM-06_APA-DE-MURICI.jpeg" alt="Cachoeira cercada de mata na APA de Murici"></figure>
+  <aside class="notes" data-keys="Respire|Olhe para a banca|Avance">
+    <p>A capa já está na tela quando a banca chamar. Respire, olhe para a banca e só então avance.</p>
+  </aside>
+</section>
+
+<section class="slide theme-photo s-hook" data-speaker="Felipe" data-title="300 pessoas">
+  <img class="bg" src="assets/fotos/IMAGEM-02_APA-DE-MURICI.jpeg" alt="">
+  <div class="shade shade-left"></div>
+  <div class="hook">
+    <p class="mega" data-in><span data-count="300">300</span></p>
+    <p class="mega-sub" data-in>pessoas numa cachoeira</p>
+    <p class="hook-line" data-in>em área de preservação, em Alagoas.</p>
+  </div>
+  <aside class="notes" data-keys="300 pessoas|cachoeira|ninguém contou">
+    <p>Trezentas pessoas. Numa cachoeira. Dentro de uma área de preservação.</p>
+    <p>Isso aconteceu aqui em Alagoas. Quem nos contou foi uma guia com vinte e três anos de trilha.</p>
+    <p>Ninguém contou essas pessoas. Ninguém disse que a mata tinha limite.</p>
+  </aside>
+</section>
+
+<section class="slide theme-light s-team" data-speaker="Felipe" data-title="Equipe A">
+  <h2 class="title" data-in>Nós somos a Equipe A</h2>
+  <ol class="team">
+    <li data-in><span class="team-name">Felipe</span><span class="team-topic">O problema</span></li>
+    <li data-in><span class="team-name">Fernando</span><span class="team-topic">A escuta</span></li>
+    <li data-in><span class="team-name">Anthony</span><span class="team-topic">O protótipo</span></li>
+    <li data-in><span class="team-name">Pedro</span><span class="team-topic">Os diferenciais</span></li>
+    <li data-in><span class="team-name">Arthur</span><span class="team-topic">O negócio</span></li>
+    <li data-in><span class="team-name">Anna</span><span class="team-topic">O impacto</span></li>
+  </ol>
+  <aside class="notes" data-keys="Equipe A|seis nomes|Murici">
+    <p>Nós somos a Equipe A: Felipe, Fernando, Anthony, Pedro, Arthur e Anna. E viemos falar de Murici.</p>
+  </aside>
+</section>
+
+<section class="slide theme-dark s-split" data-speaker="Felipe" data-title="Murici em números">
+  <figure class="split-photo"><img src="assets/fotos/fazenda_boa_sorte.jpg" alt="Morros de pasto e cana na Zona da Mata alagoana ao entardecer"></figure>
+  <div class="split-body">
+    <h2 class="title" data-in>Murici em números</h2>
+    <ul class="stats">
+      <li data-in><span class="stat-num"><span data-count="0.527" data-dec="3">0,527</span></span><span class="stat-label">de IDHM, considerado baixo</span></li>
+      <li data-in><span class="stat-num"><span data-count="4">4</span></span><span class="stat-label">antenas, todas na cidade</span></li>
+      <li data-in><span class="stat-word">Cana</span><span class="stat-label">a economia de sempre</span></li>
+    </ul>
+    <p class="source" data-in>IDHM: Atlas do Desenvolvimento Humano no Brasil, PNUD, 2010. Antenas: estações licenciadas, Anatel, 2026</p>
+  </div>
+  <aside class="notes" data-keys="0,527|cana|4 antenas|maior mata">
+    <p>Murici tem IDHM de 0,527. É baixo.</p>
+    <p>A economia sempre girou em torno da cana.</p>
+    <p>Murici tem só 4 antenas de celular, todas na cidade. Na mata, onde ficam as trilhas, o sinal não chega. E não existe acolhimento nem sinalização para quem visita.</p>
+    <p>Mas Murici guarda uma coisa rara: a maior área contínua de Mata Atlântica ao norte do Rio São Francisco.</p>
+  </aside>
+</section>
+
+<section class="slide theme-dark s-split s-split-rev" data-speaker="Felipe" data-title="A mata em risco">
+  <div class="split-body">
+    <h2 class="title" data-in>Uma mata rara, e cada vez menor</h2>
+    <ul class="stats">
+      <li data-in><span class="stat-num"><span data-count="24">24</span>%</span><span class="stat-label">resta da Mata Atlântica original</span></li>
+      <li data-in><span class="stat-num"><span data-count="34">34</span></span><span class="stat-label">aves ameaçadas na ESEC de Murici</span></li>
+    </ul>
+    <p class="source" data-in>INPE e Fundação SOS Mata Atlântica, Atlas dos Remanescentes Florestais 2024–2025 (2026). Livro “Unidades de Conservação de Alagoas”, citado por TNH1 (2017).</p>
+  </div>
+  <figure class="split-photo"><img src="assets/fotos/zona_da_mata.jpg" alt="Mata Atlântica em primeiro plano e morros desmatados ao fundo, na Zona da Mata alagoana"></figure>
+  <aside class="notes" data-keys="24%|34 aves|maior concentração">
+    <p>E essa mata é pouca.</p>
+    <p>Da Mata Atlântica original, restam só 24%.</p>
+    <p>Na Estação Ecológica de Murici, há registro de pelo menos 34 aves ameaçadas de extinção. Provavelmente a maior concentração do país.</p>
+  </aside>
+</section>
+
+<section class="slide theme-light s-chain" data-speaker="Felipe" data-title="Como a trilha se degrada">
+  <h2 class="title" data-in>Sem gestão, a trilha se degrada</h2>
+  <div class="chain">
+    <div class="chain-node" data-in><span class="chain-step">Visitação sem gestão</span></div>
+    <div class="chain-link" data-in>
+      <svg class="chain-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+    </div>
+    <div class="chain-node chain-node-warn" data-in><span class="chain-step">Pisoteio, erosão, lixo e área proibida</span></div>
+    <div class="chain-link" data-in>
+      <svg class="chain-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+    </div>
+    <div class="chain-node chain-node-alert" data-in><span class="chain-step">Trilha degradada e fechada pelo IBAMA</span></div>
+  </div>
+  <ul class="cuts">
+    <li class="cut cut-1" data-in><svg class="ico" aria-hidden="true"><use href="#i-cut"/></svg>Limite por turma</li>
+    <li class="cut cut-2" data-in><svg class="ico" aria-hidden="true"><use href="#i-cut"/></svg>Alerta a 200 m da ESEC</li>
+    <li class="cut cut-3" data-in><svg class="ico" aria-hidden="true"><use href="#i-cut"/></svg>Descanso da trilha</li>
+  </ul>
+  <p class="cuts-legend" data-in>Em amarelo, onde o RotApé corta.</p>
+  <p class="source" data-in>Impactos de pisoteio, compactação e erosão: ICMBio, Roteiro Metodológico para Manejo de Impactos da Visitação (2011).</p>
+  <aside class="notes" data-keys="sem gestão|pisoteio|IBAMA fecha|cortes">
+    <p>Então, onde entra o turismo?</p>
+    <p>O ecoturismo gera renda. Mas visitação sem gestão vira pisoteio, erosão e lixo. Vira gente entrando onde não pode.</p>
+    <p>A trilha se degrada, e o IBAMA pode fechar. Aí perde a mata e perde a renda.</p>
+    <p>Os cortes em amarelo mostram onde o RotApé quebra essa corrente. A gente volta neles já já.</p>
+  </aside>
+</section>
+
+<section class="slide theme-green s-question" data-speaker="Felipe" data-title="A pergunta">
+  <img class="q-mark" data-in src="assets/logos/web/icone-negativo.png" alt="">
+  <h2 class="question" data-in>Como atrair mais visitantes para uma trilha sem gerar degradação ambiental?</h2>
+  <aside class="notes" data-keys="pergunta|fomos a campo|Fernando">
+    <p>Por isso, a nossa pergunta é: como atrair mais visitantes para uma trilha sem gerar degradação ambiental?</p>
+    <p>Antes de responder, fomos a campo. Quem conta o que a gente ouviu é o Fernando.</p>
+  </aside>
+</section>
+
+<!-- ============ FERNANDO ============ -->
+
+<section class="slide theme-light s-heard" data-speaker="Fernando" data-title="Quem ouvimos">
+  <h2 class="title" data-in>Fomos a campo com o protótipo</h2>
+  <ul class="heard">
+    <li data-in><span class="heard-num"><span data-count="23">23</span> anos</span><span class="heard-who">Dona de agência</span><span class="heard-what">Rede de Trilhas em Alagoas</span></li>
+    <li data-in><span class="heard-num"><span data-count="6">6</span> de 7</span><span class="heard-who">Consultora do Sebrae</span><span class="heard-what">Regiões turísticas de Alagoas que planejou</span></li>
+    <li data-in><span class="heard-num">Desde <span data-count="1987" data-plain>1987</span></span><span class="heard-who">Guia e professor do SENAC</span><span class="heard-what">Ex-presidente nacional do sindicato dos guias</span></li>
+  </ul>
+  <aside class="notes" data-keys="protótipo na mão|agência|Sebrae|sindicato dos guias">
+    <p>Valeu, Felipe.</p>
+    <p>A gente levou o protótipo e ouviu três pessoas que conhecem o setor.</p>
+    <p>Uma dona de agência com vinte e três anos de trilha, que coordena o trecho alagoano da Rede Brasileira de Trilhas.</p>
+    <p>Uma consultora do Sebrae que planejou seis das sete regiões turísticas de Alagoas, incluindo Murici.</p>
+    <p>E um guia, professor do SENAC e ex-presidente do sindicato nacional dos guias.</p>
+  </aside>
+</section>
+
+<section class="slide theme-light s-persona" data-speaker="Fernando" data-title="Persona: agência de turismo">
+  <div class="persona-id" data-in>
+    <svg class="persona-ico" aria-hidden="true"><use href="#i-store"/></svg>
+    <h2 class="persona-name">Agência de turismo</h2>
+    <p class="persona-who">Vende pacote com transporte e almoço.</p>
+  </div>
+  <div class="persona-pains">
+    <div class="pain" data-in><span class="pain-label">Dor principal</span><span class="pain-text">Não sabe quanto cabe na trilha</span></div>
+    <div class="pain" data-in><span class="pain-label">No dia da trilha</span><span class="pain-text">Fecha turma sem segurança suficiente</span></div>
+    <blockquote class="evidence" data-in>
+      <p>“Ninguém padroniza nem fiscaliza as trilhas.”</p>
+      <cite>Dona de agência, 23 anos de trilha</cite>
+    </blockquote>
+  </div>
+  <aside class="notes" data-keys="agência|ninguém fiscaliza|quanto cabe|1 a cada 10">
+    <p>Dessas conversas saíram dois perfis de cliente.</p>
+    <p>O primeiro é a agência. Ela vende pacote: trilha, transporte e almoço.</p>
+    <p>A dor principal: ninguém padroniza nem fiscaliza a trilha. Então ela não sabe quanto cabe.</p>
+    <p>No dia a dia, a turma fecha no improviso, sem saber se tem segurança suficiente. E a regra é um profissional para cada dez visitantes.</p>
+  </aside>
+</section>
+
+<section class="slide theme-light s-persona" data-speaker="Fernando" data-title="Persona: guia autônomo">
+  <div class="persona-id" data-in>
+    <svg class="persona-ico" aria-hidden="true"><use href="#i-hiker"/></svg>
+    <h2 class="persona-name">Guia autônomo</h2>
+    <p class="persona-who">Sozinho, vive do boca a boca.</p>
+  </div>
+  <div class="persona-pains">
+    <div class="pain" data-in><span class="pain-label">Dor principal</span><span class="pain-text">Pouca vitrine e renda que oscila</span></div>
+    <div class="pain" data-in><span class="pain-label">No dia da trilha</span><span class="pain-text">Não conhece a saúde do grupo</span></div>
+    <blockquote class="evidence" data-in>
+      <p>“Quando chega o turismo, o dinheiro é pulverizado.”</p>
+      <cite>Ex-presidente nacional do sindicato dos guias de turismo</cite>
+    </blockquote>
+  </div>
+  <aside class="notes" data-keys="guia|boca a boca|saúde|sem sinal">
+    <p>O segundo é o guia autônomo. Ele trabalha sozinho e vive do boca a boca.</p>
+    <p>A dor principal: pouca visibilidade e renda que oscila.</p>
+    <p>No dia a dia, ele leva gente que não conhece, sem saber da saúde de ninguém. E sem sinal na mata fechada.</p>
+    <p>O ex-presidente do sindicato resumiu bem: o dinheiro do açúcar fica com vinte famílias. O do turismo se pulveriza entre muita gente.</p>
+  </aside>
+</section>
+
+<section class="slide theme-light s-visitor" data-speaker="Fernando" data-title="E o visitante?">
+  <h2 class="title" data-in>E quem caminha, o que diz?</h2>
+  <div class="visitor">
+    <p class="visitor-num" data-in><mark class="fill">[N]</mark><span class="visitor-unit">visitantes ouvidos</span></p>
+    <div class="visitor-find" data-in>
+      <span class="pain-label">Principal achado</span>
+      <p class="visitor-text"><mark class="fill">[principal achado]</mark></p>
+    </div>
+    <blockquote class="evidence" data-in>
+      <p><mark class="fill">“[frase curta de um visitante]”</mark></p>
+      <cite>Visitante ouvido pela equipe</cite>
+    </blockquote>
+  </div>
+  <aside class="notes" data-keys="visitante|[N]|[achado]|Anthony">
+    <p>Faltava ouvir quem caminha.</p>
+    <p>Conversamos com [N] visitantes. O principal achado foi [principal achado].</p>
+    <p>Um deles disse: [frase curta de um visitante].</p>
+    <p>Com tudo isso na mão, o Anthony mostra o que a gente construiu.</p>
+  </aside>
+</section>
+
+<!-- ============ ANTHONY ============ -->
+
+<section class="slide theme-green s-product" data-speaker="Anthony" data-title="O RotApé">
+  <div class="product-body">
+    <img class="product-logo" data-in src="assets/logos/web/empilhada-negativa.png" alt="RotApé">
+    <p class="product-line" data-in>Gestão de trilhas para quem gere e conserva.</p>
+    <ul class="chips" data-in>
+      <li>Agência de turismo</li>
+      <li>Guia autônomo</li>
+      <li class="chip-free">Visitante usa grátis</li>
+    </ul>
+  </div>
+  <div class="phones" data-in>
+    <figure class="phone"><img src="assets/prints/16-splash-rotape.png" alt="Tela de abertura do aplicativo RotApé"></figure>
+  </div>
+  <aside class="notes" data-keys="gestão|quem gere|visitante grátis">
+    <p>Obrigado, Fernando.</p>
+    <p>Esse é o RotApé: uma plataforma de gestão de trilhas, feita para quem gere e conserva.</p>
+    <p>O cliente é o gestor, que pode ser a agência ou o guia autônomo. O visitante usa de graça.</p>
+  </aside>
+</section>
+
+<section class="slide theme-light s-rules" data-speaker="Anthony" data-title="Quem pode ser guia">
+  <h2 class="title" data-in>Quem pode ser guia no RotApé</h2>
+  <ul class="rules">
+    <li data-in>
+      <svg class="rule-ico" aria-hidden="true"><use href="#i-badge"/></svg>
+      <span class="rule-head">Cadastur ativo</span>
+      <span class="rule-tag rule-tag-must">Obrigatório</span>
+      <span class="rule-text">Cadastro oficial do Ministério do Turismo</span>
+    </li>
+    <li data-in>
+      <svg class="rule-ico" aria-hidden="true"><use href="#i-aid"/></svg>
+      <span class="rule-head">Primeiros socorros</span>
+      <span class="rule-tag rule-tag-rec">Selo recomendado</span>
+      <span class="rule-text">Aparece no perfil do guia</span>
+    </li>
+    <li data-in>
+      <svg class="rule-ico" aria-hidden="true"><use href="#i-users"/></svg>
+      <span class="rule-head"><span data-count="1">1</span> a cada <span data-count="10">10</span></span>
+      <span class="rule-tag rule-tag-must">Toda turma</span>
+      <span class="rule-text">Profissional de segurança por visitantes</span>
+    </li>
+  </ul>
+  <p class="source" data-in>Cadastur obrigatório para guias de turismo: Lei 8.623/1993.</p>
+  <aside class="notes" data-keys="Cadastur obrigatório|selo de socorros|1 a cada 10">
+    <p>Qualquer um pode ser guia? Não.</p>
+    <p>Só entra quem tem Cadastur ativo, o cadastro oficial do Ministério do Turismo.</p>
+    <p>Primeiros socorros vira um selo no perfil, que todo mundo vê.</p>
+    <p>E toda turma segue a regra: um profissional de segurança para cada dez visitantes.</p>
+  </aside>
+</section>
+
+<section class="slide theme-green s-demo" data-speaker="Anthony" data-title="Dois painéis">
+  <div class="demo-body">
+    <h2 class="title" data-in>Um painel para cada gestor</h2>
+    <p class="demo-line" data-in>Trilha, capacidade e turmas com limite.</p>
+  </div>
+  <div class="phones">
+    <figure class="phone" data-in><img src="assets/prints/02-painel-agencia.png" alt="Painel da agência no RotApé"><figcaption>Agência</figcaption></figure>
+    <figure class="phone" data-in><img src="assets/prints/06-painel-guia-autonomo.png" alt="Painel do guia autônomo no RotApé"><figcaption>Guia autônomo</figcaption></figure>
+  </div>
+  <aside class="notes" data-keys="agência e guia|capacidade|limite">
+    <p>Aqui estão os dois painéis: o da agência e o do guia.</p>
+    <p>Os dois cadastram a trilha com a capacidade e abrem turmas com limite.</p>
+  </aside>
+</section>
+
+<section class="slide theme-light s-demo" data-speaker="Anthony" data-title="Calendário">
+  <div class="demo-body">
+    <h2 class="title" data-in>Turmas num calendário semanal</h2>
+    <ul class="callouts">
+      <li data-in><span class="callout-key">41/50</span>Lotação de cada turma</li>
+      <li data-in><span class="callout-key callout-key-word">Status</span>Em formação, pronta, confirmada, lotada</li>
+      <li data-in><span class="callout-key callout-key-alert" aria-hidden="true"></span>Falta profissional de segurança</li>
+    </ul>
+  </div>
+  <div class="phones">
+    <figure class="phone" data-in><img src="assets/prints/01-calendario-agencia.png" alt="Calendário semanal de turmas com lotação e status"></figure>
+  </div>
+  <aside class="notes" data-keys="calendário|41/50|bolinha vermelha">
+    <p>As turmas ficam num calendário semanal.</p>
+    <p>Cada bloco mostra a lotação, tipo quarenta e um de cinquenta, e o status.</p>
+    <p>E a bolinha vermelha avisa: falta segurança nessa turma.</p>
+  </aside>
+</section>
+
+<section class="slide theme-green s-demo" data-speaker="Anthony" data-title="Pacote e QR Code">
+  <div class="demo-body">
+    <h2 class="title" data-in>Pacote vendido, vaga garantida</h2>
+    <ul class="callouts">
+      <li data-in><span class="callout-key callout-key-word">Fora do app</span>Pago direto à agência</li>
+      <li data-in><span class="callout-key callout-key-word">QR ou link</span>Pelo WhatsApp, de uso único</li>
+    </ul>
+  </div>
+  <div class="phones">
+    <figure class="phone" data-in><img src="assets/prints/03-criar-pacote.png" alt="Tela de criação de pacote com trilha, transporte e almoço"><figcaption>Monta o pacote</figcaption></figure>
+    <figure class="phone" data-in><img src="assets/prints/05-liberar-acesso-qrcode.png" alt="Tela que libera o acesso do visitante por QR Code ou link"><figcaption>Libera a vaga</figcaption></figure>
+  </div>
+  <aside class="notes" data-keys="pacote|paga fora|QR ou WhatsApp">
+    <p>A agência também monta pacotes, com transporte e almoço.</p>
+    <p>O visitante paga direto a ela, fora do app.</p>
+    <p>E recebe um QR Code ou um link no WhatsApp, de uso único, que já o coloca na turma.</p>
+  </aside>
+</section>
+
+<section class="slide theme-light s-flow" data-speaker="Anthony" data-title="A aprovação libera o mapa">
+  <h2 class="title" data-in>A aprovação libera o mapa</h2>
+  <div class="flow">
+    <figure class="phone phone-sm" data-in><img src="assets/prints/08-aprovar-solicitacao.png" alt="Guia aprova a solicitação vendo a ficha de saúde e a lotação"><figcaption>O guia vê a ficha e aprova</figcaption></figure>
+    <svg class="flow-arrow" data-in aria-hidden="true"><use href="#i-arrow"/></svg>
+    <figure class="phone phone-sm" data-in><img src="assets/prints/10-visitante-mapa-bloqueado.png" alt="Mapa offline bloqueado até a aprovação do guia"><figcaption>Sem aprovação, mapa fechado</figcaption></figure>
+    <svg class="flow-arrow" data-in aria-hidden="true"><use href="#i-arrow"/></svg>
+    <figure class="phone phone-sm" data-in><img src="assets/prints/11-visitante-mapa-liberado.png" alt="Mapa offline liberado para o visitante aprovado"><figcaption>Aprovado: mapa offline, que expira</figcaption></figure>
+  </div>
+  <aside class="notes" data-keys="pede vaga|ficha de saúde|mapa liberado|expira">
+    <p>Com o guia autônomo, o visitante pede vaga.</p>
+    <p>O guia aprova vendo a ficha de saúde e a lotação da turma.</p>
+    <p>É essa aprovação que libera o mapa offline, [1 hora antes da turma / no dia da turma]. Depois da trilha, ele expira.</p>
+    <p>Ninguém entra na mata sozinho com o nosso mapa.</p>
+  </aside>
+</section>
+
+<section class="slide theme-green s-demo" data-speaker="Anthony" data-title="Relatório">
+  <div class="demo-body">
+    <h2 class="title" data-in>Dados para a trilha descansar</h2>
+    <ul class="callouts">
+      <li data-in><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg>Visitação por trilha</li>
+      <li data-in><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg>Lotação de cada fim de semana</li>
+      <li data-in><svg class="ico" aria-hidden="true"><use href="#i-leaf"/></svg>Quando a trilha precisa descansar</li>
+    </ul>
+  </div>
+  <div class="phones">
+    <figure class="phone" data-in><img src="assets/prints/12-relatorio-agencia.png" alt="Relatório de visitação da agência"></figure>
+  </div>
+  <aside class="notes" data-keys="relatório|descanso|quantos, quem, quando|Pedro">
+    <p>Por fim, o relatório mostra a visitação por trilha e quando ela precisa descansar.</p>
+    <p>Quem gere decide quantos entram, quem entra e quando a trilha para.</p>
+    <p>E por que isso é diferente do que já existe? O Pedro explica.</p>
+  </aside>
+</section>
+
+<!-- ============ PEDRO ============ -->
+
+<section class="slide theme-light s-others" data-speaker="Pedro" data-title="Feitos para quem pratica">
+  <h2 class="title" data-in>Não começamos do zero</h2>
+  <ul class="others">
+    <li data-in><span class="others-name">Strava, AllTrails e Wikiloc</span><span class="others-gap">Para quem pratica, não quem gere.</span></li>
+    <li data-in><span class="others-name">FareHarbor</span><span class="others-gap">Reservas sem mapa nem foco ambiental.</span></li>
+  </ul>
+  <aside class="notes" data-keys="não do zero|quem pratica|FareHarbor sem mapa">
+    <p>Valeu, Anthony. A gente não começou do zero.</p>
+    <p>Strava, AllTrails e Wikiloc são ótimos, mas foram feitos para quem pratica a trilha.</p>
+    <p>O FareHarbor gerencia o passeio, mas não tem mapa nem foco ambiental.</p>
+  </aside>
+</section>
+
+<section class="slide theme-green s-diff" data-speaker="Pedro" data-title="Só o RotApé faz">
+  <h2 class="title" data-in>Não é levar mais gente. É levar melhor.</h2>
+  <ul class="diffs">
+    <li data-in><svg class="diff-ico" aria-hidden="true"><use href="#i-users"/></svg><span class="diff-head">Capacidade por turma</span><span class="diff-text">Limite real em cada saída</span></li>
+    <li data-in><svg class="diff-ico" aria-hidden="true"><use href="#i-lock"/></svg><span class="diff-head">Mapa só com aprovação</span><span class="diff-text">Offline, e expira após a trilha</span></li>
+    <li data-in><svg class="diff-ico" aria-hidden="true"><use href="#i-shield"/></svg><span class="diff-head">Segurança na turma</span><span class="diff-text">Proporção 1:10 e ficha de saúde</span></li>
+    <li data-in><svg class="diff-ico" aria-hidden="true"><use href="#i-leaf"/></svg><span class="diff-head">Foco ambiental</span><span class="diff-text">Alerta da ESEC e descanso</span></li>
+  </ul>
+  <aside class="notes" data-keys="capacidade|mapa com aprovação|segurança|ESEC|levar melhor">
+    <p>O RotApé foi feito para quem gere. Quatro coisas que só ele junta:</p>
+    <p>capacidade por turma, com limite de verdade;</p>
+    <p>mapa que só abre com aprovação, funciona offline e expira;</p>
+    <p>segurança, com um profissional para cada dez e a ficha de saúde;</p>
+    <p>e foco ambiental: alerta a duzentos metros da ESEC e aviso de descanso da trilha.</p>
+    <p>Não é levar mais gente. É levar melhor. E quem paga por isso? O Arthur mostra.</p>
+  </aside>
+</section>
+
+<!-- ============ ARTHUR ============ -->
+
+<section class="slide theme-light s-model" data-speaker="Arthur" data-title="Quem paga, quem ganha">
+  <div class="model-head" data-in>
+    <p class="model-num"><span data-count="0">0</span>%</p>
+    <h2 class="title">de comissão</h2>
+  </div>
+  <ul class="model">
+    <li data-in><svg class="ico" aria-hidden="true"><use href="#i-hiker"/></svg><span class="model-who">Visitante</span><span class="model-what">Baixa de graça</span></li>
+    <li data-in><svg class="ico" aria-hidden="true"><use href="#i-store"/></svg><span class="model-who">Agência</span><span class="model-what">Assina e lucra sem comissão</span></li>
+    <li data-in><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span class="model-who">Guia autônomo</span><span class="model-what">Ganha vitrine e renda</span></li>
+  </ul>
+  <aside class="notes" data-keys="zero comissão|visitante grátis|assinatura">
+    <p>Obrigado, Pedro.</p>
+    <p>Essa foi a pergunta da consultora do Sebrae: quem paga, quem ganha e qual percentual?</p>
+    <p>A resposta: zero de comissão.</p>
+    <p>O visitante baixa de graça. A agência e o guia pagam uma assinatura mensal.</p>
+    <p>A agência lucra sem dividir a venda, e o guia ganha vitrine e renda.</p>
+  </aside>
+</section>
+
+<section class="slide theme-green s-plans" data-speaker="Arthur" data-title="Planos">
+  <h2 class="title" data-in>Assinatura mensal, sem comissão</h2>
+  <ul class="plans">
+    <li data-in><span class="plan-name">Guia autônomo</span><span class="plan-price"><span class="plan-cur">R$</span><span data-count="45">45</span></span><span class="plan-what">1 guia, sem pacotes</span></li>
+    <li data-in><span class="plan-name">Essencial</span><span class="plan-price"><span class="plan-cur">R$</span><span data-count="199">199</span></span><span class="plan-what">Até 5 guias e 5 trilhas</span></li>
+    <li data-in><span class="plan-name">Profissional</span><span class="plan-price"><span class="plan-cur">R$</span><span data-count="299">299</span></span><span class="plan-what">Até 10 guias e 10 trilhas</span></li>
+    <li data-in><span class="plan-name">Regional</span><span class="plan-price"><span class="plan-cur">R$</span><span data-count="599">599</span></span><span class="plan-what">Guias e trilhas ilimitados</span></li>
+  </ul>
+  <aside class="notes" data-keys="45|199|299|599">
+    <p>São quatro planos.</p>
+    <p>Guia autônomo, quarenta e cinco reais.</p>
+    <p>Essencial, cento e noventa e nove, para até cinco guias e cinco trilhas.</p>
+    <p>Profissional, duzentos e noventa e nove, para até dez.</p>
+    <p>E Regional, quinhentos e noventa e nove, sem limite.</p>
+  </aside>
+</section>
+
+<section class="slide theme-light s-margin" data-speaker="Arthur" data-title="Quanto sobra">
+  <h2 class="title" data-in>Quanto custa e quanto sobra</h2>
+  <ul class="scen">
+    <li data-in>
+      <span class="scen-name">Início: 10 empresas no Essencial</span>
+      <span class="scen-num"><span class="plan-cur">R$</span><span data-count="1682">1.682</span></span>
+      <span class="scen-unit">de saldo por mês</span>
+      <span class="scen-detail">Receita R$ 1.990, custos R$ 308</span>
+    </li>
+    <li data-in>
+      <span class="scen-name">Crescimento: 25 empresas no Profissional</span>
+      <span class="scen-num"><span class="plan-cur">R$</span><span data-count="6801">6.801</span></span>
+      <span class="scen-unit">de saldo por mês</span>
+      <span class="scen-detail">Receita R$ 7.475, custos R$ 674</span>
+    </li>
+  </ul>
+  <aside class="notes" data-keys="1.682|6.801|muda o cadastro|Anna">
+    <p>Na conta: com dez agências no Essencial, sobram mil seiscentos e oitenta e dois reais por mês.</p>
+    <p>Com vinte e cinco no Profissional, sobram seis mil e oitocentos.</p>
+    <p>E para crescer, muda o cadastro de trilhas, não a tecnologia: Murici, depois a Zona da Mata, depois outras regiões.</p>
+    <p>Para fechar, a Anna mostra o impacto.</p>
+  </aside>
+</section>
+
+<!-- ============ ANNA ============ -->
+
+<section class="slide theme-photo s-smart" data-speaker="Anna" data-title="Cidade inteligente">
+  <img class="bg" src="assets/fotos/IMAGEM-05_APA-DE-MURICI.jpeg" alt="">
+  <div class="shade shade-full"></div>
+  <div class="smart">
+    <h2 class="title" data-in>Cidade inteligente, sem sensor caro</h2>
+    <ul class="smart-list">
+      <li data-in><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg>Fluxo de visitantes vira dado</li>
+      <li data-in><svg class="ico" aria-hidden="true"><use href="#i-offline"/></svg>Funciona offline, mesmo sem 4G</li>
+      <li data-in><svg class="ico" aria-hidden="true"><use href="#i-link"/></svg>Gestores, guias e áreas protegidas conectados</li>
+    </ul>
+  </div>
+  <aside class="notes" data-keys="sem sensor|dado real|offline|conecta">
+    <p>Valeu, Arthur.</p>
+    <p>Para Murici, ser cidade inteligente não é pôr sensor caro na mata. É usar o celular que as pessoas já têm.</p>
+    <p>O fluxo de visitantes vira dado real. O app funciona offline, sem 4G. E liga gestores, guias e áreas protegidas.</p>
+  </aside>
+</section>
+
+<section class="slide theme-green s-ods" data-speaker="Anna" data-title="ODS 15">
+  <div class="ods-badge" data-in>
+    <span class="ods-num">15</span>
+    <span class="ods-name">Vida terrestre</span>
+  </div>
+  <ul class="metas">
+    <li data-in><span class="meta-id">15.1</span><span class="meta-text">Visitação fica fora da ESEC</span></li>
+    <li data-in><span class="meta-id">15.5</span><span class="meta-text">Limite de capacidade reduz a degradação</span></li>
+    <li data-in><span class="meta-id">15.9</span><span class="meta-text">Mata em pé vira renda organizada</span></li>
+  </ul>
+  <aside class="notes" data-keys="15.1 fora da ESEC|15.5 limite|15.9 renda">
+    <p>Isso bate direto na ODS 15, Vida Terrestre.</p>
+    <p>Meta 15.1: a visitação fica fora da ESEC.</p>
+    <p>Meta 15.5: o limite de capacidade reduz a degradação.</p>
+    <p>Meta 15.9: a mata em pé vira renda organizada.</p>
+  </aside>
+</section>
+
+<section class="slide theme-light s-next" data-speaker="Anna" data-title="Próximos passos">
+  <h2 class="title" data-in>Próximos passos</h2>
+  <ol class="steps">
+    <li data-in><span class="step-n">1</span><svg class="ico" aria-hidden="true"><use href="#i-flag"/></svg><span class="step-head">Piloto gratuito em Murici</span><span class="step-text">Com a Secretaria de Turismo</span></li>
+    <li data-in><span class="step-n">2</span><svg class="ico" aria-hidden="true"><use href="#i-ear"/></svg><span class="step-head">Ouvir mais visitantes</span><span class="step-text">Dentro do piloto, na trilha</span></li>
+    <li data-in><span class="step-n">3</span><svg class="ico" aria-hidden="true"><use href="#i-tag"/></svg><span class="step-head">Testar planos e preços</span><span class="step-text">Sebrae e cerca de 25 agências</span></li>
+  </ol>
+  <aside class="notes" data-keys="piloto em Murici|visitantes|Sebrae e agências">
+    <p>E o próximo passo já tem endereço: um piloto gratuito em Murici, com a Secretaria de Turismo.</p>
+    <p>Lá, a gente amplia a escuta com visitantes.</p>
+    <p>Depois, testa planos e preços com o Sebrae e com cerca de vinte e cinco agências.</p>
+  </aside>
+</section>
+
+<section class="slide theme-photo s-close" data-speaker="Anna" data-title="Fechamento">
+  <img class="bg" src="assets/fotos/IMAGEM-02_APA-DE-MURICI.jpeg" alt="">
+  <div class="shade shade-full shade-deep"></div>
+  <div class="close">
+    <p class="close-line" data-in>Cada trilha bem gerida, uma árvore em pé.</p>
+    <p class="close-thanks" data-in>Obrigado!</p>
+    <img class="close-logo" data-in src="assets/logos/web/empilhada-negativa.png" alt="RotApé">
+  </div>
+  <aside class="notes" data-keys="controle|sem sinal|árvore em pé">
+    <p>Voltando à pergunta: como atrair visitantes sem degradar?</p>
+    <p>Dando a quem conduz a trilha o controle que hoje não existe. Mesmo sem sinal.</p>
+    <p>Cada trilha bem gerida, uma árvore em pé.</p>
+    <p>Obrigado!</p>
+    <p>Depois do “obrigado”, a equipe fica de frente para a banca. Ninguém avança o slide.</p>
+  </aside>
+</section>
+
+<!-- ============ APOIO (fora do tempo) ============ -->
+
+<section class="slide theme-light s-support s-faq" data-support data-title="Apoio: quem ouvimos">
+  <h2 class="title" data-in>Quem ouvimos e o que é a RedeTrilhas</h2>
+  <dl class="faq">
+    <div data-in><dt>Dona de agência</dt><dd>Caminhos de Alagoas, 23 anos de atuação. Coordena o trecho alagoano da Rede de Trilhas.</dd></div>
+    <div data-in><dt>Consultora do Sebrae</dt><dd>Planejou 6 das 7 regiões turísticas de Alagoas, incluindo Murici. Abriu contato com cerca de 25 agências.</dd></div>
+    <div data-in><dt>Ex-presidente do sindicato dos guias</dt><dd>Guia de turismo, professor do SENAC há 17 anos e dono de agência de receptivo. No setor desde 1987.</dd></div>
+    <div data-in><dt>RedeTrilhas</dt><dd>Política pública do MMA, do MTur e do ICMBio, criada em 2018, que conecta trilhas de longo curso. <mark class="fill">[conferir: rede oficial ou associação civil]</mark></dd></div>
+  </dl>
+  <p class="source" data-in>Portaria Conjunta MMA, MTur e ICMBio nº 407, de 19/10/2018.</p>
+  <aside class="notes" data-keys="três entrevistas|RedeTrilhas 2018">
+    <p>São três: uma dona de agência com 23 anos de trilha, uma consultora do Sebrae que planejou 6 das 7 regiões turísticas de Alagoas e um guia e professor do SENAC que já presidiu o sindicato nacional dos guias de turismo.</p>
+    <p>A RedeTrilhas é uma política pública do Meio Ambiente, do Turismo e do ICMBio, de 2018, que liga trilhas de longo curso pelo país.</p>
+  </aside>
+</section>
+
+<section class="slide theme-light s-support s-gallery" data-support data-title="Apoio: como a turma sai do papel">
+  <div class="gallery-body">
+    <h2 class="title" data-in>Como a turma sai do papel</h2>
+    <p class="gallery-line" data-in>Em formação, pronta e confirmada: a turma só fecha com gente e segurança suficientes.</p>
+  </div>
+  <div class="phones">
+    <figure class="phone phone-sm" data-in><img src="assets/prints/a1-turmas.png" alt="Lista de turmas com o status de cada uma"></figure>
+    <figure class="phone phone-sm" data-in><img src="assets/prints/a2-detalhe-turma-consolidacao.png" alt="Detalhe da turma mostrando a consolidação"></figure>
+  </div>
+  <aside class="notes" data-keys="em formação|pronta|confirmada">
+    <p>A turma fica em formação até ter gente e segurança suficientes. Quando atinge o mínimo e tem um profissional para cada dez, ela fica pronta. O gestor confirma, e o visitante é avisado.</p>
+  </aside>
+</section>
+
+<section class="slide theme-light s-support s-gallery" data-support data-title="Apoio: segurança na trilha">
+  <div class="gallery-body">
+    <h2 class="title" data-in>Segurança na trilha</h2>
+    <p class="gallery-line" data-in>O app calcula 1 profissional para cada 10 visitantes e avisa quando falta alguém.</p>
+  </div>
+  <div class="phones">
+    <figure class="phone phone-xs" data-in><img src="assets/prints/b1-nova-visita-seguranca.png" alt="Cadastro de nova visita com cálculo de profissionais de segurança"></figure>
+    <figure class="phone phone-xs" data-in><img src="assets/prints/b2-turma-alerta-seguranca.png" alt="Turma com alerta de falta de segurança"></figure>
+    <figure class="phone phone-xs" data-in><img src="assets/prints/b3-turma-emergencia.png" alt="Tela de emergência da turma"></figure>
+  </div>
+  <aside class="notes" data-keys="Cadastur|selo|1 a cada 10|emergência">
+    <p>Só entra quem tem Cadastur ativo, que é obrigatório por lei para guia de turismo. Primeiros socorros é recomendado e aparece como selo no perfil. A regra de um profissional para cada dez vale para toda turma, e o app avisa quando falta alguém.</p>
+  </aside>
+</section>
+
+<section class="slide theme-light s-support s-gallery" data-support data-title="Apoio: saúde e LGPD">
+  <div class="gallery-body">
+    <h2 class="title" data-in>Ficha de saúde e LGPD</h2>
+    <ul class="callouts">
+      <li data-in><svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg>Só o guia da turma vê</li>
+      <li data-in><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg>O acesso termina após a trilha</li>
+    </ul>
+  </div>
+  <div class="phones">
+    <figure class="phone phone-sm" data-in><img src="assets/prints/c1-ficha-visitante.png" alt="Ficha de saúde do visitante"></figure>
+    <figure class="phone phone-sm" data-in><img src="assets/prints/c2-ficha-visitante-privacidade.png" alt="Aviso de privacidade da ficha do visitante"></figure>
+  </div>
+  <aside class="notes" data-keys="só o guia|acesso termina|o mínimo necessário">
+    <p>A ficha só aparece para o guia daquela turma, e o acesso termina depois da trilha. O visitante vê isso antes de preencher. Coletamos só o que serve para a segurança: condições, alergias, medicamentos, tipo sanguíneo e contato de emergência.</p>
+  </aside>
+</section>
+
+<section class="slide theme-light s-support s-gallery" data-support data-title="Apoio: área da ESEC">
+  <div class="gallery-body">
+    <h2 class="title" data-in>A ESEC de Murici</h2>
+    <ul class="mini-stats">
+      <li data-in><span class="mini-num"><span data-count="6116">6.116</span> ha</span><span class="mini-label">de proteção integral</span></li>
+      <li data-in><span class="mini-num"><span data-count="2001" data-plain>2001</span></span><span class="mini-label">ano de criação</span></li>
+      <li data-in><span class="mini-num"><span data-count="200">200</span> m</span><span class="mini-label">distância do alerta no GPS</span></li>
+    </ul>
+    <p class="source" data-in>Decreto de 28/05/2001. Lei 9.985/2000 (SNUC), art. 9º: visitação pública proibida, exceto educacional.</p>
+  </div>
+  <div class="phones">
+    <figure class="phone phone-sm" data-in><img src="assets/prints/d1-alerta-limite-esec.png" alt="Alerta de limite da ESEC a 200 metros"></figure>
+    <figure class="phone phone-sm" data-in><img src="assets/prints/d2-esec-restrita.png" alt="Aviso de área restrita da ESEC"></figure>
+  </div>
+  <aside class="notes" data-keys="2001|6 mil hectares|proteção integral|200 m">
+    <p>A Estação Ecológica de Murici foi criada em 2001 e tem cerca de 6 mil hectares. É de proteção integral: a lei proíbe visitação pública, só pesquisa e educação. Por isso o GPS avisa a 200 metros do limite e mostra as trilhas liberadas na APA e nas RPPNs.</p>
+  </aside>
+</section>
+
+<section class="slide theme-light s-support s-gallery" data-support data-title="Apoio: funcionamento offline">
+  <div class="gallery-body">
+    <h2 class="title" data-in>Funciona sem sinal</h2>
+    <p class="gallery-line" data-in>Baixa o mapa antes, navega offline e sincroniza quando o sinal volta.</p>
+  </div>
+  <div class="phones">
+    <figure class="phone phone-xs" data-in><img src="assets/prints/e1-download-mapa.png" alt="Download do mapa da trilha"></figure>
+    <figure class="phone phone-xs" data-in><img src="assets/prints/e2-navegacao-offline.png" alt="Navegação offline na trilha"></figure>
+    <figure class="phone phone-xs" data-in><img src="assets/prints/e3-sincronizacao.png" alt="Sincronização dos dados quando o sinal volta"></figure>
+  </div>
+  <aside class="notes" data-keys="baixa antes|offline|fila e sincroniza">
+    <p>O mapa é baixado antes, a navegação é offline, e o que acontece na trilha entra numa fila e sincroniza quando o sinal volta.</p>
+  </aside>
+</section>
+
+<section class="slide theme-dark s-support s-extra" data-support data-title="Apoio: mais dados de degradação">
+  <h2 class="title" data-in>Mais dados sobre a mata</h2>
+  <ul class="stats stats-row">
+    <li data-in><span class="stat-num"><span data-count="3">3</span></span><span class="stat-label">aves endêmicas do Nordeste provavelmente extintas</span></li>
+    <li data-in><span class="stat-num"><span data-count="1979" data-plain>1979</span></span><span class="stat-label">uma delas, o limpa-folha, foi descoberta em Murici</span></li>
+    <li data-in><span class="stat-num">~<span data-count="12">12</span>%</span><span class="stat-label">da floresta original resta ao norte do São Francisco</span></li>
+  </ul>
+  <p class="source" data-in>Pereira et al., Papéis Avulsos de Zoologia 54(14), 2014. Revista Pesquisa FAPESP, 2014. IBAMA e MMA, Áreas Importantes, citando Costa e Guerra (2012). Desmatamento no município de Murici: <mark class="fill">[DADO A CONFIRMAR]</mark></p>
+  <aside class="notes" data-keys="3 aves extintas|1979 em Murici|12%">
+    <p>Três aves endêmicas da Mata Atlântica do Nordeste estão provavelmente extintas, e uma delas foi descoberta em Murici, em 1979. Na região ao norte do São Francisco, resta cerca de 12% da floresta original. E o próprio ICMBio tem um roteiro para controlar os impactos da visitação, que são erosão, compactação do solo e lixo.</p>
+  </aside>
+</section>
+
+</div>
+</main>
+
+<noscript><p class="noscript">Sem JavaScript, os slides aparecem em sequência. Para navegar com o teclado, ative o JavaScript.</p></noscript>
+
+<script src="script.js"></script>
+</body>
+</html>
