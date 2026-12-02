@@ -24,7 +24,7 @@ Todos os arquivos usados ficam na pasta `assets/`: fontes, logos e fotos.
 
 No celular ou tablet, arraste para o lado para trocar de slide.
 
-Também dá para abrir direto num slide pelo endereço. `index.html#12` abre o slide 12, e `index.html#A1` a `#A7` abrem os slides de apoio.
+Também dá para abrir direto num slide pelo endereço. `index.html#12` abre o slide 12, e `index.html#A1` a `#A12` abrem os slides de apoio (A8 a A12 são o benchmark: Strava, AllTrails, Wikiloc e FareHarbor).
 
 ## Modo apresentador (tecla N)
 
@@ -50,7 +50,7 @@ O cronômetro começa na primeira troca de slide. Ele fica **amarelo** 15 segund
 | Arthur | Modelo de negócio | 1:15 |
 | Anna | Cidade inteligente, ODS 15 e fechamento | 1:15 |
 
-O limite total é 10 minutos. Os slides de apoio, de A1 a A7, vêm depois do "Obrigado" e são só para as perguntas. Eles ficam fora do tempo.
+O limite total é 10 minutos. Os slides de apoio, de A1 a A12, vêm depois do "Obrigado" e são só para as perguntas. Eles ficam fora do tempo.
 
 ## Arquivos
 
