@@ -294,3 +294,43 @@ Obrigado!
 
 **Por que a prefeitura ou a Secretaria usaria isso?**
 (Anna) Porque hoje ninguém sabe quantas pessoas entram em cada trilha. O RotApé entrega esse número sem custo de sensor, e o gestor pode compartilhar com a gestão pública. O piloto em Murici é gratuito justamente para provar isso.
+
+**Quais funcionalidades vocês pegaram dos concorrentes?**
+(Pedro) Estudamos quatro aplicativos e pegamos uma ideia de cada. Do Strava, o rastreio do percurso e as conquistas. Do AllTrails, a segurança na navegação. Do Wikiloc, os pontos de interesse e o mapa offline. Do FareHarbor, as reservas com controle de vagas e as métricas. Os três primeiros foram feitos para quem pratica a trilha; o FareHarbor gerencia o passeio, mas não tem mapa nem foco ambiental. O RotApé junta as duas coisas para quem gere a trilha.
+*Slide de apoio A8. Se pedirem para ver as telas, siga para A9 a A12.*
+
+**O que vocês pegaram do Strava?**
+(Pedro) O rastreio: o RotApé grava o percurso com distância, tempo e altitude, mesmo sem sinal. E as conquistas: no passaporte digital, o visitante ganha um carimbo por trilha visitada e medalhas como Primeira Trilha, Cachoeiras e Guardião. A diferença é que cruzamos GPS, horário e velocidade antes de confirmar a medalha, para garantir que a trilha foi feita a pé. E não tem ranking de velocidade, porque trilha em área de preservação não é competição.
+*Slide de apoio A9 (Strava ao lado de e2, f1 e f2).*
+
+**E do AllTrails?**
+(Pedro) A segurança na navegação: o app mostra onde você está e avisa quando sai da rota. No RotApé, além disso, o mapa avisa quando a área de risco está perto, e o GPS alerta a 200 metros do limite da ESEC, onde a visitação é proibida.
+*Slide de apoio A10 (AllTrails ao lado de e2 e d1).*
+
+**E do Wikiloc?**
+(Pedro) Os pontos de interesse e o mapa offline. No RotApé, o mapa marca o mirante e a área de risco, e é baixado antes da trilha, porque em Murici quase não tem sinal. A diferença: no Wikiloc qualquer pessoa baixa qualquer trilha. No RotApé, o mapa só abre depois que a turma é aprovada, e expira depois do passeio.
+*Slide de apoio A11 (Wikiloc ao lado de 11 e e1).*
+
+**E do FareHarbor?**
+(Pedro) A parte de gestão: reservas, controle de vagas e métricas. Só que o FareHarbor conta vaga como num passeio de barco: não tem mapa da trilha nem foco ambiental. No RotApé, a vaga respeita o limite da trilha e a proporção de um profissional para cada dez. E o relatório não mostra só quanto vendeu: avisa quando a trilha ficou acima de 80% da capacidade e precisa descansar.
+*Slide de apoio A12 (FareHarbor ao lado de 09 e 12).*
+
+**Como o app escala? Não fica caro levar para outras cidades?**
+(Pedro) Crescemos em três fases. Primeiro, seis meses grátis em Murici, com apoio da Secretaria de Turismo, parceiros escolhidos a dedo para não lotar o app de quem não tem a ver com trilha, tráfego pago e presença no Google. A partir do sétimo mês começamos a cobrar e abrimos para a Região dos Quilombos, que tem onze municípios, incluindo a Serra da Barriga. Depois, o resto da Zona da Mata. Escalar é barato porque quem opera alimenta o app: o guia ou a agência mapeia as próprias trilhas e cadastra os pontos de apoio, e o comércio local pede para entrar e passa por moderação.
+*Slide de apoio A13.*
+
+**Por que a agência pagaria, se pode anunciar no Instagram?**
+(Pedro ou Arthur) Essa foi a principal lição da conversa com o Alexandre, do SENAC: a agência compara a nossa mensalidade com o mesmo dinheiro em anúncio, e só paga se o app trouxer cliente. Por isso o piloto é grátis por seis meses, e o relatório mostra quantas pessoas viram, clicaram e reservaram pelo app. Quando começarmos a cobrar, a agência já vai ter seis meses de dados na mão. Visitante e comércio local não pagam, e não cobramos comissão: o visitante compra direto da agência.
+*Slide de apoio A14.*
+
+**Quanto custa construir esse app do zero?**
+(Pedro) Estimamos dois desenvolvedores plenos por seis meses, um para o app e outro para o servidor, mais design e testes em meio período. Pela mediana nacional de salário da Robert Half, dá cerca de 158 mil reais, umas 2.300 horas. Contratar uma empresa por hora, pelo valor de referência de um pregão público, sairia perto de 195 mil. O protótipo já pronto encurta a fase de design.
+*Slide de apoio A15. Detalhes em `estimativa-custos.md`.*
+
+**E quanto vocês gastam até começar a ganhar dinheiro?**
+(Pedro) Contratando a equipe, cerca de 220 mil reais em doze meses: seis meses construindo e seis de piloto grátis, pagando servidor, suporte, um desenvolvedor em meio período e 1.500 reais por mês de tráfego pago. Mas se o próprio grupo construir e der suporte, sem contratar ninguém, o gasto cai para 17 mil: os custos únicos, como a revisão jurídica da ficha de saúde, mais servidor e tráfego nos seis meses grátis.
+*Slide de apoio A16.*
+
+**Em quanto tempo isso se paga?**
+(Pedro) Depois do piloto, com 25 agências e 100 guias, entram quase 12 mil reais por mês. Contratando desenvolvedor e suporte, o custo mensal passa de 9 mil e o investimento leva uns oito anos para voltar. Com o grupo construindo e mantendo, só pagamos servidor, mapas e tráfego, pouco mais de 2 mil por mês, e os 17 mil voltam em uns dois meses. Por isso a proposta é o grupo construir, buscar fomento como o programa Centelha e ter a Secretaria de Turismo como parceira.
+*Slide de apoio A17. O número de guias é um exemplo: diga isso se perguntarem.*
