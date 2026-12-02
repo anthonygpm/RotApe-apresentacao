@@ -68,7 +68,6 @@ Antes de responder, fomos a campo. Quem conta o que a gente ouviu é o Fernando.
 ## 2 · Fernando: validação, dor e persona (~1:32)
 
 **[Slide 8 · Quem ouvimos]**
-Valeu, Felipe.
 A gente levou o protótipo e ouviu três pessoas que conhecem o setor.
 Uma dona de agência com vinte e três anos de trilha, que coordena o trecho alagoano da Rede Brasileira de Trilhas.
 Uma consultora do Sebrae que planejou seis das sete regiões turísticas de Alagoas, incluindo Murici.
@@ -101,7 +100,6 @@ Com tudo isso na mão, o Anthony mostra o que a gente construiu.
 ## 3 · Anthony: solução e protótipo (~1:54)
 
 **[Slide 12 · O RotApé]**
-Obrigado, Fernando.
 Esse é o RotApé: uma plataforma de gestão de trilhas, feita para quem gere e conserva.
 O cliente é o gestor, que pode ser a agência ou o guia autônomo. O visitante usa de graça.
 *Palavras-chave:* **gestão · quem gere · visitante grátis**
@@ -114,27 +112,27 @@ E toda turma segue a regra: um profissional de segurança para cada dez visitant
 *Palavras-chave:* **Cadastur obrigatório · selo de socorros · 1 a cada 10**
 
 **[Slide 14 · Dois painéis]**
-O gestor cadastra a trilha com a capacidade.
-(→) Ela entra no painel da agência, com turmas e limite.
-(→) E o guia autônomo tem o painel dele.
+O gestor cadastra a trilha com suas características.
+(→) Ela entra tanto no painel da agência, 
+(→) Quanto no painel do guia, com turmas e limite.
 *Palavras-chave:* **agência e guia · capacidade · limite**
 
 **[Slide 15 · Calendário]**
 As turmas ficam num calendário semanal.
-Cada bloco mostra a lotação, tipo quarenta e um de cinquenta, e o status.
-(→) Tocando na turma, a bolinha vermelha avisa: falta segurança.
+Cada bloco mostra a lotação e o status.
+(→) E uma bolinha vermelha na turma avisa: falta profissional de segurança.
 *Palavras-chave:* **calendário · 41/50 · bolinha vermelha**
 
 **[Slide 16 · Pacote e QR Code]**
-A agência também monta pacotes, com transporte e almoço.
+A diferença é que a agência também monta pacotes, com por exemplo, transporte e almoço.
 (→) O visitante paga direto a ela, fora do app.
 (→) E recebe um QR Code ou um link no WhatsApp, de uso único, que já o coloca na turma.
 *Palavras-chave:* **pacote · paga fora · QR ou WhatsApp**
 
 **[Slide 17 · Aprovação libera o mapa]**
-Com o guia autônomo, o visitante pede vaga, e o mapa fica fechado.
-O guia aprova vendo a ficha de saúde e a lotação.
-(→) É essa aprovação que libera o mapa offline, `[1 hora antes da turma / no dia da turma]`. Depois da trilha, ele expira.
+Com o guia autônomo, o visitante pede vaga dentro do próprio aplicativo.
+A solicitação é enviada e o guia aprova vendo a ficha de saúde e a lotação.
+(→) É essa aprovação que libera o mapa offline, mas apenas no dia da turma. Depois da trilha, ele expira.
 Ninguém entra na mata sozinho com o nosso mapa.
 *Palavras-chave:* **pede vaga · ficha de saúde · mapa liberado · expira**
 
@@ -142,7 +140,7 @@ Ninguém entra na mata sozinho com o nosso mapa.
 Por fim, o relatório mostra a visitação por trilha.
 (→) E avisa quando ela precisa descansar.
 Quem gere decide quantos entram, quem entra e quando a trilha para.
-E por que isso é diferente do que já existe? O Pedro explica.
+E por que isso é diferente do que já existe?
 *Palavras-chave:* **relatório · descanso · quantos, quem, quando · Pedro**
 
 ---
@@ -150,7 +148,7 @@ E por que isso é diferente do que já existe? O Pedro explica.
 ## 4 · Pedro: diferenciais (~0:54)
 
 **[Slide 19 · Feitos para quem pratica]**
-Valeu, Anthony. A gente não começou do zero.
+A gente não começou do zero.
 Strava, AllTrails e Wikiloc são ótimos, mas foram feitos para quem pratica a trilha.
 O FareHarbor gerencia o passeio, mas não tem mapa nem foco ambiental.
 *Palavras-chave:* **não do zero · quem pratica · FareHarbor sem mapa**
@@ -170,7 +168,6 @@ E quem paga por isso? O Arthur mostra.
 ## 5 · Arthur: modelo de negócio (~1:04)
 
 **[Slide 21 · Quem paga, quem ganha]**
-Obrigado, Pedro.
 Essa foi a pergunta da consultora do Sebrae: quem paga, quem ganha e qual percentual?
 A resposta: zero de comissão.
 O visitante baixa de graça. A agência e o guia pagam uma assinatura mensal.
@@ -197,7 +194,6 @@ Para fechar, a Anna mostra o impacto.
 ## 6 · Anna: cidade inteligente, ODS 15 e fechamento (~1:06)
 
 **[Slide 24 · Cidade inteligente]**
-Valeu, Arthur.
 Para Murici, ser cidade inteligente não é pôr sensor caro na mata. É usar o celular que as pessoas já têm.
 O fluxo de visitantes vira dado real. O app funciona offline, sem 4G. E liga gestores, guias e áreas protegidas.
 *Palavras-chave:* **sem sensor · dado real · offline · conecta**
