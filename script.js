@@ -93,11 +93,69 @@
     });
   }
 
+  /* ---------- Telas em sequência (slides 14 a 18) ---------- */
+  const TAP_MS = 420;
+  slides.forEach((s) => {
+    const steps = Array.from(s.querySelectorAll('[data-step]')).map((el) => +el.dataset.step);
+    s._max = steps.length ? Math.max(...steps) : 0;
+    s._step = 0;
+    s.querySelectorAll('.phone-seq').forEach((fig) => {
+      const scr = Array.from(fig.querySelectorAll('.scr'));
+      scr.forEach((im, i) => { if (scr[i + 1]) im.dataset.exit = scr[i + 1].dataset.enter || 'push'; });
+    });
+  });
+  function lastUpTo(list, k) {
+    let pick = null;
+    list.forEach((el) => { if (+el.dataset.step <= k) pick = el; });
+    return pick;
+  }
+  function applyStep(s, k, instant) {
+    s._step = k;
+    s.querySelectorAll('.phone-seq').forEach((fig) => {
+      fig.classList.toggle('is-instant', !!instant);
+      const scr = Array.from(fig.querySelectorAll('.scr'));
+      const cur = lastUpTo(scr, k);
+      scr.forEach((im) => {
+        im.classList.toggle('is-on', im === cur);
+        im.classList.toggle('is-past', !!cur && +im.dataset.step < +cur.dataset.step);
+      });
+      const caps = Array.from(fig.querySelectorAll('.cap'));
+      const cap = lastUpTo(caps, k);
+      caps.forEach((c) => c.classList.toggle('is-on', c === cap));
+      if (instant) { void fig.offsetWidth; fig.classList.remove('is-instant'); }
+    });
+    s.querySelectorAll('[data-steps]').forEach((el) => {
+      el.classList.toggle('is-dim', !el.dataset.steps.split(' ').includes(String(k)));
+    });
+    renderPresenter();
+  }
+  function stepTo(s, k) {
+    clearTimeout(s._tapWait);
+    const taps = s.querySelectorAll('.tap[data-step="' + k + '"]');
+    s._step = k;
+    if (!taps.length || reduced.matches) { applyStep(s, k); return; }
+    taps.forEach((t) => { t.classList.remove('is-tapping'); void t.offsetWidth; t.classList.add('is-tapping'); });
+    s._tapWait = setTimeout(() => applyStep(s, k), TAP_MS);
+    renderPresenter();
+  }
+  function next() {
+    const s = slides[idx];
+    if (s && s._step < s._max) { if (!T.started) startTimer(); stepTo(s, s._step + 1); }
+    else userGo(idx + 1);
+  }
+  function prev() {
+    const s = slides[idx];
+    if (s && s._step > 0) { clearTimeout(s._tapWait); applyStep(s, s._step - 1); }
+    else userGo(idx - 1);
+  }
+
   /* ---------- Navegação ---------- */
   function go(n) {
     n = Math.max(0, Math.min(slides.length - 1, n));
     if (n === idx) return;
     if (idx >= 0) settleCounts(slides[idx]);
+    const back = n === idx - 1;
+    if (slides[n]._max) { clearTimeout(slides[n]._tapWait); applyStep(slides[n], back ? slides[n]._max : 0, true); }
     idx = n;
     slides.forEach((s, i) => {
       s.classList.toggle('is-active', i === n);
@@ -130,9 +188,9 @@
     const k = e.key;
     if (e.target && e.target.closest && e.target.closest('button') && (k === ' ' || k === 'Enter')) return;
     if (k === 'ArrowRight' || k === 'ArrowDown' || k === 'PageDown' || k === 'Enter' || (k === ' ' && !e.shiftKey)) {
-      e.preventDefault(); userGo(idx + 1);
+      e.preventDefault(); next();
     } else if (k === 'ArrowLeft' || k === 'ArrowUp' || k === 'PageUp' || k === 'Backspace' || (k === ' ' && e.shiftKey)) {
-      e.preventDefault(); userGo(idx - 1);
+      e.preventDefault(); prev();
     } else if (k === 'Home') {
       e.preventDefault(); go(0);
     } else if (k === 'End') {
@@ -152,7 +210,7 @@
   document.addEventListener('touchend', (e) => {
     if (touchX === null) return;
     const dx = e.changedTouches[0].clientX - touchX;
-    if (Math.abs(dx) > 50) userGo(idx + (dx < 0 ? 1 : -1));
+    if (Math.abs(dx) > 50) { if (dx < 0) next(); else prev(); }
     touchX = null;
   });
 
@@ -260,7 +318,8 @@
     $('pr-speaker').textContent = sp || 'Perguntas da banca';
     $('pr-topic').textContent = info ? info.topic : 'Slides de apoio, fora do tempo';
     const label = s.hasAttribute('data-support') ? 'Apoio ' + s.dataset.label : 'Slide ' + (idx + 1) + ' de ' + mainCount;
-    $('pr-slide').textContent = label + ': ' + (s.dataset.title || '');
+    const screens = s._max ? ' · tela ' + (s._step + 1) + ' de ' + (s._max + 1) : '';
+    $('pr-slide').textContent = label + ': ' + (s.dataset.title || '') + screens;
 
     const notes = s.querySelector('.notes');
     const keys = notes && notes.dataset.keys ? notes.dataset.keys.split('|') : [];
