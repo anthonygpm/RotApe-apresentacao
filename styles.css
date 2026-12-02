@@ -411,6 +411,25 @@ html.js .slide.is-active [data-in][data-steps].is-dim { opacity: 0.32; }
 .chips .chip-free { background: var(--yellow); border-color: var(--yellow); color: var(--ink); }
 .s-product .phone { --ph: 840px; }
 
+/* Slide 12: splash do app, com o nome escrito à mão */
+.phone-seq .splash-screen { background: var(--cream); }
+.splash-svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; stroke: none; }
+.splash-svg .sp-status { font: 600 26px var(--body); fill: var(--ink); }
+.sp-word { fill: none; stroke: var(--green); stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; }
+.splash-svg .sp-tag { font: 400 29px var(--body); fill: var(--ink); }
+.splash-svg .sp-tap { font: 400 25px var(--body); fill: var(--ink); }
+html.js .sp-stroke { stroke-dasharray: 1 1; stroke-dashoffset: 1; }
+html.js .sp-icon { opacity: 0; transform: translateY(24px) scale(0.7); transform-origin: 408px 772px; transform-box: view-box; }
+html.js .sp-tag, html.js .sp-tap { opacity: 0; }
+html.js .slide.is-active .sp-stroke { animation: sp-draw var(--t) var(--d) cubic-bezier(0.45, 0, 0.4, 1) forwards; }
+html.js .slide.is-active .sp-icon { animation: sp-pop 0.7s 0.6s var(--ease) forwards; }
+html.js .slide.is-active .sp-tag { animation: sp-fade 0.6s 4.45s var(--ease) forwards; }
+html.js .slide.is-active .sp-tap { animation: sp-fade 0.6s 5s var(--ease) forwards, sp-breathe 2.2s 5.6s ease-in-out infinite; }
+@keyframes sp-draw { to { stroke-dashoffset: 0; } }
+@keyframes sp-pop { 0% { opacity: 0; transform: translateY(24px) scale(0.7); } 70% { opacity: 1; transform: translateY(-4px) scale(1.03); } 100% { opacity: 1; transform: none; } }
+@keyframes sp-fade { to { opacity: 1; } }
+@keyframes sp-breathe { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+
 /* ---------- 13 Rules ---------- */
 .rules { margin-top: 72px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; }
 .rules li { display: flex; flex-direction: column; gap: 20px; border-top: 8px solid var(--green); padding-top: 40px; }
@@ -589,7 +608,7 @@ html.js .slide.is-active [data-in][data-steps].is-dim { opacity: 0.32; }
 .phases { margin-top: 20px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; counter-reset: none; }
 .phases li { display: flex; flex-direction: column; gap: 14px; background: var(--olive); border-radius: 26px; padding: 30px 32px; position: relative; }
 .phases li:first-child { background: var(--green); color: var(--cream); }
-.phase-when { font: 700 21px/1 var(--body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--coral-deep); }
+.phase-when { font: 700 23px/1.1 var(--body); color: var(--coral-deep); }
 .phases li:first-child .phase-when { color: var(--yellow); }
 .phase-head { font: 700 38px/1.08 var(--display); color: var(--green); }
 .phases li:first-child .phase-head { color: var(--cream); }
@@ -606,7 +625,7 @@ html.js .slide.is-active [data-in][data-steps].is-dim { opacity: 0.32; }
 .biz-rules .ico { width: 40px; height: 40px; flex: none; color: var(--green); margin-top: 2px; }
 .biz-rules b { color: var(--green); }
 .biz-plans, .cost-table { width: 100%; border-collapse: collapse; font: 400 24px/1.3 var(--body); }
-.biz-plans th, .cost-table th { text-align: left; font: 700 20px/1 var(--body); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted-light); padding: 0 16px 14px 0; border-bottom: 3px solid var(--green); }
+.biz-plans th, .cost-table th { text-align: left; font: 700 22px/1.1 var(--body); color: var(--muted-light); padding: 0 16px 14px 0; border-bottom: 3px solid var(--green); }
 .biz-plans td, .cost-table td { padding: 16px 16px 16px 0; border-bottom: 2px solid var(--line-light); vertical-align: top; }
 .biz-plans td:first-child { font: 700 26px/1.2 var(--display); color: var(--green); white-space: nowrap; }
 .biz-plans td:nth-child(2) { font-weight: 700; white-space: nowrap; }
@@ -664,6 +683,7 @@ html.js .slide.is-active [data-in][data-steps].is-dim { opacity: 0.32; }
   html.js .slide [data-in], html.js .slide.is-active [data-in] { opacity: 1; transform: none; transition: none; }
   .phone-seq .scr, .phone-seq .cap { transition: none; }
   .tap.is-tapping, .tap-swipe.is-tapping { animation: none; }
+  html.js .sp-stroke, html.js .sp-icon, html.js .sp-tag, html.js .sp-tap, html.js .slide.is-active .sp-stroke, html.js .slide.is-active .sp-icon, html.js .slide.is-active .sp-tag, html.js .slide.is-active .sp-tap { animation: none; opacity: 1; transform: none; stroke-dashoffset: 0; }
 }
 
 /* ---------- Presenter window ---------- */
