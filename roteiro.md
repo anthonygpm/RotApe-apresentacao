@@ -5,6 +5,7 @@
 **Como usar este roteiro**
 - Não decore frase por frase. Decore as **palavras em negrito** de cada slide. Elas também aparecem nas notas do modo apresentador (tecla `N`).
 - Se der branco, olhe só para as palavras-chave e conte a ideia com as suas palavras.
+- **(→)** marca a hora de apertar a seta. Nos slides 14 a 18, cada seta troca a tela do celular, com um toque animado no botão. A apresentação só vai para o próximo slide depois da última tela. O modo apresentador mostra "tela 2 de 3".
 - A última frase de cada bloco chama o próximo pelo nome. Enquanto fala essa frase, já entregue o microfone.
 
 | # | Quem | Slides | Palavras | Tempo estimado | Limite |
@@ -113,31 +114,33 @@ E toda turma segue a regra: um profissional de segurança para cada dez visitant
 *Palavras-chave:* **Cadastur obrigatório · selo de socorros · 1 a cada 10**
 
 **[Slide 14 · Dois painéis]**
-Aqui estão os dois painéis: o da agência e o do guia.
-Os dois cadastram a trilha com a capacidade e abrem turmas com limite.
+O gestor cadastra a trilha com a capacidade.
+(→) Ela entra no painel da agência, com turmas e limite.
+(→) E o guia autônomo tem o painel dele.
 *Palavras-chave:* **agência e guia · capacidade · limite**
 
 **[Slide 15 · Calendário]**
 As turmas ficam num calendário semanal.
 Cada bloco mostra a lotação, tipo quarenta e um de cinquenta, e o status.
-E a bolinha vermelha avisa: falta segurança nessa turma.
+(→) Tocando na turma, a bolinha vermelha avisa: falta segurança.
 *Palavras-chave:* **calendário · 41/50 · bolinha vermelha**
 
 **[Slide 16 · Pacote e QR Code]**
 A agência também monta pacotes, com transporte e almoço.
-O visitante paga direto a ela, fora do app.
-E recebe um QR Code ou um link no WhatsApp, de uso único, que já o coloca na turma.
+(→) O visitante paga direto a ela, fora do app.
+(→) E recebe um QR Code ou um link no WhatsApp, de uso único, que já o coloca na turma.
 *Palavras-chave:* **pacote · paga fora · QR ou WhatsApp**
 
 **[Slide 17 · Aprovação libera o mapa]**
-Com o guia autônomo, o visitante pede vaga.
-O guia aprova vendo a ficha de saúde e a lotação da turma.
-É essa aprovação que libera o mapa offline, `[1 hora antes da turma / no dia da turma]`. Depois da trilha, ele expira.
+Com o guia autônomo, o visitante pede vaga, e o mapa fica fechado.
+O guia aprova vendo a ficha de saúde e a lotação.
+(→) É essa aprovação que libera o mapa offline, `[1 hora antes da turma / no dia da turma]`. Depois da trilha, ele expira.
 Ninguém entra na mata sozinho com o nosso mapa.
 *Palavras-chave:* **pede vaga · ficha de saúde · mapa liberado · expira**
 
 **[Slide 18 · Relatório]**
-Por fim, o relatório mostra a visitação por trilha e quando ela precisa descansar.
+Por fim, o relatório mostra a visitação por trilha.
+(→) E avisa quando ela precisa descansar.
 Quem gere decide quantos entram, quem entra e quando a trilha para.
 E por que isso é diferente do que já existe? O Pedro explica.
 *Palavras-chave:* **relatório · descanso · quantos, quem, quando · Pedro**

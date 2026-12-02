@@ -30,6 +30,9 @@
   --ink-shadow: rgba(28, 33, 30, 0.5);
   --coral-deep: #b4463a;
   --coral-25: rgba(218, 98, 81, 0.25);
+  --tap-fill: rgba(235, 198, 102, 0.75);
+  --tap-ring: rgba(218, 98, 81, 0.95);
+  --tap-core: rgba(28, 33, 30, 0.3);
 
   --display: "Outfit", "Segoe UI", system-ui, sans-serif;
   --body: "Inter", "Segoe UI", system-ui, sans-serif;
@@ -204,6 +207,74 @@ mark.fill {
 .phone-xs { --ph: 600px; }
 .theme-light .phone figcaption { color: var(--green); }
 
+/* Sequências de telas: o celular avança de tela a cada clique (slides 14 a 18) */
+.phone-seq .screen {
+  position: relative;
+  height: var(--ph);
+  aspect-ratio: 780 / 1688;
+  border: 12px solid var(--bezel);
+  border-radius: 62px;
+  overflow: hidden;
+  background: var(--bezel);
+  box-shadow: 0 42px 80px -24px var(--shadow), 0 0 0 2px var(--cream-08);
+  isolation: isolate;
+}
+.phone-seq .scr {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  border: 0; border-radius: 0; box-shadow: none;
+  transform: translateX(100%);
+  opacity: 1;
+  transition: transform 0.6s var(--ease), opacity 0.45s var(--ease);
+  will-change: transform, opacity;
+}
+.phone-seq .scr.is-on { transform: none; opacity: 1; }
+.phone-seq .scr[data-enter="sheet"]:not(.is-on) { transform: translateY(100%); }
+html.js .phone-seq .scr[data-enter="scroll"]:not(.is-on) { transform: translateY(27%); opacity: 0; }
+html.js .phone-seq .scr[data-enter="fade"]:not(.is-on) { transform: scale(1.04); opacity: 0; }
+html.js .phone-seq .scr[data-enter="unlock"]:not(.is-on) { transform: scale(0.94); opacity: 0; }
+.phone-seq .scr.is-past { transform: translateX(-30%); opacity: 0; }
+.phone-seq .scr.is-past[data-exit="sheet"] { transform: none; opacity: 1; }
+.phone-seq .scr.is-past[data-exit="scroll"] { transform: translateY(-27%); opacity: 0; }
+.phone-seq .scr.is-past[data-exit="fade"],
+.phone-seq .scr.is-past[data-exit="unlock"] { transform: none; opacity: 0; }
+.phone-seq.is-instant .scr { transition: none; }
+
+.tap {
+  position: absolute; z-index: 5;
+  left: var(--x); top: var(--y);
+  width: 96px; height: 96px; margin: -48px 0 0 -48px;
+  border-radius: 50%;
+  background: var(--tap-fill);
+  box-shadow: 0 0 0 5px var(--tap-ring), inset 0 0 0 18px var(--tap-core);
+  transform: scale(0.6);
+  pointer-events: none;
+}
+html.js .tap { opacity: 0; }
+html:not(.js) .tap, html:not(.js) .phone-seq .cap:not(.is-on) { display: none; }
+.tap.is-tapping { animation: tap-press 0.75s var(--ease) forwards; }
+.tap-swipe.is-tapping { animation: tap-swipe 0.8s var(--ease) forwards; }
+@keyframes tap-press {
+  0% { opacity: 0; transform: scale(1.3); }
+  35% { opacity: 1; transform: scale(0.85); }
+  60% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(1.6); }
+}
+@keyframes tap-swipe {
+  0% { opacity: 0; transform: translateY(0) scale(0.9); }
+  20% { opacity: 1; transform: translateY(0) scale(0.9); }
+  85% { opacity: 1; transform: translateY(-220px) scale(0.9); }
+  100% { opacity: 0; transform: translateY(-260px) scale(0.9); }
+}
+
+.phone-seq figcaption { display: grid; justify-items: center; }
+.phone-seq .cap { grid-area: 1 / 1; transition: opacity 0.4s var(--ease), transform 0.4s var(--ease); }
+html.js .phone-seq .cap { opacity: 0; transform: translateY(10px); }
+html.js .phone-seq .cap.is-on { opacity: 1; transform: none; }
+.phone-seq.is-instant .cap { transition: none; }
+
+html.js .slide.is-active [data-in][data-steps].is-dim { opacity: 0.32; }
+
 /* title + content slides sit on the optical centre, not glued to the top */
 .s-team, .s-heard, .s-rules, .s-others, .s-diff, .s-model, .s-plans, .s-margin, .s-next, .s-visitor, .s-faq, .s-extra {
   display: flex; flex-direction: column; justify-content: center;
@@ -370,6 +441,10 @@ mark.fill {
 .s-flow .flow { margin-top: 44px; display: flex; align-items: flex-start; justify-content: center; gap: 36px; }
 .flow-arrow { width: 84px; height: 84px; margin-top: 270px; color: var(--green); stroke-width: 2.2; }
 .s-flow .phone figcaption { max-width: 320px; }
+.s-flow .flow { gap: 64px; }
+.s-flow .phone-seq { --ph: 640px; }
+.s-flow .phone-seq figcaption { max-width: 360px; }
+.s-flow .flow-arrow { margin-top: 280px; }
 
 /* ---------- 19 Others ---------- */
 .others { margin-top: 96px; display: flex; flex-direction: column; gap: 28px; max-width: 1500px; }
@@ -475,7 +550,6 @@ mark.fill {
 .mini-label { font: 500 28px/1.2 var(--body); }
 
 /* ---------- Apoio: benchmark ---------- */
-.bench-kicker { font: 700 24px/1 var(--body); letter-spacing: 0.12em; text-transform: uppercase; color: var(--coral-deep); }
 .s-bench-intro { display: flex; flex-direction: column; gap: 22px; padding-top: 88px; }
 .bench-grid { margin-top: 32px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }
 .bench-grid li { display: flex; flex-direction: column; gap: 18px; background: var(--olive); border-radius: 26px; padding: 34px 32px; }
@@ -494,7 +568,7 @@ mark.fill {
 .bench-shot { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 12px; }
 .bench-shot img { height: var(--bh); width: auto; border-radius: 22px; box-shadow: 0 30px 60px -26px var(--shadow), 0 0 0 2px var(--line-light); }
 .bench-shot.is-rotape img { border: 10px solid var(--bezel); border-radius: 34px; background: var(--bezel); box-shadow: 0 30px 60px -26px var(--shadow); }
-.bench-shot.is-desktop img { height: auto; width: 470px; border-radius: 12px; background: #fff; }
+.bench-shot.is-desktop img { height: auto; width: 470px; border-radius: 12px; background: var(--cream); }
 .bench-shot figcaption { font: 700 21px/1 var(--display); padding: 8px 16px; border-radius: 999px; background: var(--line-light); color: var(--green); }
 .bench-shot.is-rotape figcaption { background: var(--green); color: var(--cream); }
 .bench-note { font: 500 25px/1.35 var(--body); text-align: center; max-width: 620px; color: var(--ink); }
@@ -513,6 +587,8 @@ mark.fill {
 @media (prefers-reduced-motion: reduce) {
   html.js .slide, html.js .slide.is-active, html.js .slide.is-before, .progress-bar { transition: none; transform: none; }
   html.js .slide [data-in], html.js .slide.is-active [data-in] { opacity: 1; transform: none; transition: none; }
+  .phone-seq .scr, .phone-seq .cap { transition: none; }
+  .tap.is-tapping, .tap-swipe.is-tapping { animation: none; }
 }
 
 /* ---------- Presenter window ---------- */

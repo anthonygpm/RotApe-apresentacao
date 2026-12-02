@@ -298,12 +298,20 @@
     <p class="demo-line" data-in>Trilha, capacidade e turmas com limite.</p>
   </div>
   <div class="phones">
-    <figure class="phone" data-in><img src="assets/prints/02-painel-agencia.png" alt="Painel da agência no RotApé"><figcaption>Agência</figcaption></figure>
-    <figure class="phone" data-in><img src="assets/prints/06-painel-guia-autonomo.png" alt="Painel do guia autônomo no RotApé"><figcaption>Guia autônomo</figcaption></figure>
+    <figure class="phone phone-seq" data-in>
+      <div class="screen">
+        <img class="scr is-on" data-step="0" src="assets/prints/07-cadastrar-trilha.png" alt="Cadastro de trilha com unidade de conservação e capacidade">
+        <img class="scr" data-step="1" data-enter="push" src="assets/prints/02-painel-agencia.png" alt="Painel da agência no RotApé">
+        <img class="scr" data-step="2" data-enter="fade" src="assets/prints/06-painel-guia-autonomo.png" alt="Painel do guia autônomo no RotApé">
+        <span class="tap" data-step="1" style="--x: 50%; --y: 94.5%" aria-hidden="true"></span>
+      </div>
+      <figcaption><span class="cap is-on" data-step="0">Cadastra a trilha</span><span class="cap" data-step="1">Painel da agência</span><span class="cap" data-step="2">Painel do guia autônomo</span></figcaption>
+    </figure>
   </div>
   <aside class="notes" data-keys="agência e guia|capacidade|limite">
-    <p>Aqui estão os dois painéis: o da agência e o do guia.</p>
-    <p>Os dois cadastram a trilha com a capacidade e abrem turmas com limite.</p>
+    <p>O gestor cadastra a trilha com a capacidade.</p>
+    <p>(→) Ela entra no painel da agência, com turmas e limite.</p>
+    <p>(→) E o guia autônomo tem o painel dele.</p>
   </aside>
 </section>
 
@@ -311,18 +319,24 @@
   <div class="demo-body">
     <h2 class="title" data-in>Turmas num calendário semanal</h2>
     <ul class="callouts">
-      <li data-in><span class="callout-key">41/50</span>Lotação de cada turma</li>
-      <li data-in><span class="callout-key callout-key-word">Status</span>Em formação, pronta, confirmada, lotada</li>
-      <li data-in><span class="callout-key callout-key-alert" aria-hidden="true"></span>Falta profissional de segurança</li>
+      <li data-in data-steps="0"><span class="callout-key">41/50</span>Lotação de cada turma</li>
+      <li data-in data-steps="0"><span class="callout-key callout-key-word">Status</span>Em formação, pronta, confirmada, lotada</li>
+      <li data-in data-steps="1"><span class="callout-key callout-key-alert" aria-hidden="true"></span>Falta profissional de segurança</li>
     </ul>
   </div>
   <div class="phones">
-    <figure class="phone" data-in><img src="assets/prints/01-calendario-agencia.png" alt="Calendário semanal de turmas com lotação e status"></figure>
+    <figure class="phone phone-seq" data-in>
+      <div class="screen">
+        <img class="scr is-on" data-step="0" src="assets/prints/01-calendario-agencia.png" alt="Calendário semanal de turmas com lotação e status">
+        <img class="scr" data-step="1" data-enter="sheet" src="assets/prints/02-calendario-agencia-detalhe.png" alt="Detalhe da turma com o alerta de segurança">
+        <span class="tap" data-step="1" style="--x: 78%; --y: 58%" aria-hidden="true"></span>
+      </div>
+    </figure>
   </div>
   <aside class="notes" data-keys="calendário|41/50|bolinha vermelha">
     <p>As turmas ficam num calendário semanal.</p>
     <p>Cada bloco mostra a lotação, tipo quarenta e um de cinquenta, e o status.</p>
-    <p>E a bolinha vermelha avisa: falta segurança nessa turma.</p>
+    <p>(→) Tocando na turma, a bolinha vermelha avisa: falta segurança.</p>
   </aside>
 </section>
 
@@ -330,34 +344,52 @@
   <div class="demo-body">
     <h2 class="title" data-in>Pacote vendido, vaga garantida</h2>
     <ul class="callouts">
-      <li data-in><span class="callout-key callout-key-word">Fora do app</span>Pago direto à agência</li>
-      <li data-in><span class="callout-key callout-key-word">QR ou link</span>Pelo WhatsApp, de uso único</li>
+      <li data-in data-steps="0 1"><span class="callout-key callout-key-word">Fora do app</span>Pago direto à agência</li>
+      <li data-in data-steps="2"><span class="callout-key callout-key-word">QR ou link</span>Pelo WhatsApp, de uso único</li>
     </ul>
   </div>
   <div class="phones">
-    <figure class="phone" data-in><img src="assets/prints/03-criar-pacote.png" alt="Tela de criação de pacote com trilha, transporte e almoço"><figcaption>Monta o pacote</figcaption></figure>
-    <figure class="phone" data-in><img src="assets/prints/05-liberar-acesso-qrcode.png" alt="Tela que libera o acesso do visitante por QR Code ou link"><figcaption>Libera a vaga</figcaption></figure>
+    <figure class="phone phone-seq" data-in>
+      <div class="screen">
+        <img class="scr is-on" data-step="0" src="assets/prints/03-criar-pacote.png" alt="Tela de criação de pacote com trilha, transporte e almoço">
+        <img class="scr" data-step="1" data-enter="push" src="assets/prints/04-pacotes.png" alt="Lista de pacotes com as vagas de cada um">
+        <img class="scr" data-step="2" data-enter="push" src="assets/prints/05-liberar-acesso-qrcode.png" alt="Tela que libera o acesso do visitante por QR Code ou link">
+        <span class="tap" data-step="1" style="--x: 50%; --y: 94.5%" aria-hidden="true"></span>
+        <span class="tap" data-step="2" style="--x: 53%; --y: 44.4%" aria-hidden="true"></span>
+      </div>
+      <figcaption><span class="cap is-on" data-step="0">Monta o pacote</span><span class="cap" data-step="1">Pacote publicado</span><span class="cap" data-step="2">Libera a vaga</span></figcaption>
+    </figure>
   </div>
   <aside class="notes" data-keys="pacote|paga fora|QR ou WhatsApp">
     <p>A agência também monta pacotes, com transporte e almoço.</p>
-    <p>O visitante paga direto a ela, fora do app.</p>
-    <p>E recebe um QR Code ou um link no WhatsApp, de uso único, que já o coloca na turma.</p>
+    <p>(→) O visitante paga direto a ela, fora do app.</p>
+    <p>(→) E recebe um QR Code ou um link no WhatsApp, de uso único, que já o coloca na turma.</p>
   </aside>
 </section>
 
 <section class="slide theme-light s-flow" data-speaker="Anthony" data-title="A aprovação libera o mapa">
   <h2 class="title" data-in>A aprovação libera o mapa</h2>
   <div class="flow">
-    <figure class="phone phone-sm" data-in><img src="assets/prints/08-aprovar-solicitacao.png" alt="Guia aprova a solicitação vendo a ficha de saúde e a lotação"><figcaption>O guia vê a ficha e aprova</figcaption></figure>
+    <figure class="phone phone-seq phone-sm" data-in>
+      <div class="screen">
+        <img class="scr is-on" data-step="0" src="assets/prints/08-aprovar-solicitacao.png" alt="Guia aprova a solicitação vendo a ficha de saúde e a lotação">
+        <span class="tap" data-step="1" style="--x: 33%; --y: 94.5%" aria-hidden="true"></span>
+      </div>
+      <figcaption><span class="cap is-on" data-step="0">Celular do guia: vê a ficha e aprova</span></figcaption>
+    </figure>
     <svg class="flow-arrow" data-in aria-hidden="true"><use href="#i-arrow"/></svg>
-    <figure class="phone phone-sm" data-in><img src="assets/prints/10-visitante-mapa-bloqueado.png" alt="Mapa offline bloqueado até a aprovação do guia"><figcaption>Sem aprovação, mapa fechado</figcaption></figure>
-    <svg class="flow-arrow" data-in aria-hidden="true"><use href="#i-arrow"/></svg>
-    <figure class="phone phone-sm" data-in><img src="assets/prints/11-visitante-mapa-liberado.png" alt="Mapa offline liberado para o visitante aprovado"><figcaption>Aprovado: mapa offline, que expira</figcaption></figure>
+    <figure class="phone phone-seq phone-sm" data-in>
+      <div class="screen">
+        <img class="scr is-on" data-step="0" src="assets/prints/10-visitante-mapa-bloqueado.png" alt="Mapa offline bloqueado até a aprovação do guia">
+        <img class="scr" data-step="1" data-enter="unlock" src="assets/prints/11-visitante-mapa-liberado.png" alt="Mapa offline liberado para o visitante aprovado">
+      </div>
+      <figcaption><span class="cap is-on" data-step="0">Celular do visitante: mapa fechado</span><span class="cap" data-step="1">Aprovado: mapa offline, que expira</span></figcaption>
+    </figure>
   </div>
   <aside class="notes" data-keys="pede vaga|ficha de saúde|mapa liberado|expira">
-    <p>Com o guia autônomo, o visitante pede vaga.</p>
-    <p>O guia aprova vendo a ficha de saúde e a lotação da turma.</p>
-    <p>É essa aprovação que libera o mapa offline, [1 hora antes da turma / no dia da turma]. Depois da trilha, ele expira.</p>
+    <p>Com o guia autônomo, o visitante pede vaga, e o mapa fica fechado.</p>
+    <p>O guia aprova vendo a ficha de saúde e a lotação.</p>
+    <p>(→) É essa aprovação que libera o mapa offline, [1 hora antes da turma / no dia da turma]. Depois da trilha, ele expira.</p>
     <p>Ninguém entra na mata sozinho com o nosso mapa.</p>
   </aside>
 </section>
@@ -366,16 +398,23 @@
   <div class="demo-body">
     <h2 class="title" data-in>Dados para a trilha descansar</h2>
     <ul class="callouts">
-      <li data-in><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg>Visitação por trilha</li>
-      <li data-in><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg>Lotação de cada fim de semana</li>
-      <li data-in><svg class="ico" aria-hidden="true"><use href="#i-leaf"/></svg>Quando a trilha precisa descansar</li>
+      <li data-in data-steps="0"><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg>Visitação por trilha</li>
+      <li data-in data-steps="1"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg>Lotação de cada fim de semana</li>
+      <li data-in data-steps="1"><svg class="ico" aria-hidden="true"><use href="#i-leaf"/></svg>Quando a trilha precisa descansar</li>
     </ul>
   </div>
   <div class="phones">
-    <figure class="phone" data-in><img src="assets/prints/12-relatorio-agencia.png" alt="Relatório de visitação da agência"></figure>
+    <figure class="phone phone-seq" data-in>
+      <div class="screen">
+        <img class="scr is-on" data-step="0" src="assets/prints/12-relatorio-agencia.png" alt="Relatório de visitação da agência">
+        <img class="scr" data-step="1" data-enter="scroll" src="assets/prints/13-relatorio-agencia-parte2.png" alt="Relatório com a lotação por fim de semana e o alerta de descanso">
+        <span class="tap tap-swipe" data-step="1" style="--x: 50%; --y: 70%" aria-hidden="true"></span>
+      </div>
+    </figure>
   </div>
   <aside class="notes" data-keys="relatório|descanso|quantos, quem, quando|Pedro">
-    <p>Por fim, o relatório mostra a visitação por trilha e quando ela precisa descansar.</p>
+    <p>Por fim, o relatório mostra a visitação por trilha.</p>
+    <p>(→) E avisa quando ela precisa descansar.</p>
     <p>Quem gere decide quantos entram, quem entra e quando a trilha para.</p>
     <p>E por que isso é diferente do que já existe? O Pedro explica.</p>
   </aside>
@@ -658,7 +697,6 @@
 <!-- ============ APOIO: BENCHMARK (Pedro, só se a banca perguntar) ============ -->
 
 <section class="slide theme-light s-support s-bench-intro" data-support data-title="Apoio: benchmark">
-  <p class="bench-kicker" data-in>Benchmark</p>
   <h2 class="title" data-in>O que pegamos de cada um</h2>
   <ul class="bench-grid">
     <li data-in><span class="bench-app">Strava</span><span class="bench-took">Rastreio do percurso<br>Sistema de conquistas</span><span class="bench-ours">No RotApé: GPS gravado na trilha e medalhas confirmadas</span></li>
@@ -675,8 +713,7 @@
 </section>
 
 <section class="slide theme-light s-support s-bench" data-support data-title="Apoio: Strava x RotApé">
-  <p class="bench-kicker" data-in>Benchmark · Strava</p>
-  <h2 class="title" data-in>Rastreio e conquistas</h2>
+  <h2 class="title" data-in>Strava: rastreio e conquistas</h2>
   <div class="bench-pairs">
     <div class="bench-pair" data-in>
       <h3 class="bench-feature">Rastreio do percurso</h3>
@@ -706,8 +743,7 @@
 </section>
 
 <section class="slide theme-light s-support s-bench" data-support data-title="Apoio: AllTrails x RotApé">
-  <p class="bench-kicker" data-in>Benchmark · AllTrails</p>
-  <h2 class="title" data-in>Segurança de navegação</h2>
+  <h2 class="title" data-in>AllTrails: segurança de navegação</h2>
   <div class="bench-pairs">
     <div class="bench-pair" data-in>
       <div class="bench-row">
@@ -726,8 +762,7 @@
 </section>
 
 <section class="slide theme-light s-support s-bench" data-support data-title="Apoio: Wikiloc x RotApé">
-  <p class="bench-kicker" data-in>Benchmark · Wikiloc</p>
-  <h2 class="title" data-in>Pontos de interesse e mapa offline</h2>
+  <h2 class="title" data-in>Wikiloc: pontos de interesse e mapa offline</h2>
   <div class="bench-pairs">
     <div class="bench-pair" data-in>
       <h3 class="bench-feature">Pontos de interesse</h3>
@@ -756,8 +791,7 @@
 </section>
 
 <section class="slide theme-light s-support s-bench s-bench-wide" data-support data-title="Apoio: FareHarbor x RotApé">
-  <p class="bench-kicker" data-in>Benchmark · FareHarbor</p>
-  <h2 class="title" data-in>Reservas, vagas e métricas</h2>
+  <h2 class="title" data-in>FareHarbor: reservas, vagas e métricas</h2>
   <div class="bench-pairs">
     <div class="bench-pair" data-in>
       <h3 class="bench-feature">Reservas e controle de vagas</h3>
