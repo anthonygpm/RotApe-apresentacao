@@ -5,20 +5,20 @@
 **Como usar este roteiro**
 - Não decore frase por frase. Decore as **palavras em negrito** de cada slide. Elas também aparecem nas notas do modo apresentador (tecla `N`).
 - Se der branco, olhe só para as palavras-chave e conte a ideia com as suas palavras.
-- **(→)** marca a hora de apertar a seta. Nos slides 14 a 18, cada seta troca a tela do celular, com um toque animado no botão. A apresentação só vai para o próximo slide depois da última tela. O modo apresentador mostra "tela 2 de 3".
+- **(→)** marca a hora de apertar a seta. Nos slides 13 a 17, cada seta troca a tela do celular, com um toque animado no botão. A apresentação só vai para o próximo slide depois da última tela. O modo apresentador mostra "tela 2 de 3".
 - A última frase de cada bloco chama o próximo pelo nome. Enquanto fala essa frase, já entregue o microfone.
 
 | # | Quem | Slides | Palavras | Tempo estimado | Limite |
 |---|---|---|---|---|---|
 | 1 | Felipe | 1 a 7 | 224 | 1:36 | 1:45 |
-| 2 | Fernando | 8 a 11 | 232 | 1:39 | 1:45 |
-| 3 | Anthony | 12 a 18 | 269 | 1:55 | 2:00 |
-| 4 | Pedro | 19 e 20 | 111 | 0:48 | 1:00 |
-| 5 | Arthur | 21 a 23 | 151 | 1:05 | 1:15 |
-| 6 | Anna | 24 a 27 | 159 | 1:08 | 1:15 |
-| | **Total** | **27 slides** | **1.146** | **8:11 de fala** | **10:00** |
+| 2 | Fernando | 8 a 10 | 210 | 1:30 | 1:45 |
+| 3 | Anthony | 11 a 17 | 269 | 1:55 | 2:00 |
+| 4 | Pedro | 18 e 19 | 111 | 0:48 | 1:00 |
+| 5 | Arthur | 20 a 22 | 151 | 1:05 | 1:15 |
+| 6 | Anna | 23 a 26 | 159 | 1:08 | 1:15 |
+| | **Total** | **26 slides** | **1.124** | **8:02 de fala** | **10:00** |
 
-As trocas de slide e de microfone somam cerca de 40 segundos. Com elas, a apresentação fica perto de 8:50, abaixo da meta de 9:00. Os campos do slide 11 (visitantes) vão somar uns 10 segundos quando forem preenchidos.
+As trocas de slide e de microfone somam cerca de 40 segundos. Com elas, a apresentação fica perto de 8:40, abaixo da meta de 9:00.
 
 ---
 
@@ -65,7 +65,7 @@ Antes de responder, fomos a campo. Quem conta o que a gente ouviu é o Fernando.
 
 ---
 
-## 2 · Fernando: validação, dor e persona (~1:32)
+## 2 · Fernando: validação, dor e persona (~1:30)
 
 **[Slide 8 · Quem ouvimos]**
 A gente levou o protótipo e ouviu três pessoas que conhecem o setor.
@@ -86,57 +86,49 @@ O segundo é o guia autônomo. Ele trabalha sozinho e vive do boca a boca.
 A dor principal: pouca visibilidade e renda que oscila.
 No dia a dia, ele leva gente que não conhece, sem saber da saúde de ninguém. E sem sinal na mata fechada.
 O ex-presidente do sindicato resumiu bem: o dinheiro do açúcar fica com vinte famílias. O do turismo se pulveriza entre muita gente.
-*Palavras-chave:* **guia · boca a boca · saúde · sem sinal**
-
-**[Slide 11 · E o visitante?]**
-Faltava ouvir quem caminha.
-Conversamos com `[N]` visitantes. O principal achado foi `[principal achado]`.
-Um deles disse: `[frase curta de um visitante]`.
 Com tudo isso na mão, o Anthony mostra o que a gente construiu.
-*Palavras-chave:* **visitante · [N] · [achado] · Anthony**
+*Palavras-chave:* **guia · boca a boca · saúde · sem sinal · Anthony**
 
 ---
 
 ## 3 · Anthony: solução e protótipo (~1:54)
 
-**[Slide 12 · O RotApé]**
+**[Slide 11 · O RotApé]**
 Esse é o RotApé: uma plataforma de gestão de trilhas, feita para quem gere e conserva.
 O cliente é o gestor, que pode ser a agência ou o guia autônomo. O visitante usa de graça.
 *Palavras-chave:* **gestão · quem gere · visitante grátis**
 
-**[Slide 13 · Quem pode ser guia]**
+**[Slide 12 · Quem pode ser guia]**
 Qualquer um pode ser guia? Não.
 Só entra quem tem Cadastur ativo.
 Além disso, primeiros socorros vira um selo no perfil, que todo mundo vê.
-E toda turma segue a regra: um profissional de segurança para cada dez visitantes.
-*Palavras-chave:* **Cadastur obrigatório · selo de socorros · 1 a cada 10**
+*Palavras-chave:* **Cadastur obrigatório · selo de socorros**
 
-**[Slide 14 · Dois painéis]**
+**[Slide 13 · Painel do gestor]**
 O gestor cadastra a trilha com suas características e envia para validação.
-(→) Após validada, ela entra tanto no painel da agência, 
-(→) Quanto no painel do guia, com turmas e limite.
-*Palavras-chave:* **agência e guia · capacidade · limite**
+(→) Depois de validada, ela aparece no painel. Agência e guia autônomo usam o mesmo painel, com solicitações, turmas e alertas.
+*Palavras-chave:* **cadastra a trilha · validação · mesmo painel**
 
-**[Slide 15 · Calendário]**
+**[Slide 14 · Calendário]**
 As turmas ficam num calendário semanal.
 Cada bloco mostra a lotação e o status.
 (→) E uma bolinha vermelha na turma avisa: falta profissional de segurança.
-*Palavras-chave:* **calendário · 41/50 · bolinha vermelha**
+*Palavras-chave:* **calendário · lotação · bolinha vermelha**
 
-**[Slide 16 · Pacote e QR Code]**
+**[Slide 15 · Pacote e QR Code]**
 A diferença é que a agência também monta pacotes, com por exemplo, transporte e almoço.
 (→) O visitante paga direto a ela, fora do app.
 (→) E recebe um QR Code ou um link no WhatsApp, de uso único, que já o coloca na turma.
 *Palavras-chave:* **pacote · paga fora · QR ou WhatsApp**
 
-**[Slide 17 · Aprovação libera o mapa]**
+**[Slide 16 · Aprovação libera o mapa]**
 Com o guia autônomo, o visitante pede vaga dentro do próprio aplicativo.
 A solicitação é enviada e o guia aprova vendo a ficha de saúde e a lotação.
 (→) É essa aprovação que libera o mapa offline, mas apenas no dia da turma. Depois da trilha, ele expira.
 Ninguém entra na mata sozinho com o nosso mapa.
 *Palavras-chave:* **pede vaga · ficha de saúde · mapa liberado · expira**
 
-**[Slide 18 · Relatório]**
+**[Slide 17 · Relatório]**
 Por fim, o relatório mostra a visitação por trilha.
 (→) E avisa quando ela precisa descansar.
 Quem gere decide quantos entram, quem entra e quando a trilha para.
@@ -147,13 +139,13 @@ E por que isso é diferente do que já existe?
 
 ## 4 · Pedro: diferenciais (~0:54)
 
-**[Slide 19 · Feitos para quem pratica]**
+**[Slide 18 · Feitos para quem pratica]**
 A gente não começou do zero.
 Strava, AllTrails e Wikiloc são ótimos, mas foram feitos para quem pratica a trilha.
 O FareHarbor gerencia o passeio, mas não tem mapa nem foco ambiental.
 *Palavras-chave:* **não do zero · quem pratica · FareHarbor sem mapa**
 
-**[Slide 20 · Só o RotApé faz]**
+**[Slide 19 · Só o RotApé faz]**
 O RotApé foi feito para quem gere. Quatro coisas que só ele junta:
 capacidade por turma, com limite de verdade;
 mapa que só abre com aprovação, funciona offline e expira;
@@ -167,14 +159,14 @@ E quem paga por isso? O Arthur mostra.
 
 ## 5 · Arthur: modelo de negócio (~1:04)
 
-**[Slide 21 · Quem paga, quem ganha]**
+**[Slide 20 · Quem paga, quem ganha]**
 Essa foi a pergunta da consultora do Sebrae: quem paga, quem ganha e qual percentual?
 A resposta: zero de comissão.
 O visitante baixa de graça. A agência e o guia pagam uma assinatura mensal.
 A agência lucra sem dividir a venda, e o guia ganha vitrine e renda.
 *Palavras-chave:* **zero comissão · visitante grátis · assinatura**
 
-**[Slide 22 · Planos]**
+**[Slide 21 · Planos]**
 São quatro planos.
 Guia autônomo, quarenta e cinco reais.
 Essencial, cento e noventa e nove, para até cinco guias e cinco trilhas.
@@ -182,7 +174,7 @@ Profissional, duzentos e noventa e nove, para até dez.
 E Regional, quinhentos e noventa e nove, sem limite.
 *Palavras-chave:* **45 · 199 · 299 · 599**
 
-**[Slide 23 · Quanto sobra]**
+**[Slide 22 · Quanto sobra]**
 Na conta: com dez agências no Essencial, sobram mil seiscentos e oitenta e dois reais por mês.
 Com vinte e cinco no Profissional, sobram seis mil e oitocentos.
 E para crescer, muda o cadastro de trilhas, não a tecnologia: Murici, depois a Zona da Mata, depois outras regiões.
@@ -193,25 +185,25 @@ Para fechar, a Anna mostra o impacto.
 
 ## 6 · Anna: cidade inteligente, ODS 15 e fechamento (~1:06)
 
-**[Slide 24 · Cidade inteligente]**
+**[Slide 23 · Cidade inteligente]**
 Para Murici, ser cidade inteligente não é pôr sensor caro na mata. É usar o celular que as pessoas já têm.
 O fluxo de visitantes vira dado real. O app funciona offline, sem 4G. E liga gestores, guias e áreas protegidas.
 *Palavras-chave:* **sem sensor · dado real · offline · conecta**
 
-**[Slide 25 · ODS 15]**
+**[Slide 24 · ODS 15]**
 Isso bate direto na ODS 15, Vida Terrestre.
 Meta 15.1: a visitação fica fora da ESEC.
 Meta 15.5: o limite de capacidade reduz a degradação.
 Meta 15.9: a mata em pé vira renda organizada.
 *Palavras-chave:* **15.1 fora da ESEC · 15.5 limite · 15.9 renda**
 
-**[Slide 26 · Próximos passos]**
+**[Slide 25 · Próximos passos]**
 E o próximo passo já tem endereço: um piloto gratuito em Murici, com a Secretaria de Turismo.
 Lá, a gente amplia a escuta com visitantes.
 Depois, testa planos e preços com o Sebrae e com cerca de vinte e cinco agências.
 *Palavras-chave:* **piloto em Murici · visitantes · Sebrae e agências**
 
-**[Slide 27 · Fechamento]**
+**[Slide 26 · Fechamento]**
 Voltando à pergunta: como atrair visitantes sem degradar?
 Dando a quem conduz a trilha o controle que hoje não existe. Mesmo sem sinal.
 Cada trilha bem gerida, uma árvore em pé.

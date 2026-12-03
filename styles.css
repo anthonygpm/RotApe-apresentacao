@@ -207,7 +207,7 @@ mark.fill {
 .phone-xs { --ph: 600px; }
 .theme-light .phone figcaption { color: var(--green); }
 
-/* Sequências de telas: o celular avança de tela a cada clique (slides 14 a 18) */
+/* Sequências de telas: o celular avança de tela a cada clique (slides 13 a 17) */
 .phone-seq .screen {
   position: relative;
   height: var(--ph);
@@ -232,13 +232,49 @@ mark.fill {
 .phone-seq .scr[data-enter="sheet"]:not(.is-on) { transform: translateY(100%); }
 html.js .phone-seq .scr[data-enter="scroll"]:not(.is-on) { transform: translateY(27%); opacity: 0; }
 html.js .phone-seq .scr[data-enter="fade"]:not(.is-on) { transform: scale(1.04); opacity: 0; }
-html.js .phone-seq .scr[data-enter="unlock"]:not(.is-on) { transform: scale(0.94); opacity: 0; }
 .phone-seq .scr.is-past { transform: translateX(-30%); opacity: 0; }
 .phone-seq .scr.is-past[data-exit="sheet"] { transform: none; opacity: 1; }
 .phone-seq .scr.is-past[data-exit="scroll"] { transform: translateY(-27%); opacity: 0; }
-.phone-seq .scr.is-past[data-exit="fade"],
-.phone-seq .scr.is-past[data-exit="unlock"] { transform: none; opacity: 0; }
+.phone-seq .scr.is-past[data-exit="fade"] { transform: none; opacity: 0; }
 .phone-seq.is-instant .scr { transition: none; }
+
+/* Desbloqueio do mapa (slide 16): o cadeado abre e a cor se espalha a partir dele */
+.phone-seq .scr.is-past[data-exit="unlock"] { transform: none; opacity: 1; }
+html.js .phone-seq .scr[data-enter="unlock"] {
+  --at: 49.94% 25.33%;
+  transform: none; opacity: 1;
+  clip-path: circle(0% at var(--at));
+  filter: saturate(0);
+  transition: clip-path 0.35s var(--ease), filter 0.35s var(--ease);
+}
+html.js .phone-seq .scr[data-enter="unlock"].is-on {
+  clip-path: circle(150% at var(--at));
+  filter: saturate(1);
+  transition: clip-path 1.2s cubic-bezier(0.55, 0, 0.2, 1) 0.8s, filter 1.4s var(--ease) 0.9s;
+}
+.lock-fx {
+  position: absolute; z-index: 2;
+  left: 41.795%; top: 21.564%; width: 16.41%; height: 7.583%;
+  pointer-events: none;
+}
+.lock-fx svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.lock-box { fill: #fff; }
+.lock-icon { fill: none; stroke: var(--green); stroke-width: 4; stroke-linejoin: round; }
+.lock-shackle { transform-box: view-box; transform-origin: 53px 62px; }
+html:not(.js) .lock-fx { display: none; }
+.scr[data-enter="unlock"].is-on ~ .lock-fx { animation: lock-out 0.45s var(--ease) 0.75s both; }
+.scr[data-enter="unlock"].is-on ~ .lock-fx .lock-shackle { animation: lock-open 0.7s var(--ease) both; }
+.phone-seq.is-settled .scr[data-enter="unlock"].is-on ~ .lock-fx { animation: none; opacity: 0; }
+@keyframes lock-open {
+  0% { transform: translateY(0) scaleX(1); }
+  35% { transform: translateY(-7px) scaleX(1); }
+  100% { transform: translateY(-7px) scaleX(-1); }
+}
+@keyframes lock-out {
+  0% { opacity: 1; transform: scale(1); }
+  35% { opacity: 1; transform: scale(1.12); }
+  100% { opacity: 0; transform: scale(0.6); }
+}
 
 .tap {
   position: absolute; z-index: 5;
@@ -276,7 +312,7 @@ html.js .phone-seq .cap.is-on { opacity: 1; transform: none; }
 html.js .slide.is-active [data-in][data-steps].is-dim { opacity: 0.32; }
 
 /* title + content slides sit on the optical centre, not glued to the top */
-.s-team, .s-heard, .s-rules, .s-others, .s-diff, .s-model, .s-plans, .s-margin, .s-next, .s-visitor, .s-faq, .s-extra {
+.s-team, .s-heard, .s-rules, .s-others, .s-diff, .s-model, .s-plans, .s-margin, .s-next, .s-faq, .s-extra {
   display: flex; flex-direction: column; justify-content: center;
   padding-top: 90px; padding-bottom: 160px;
 }
@@ -395,11 +431,6 @@ html.js .slide.is-active [data-in][data-steps].is-dim { opacity: 0.32; }
 .evidence cite { font: 500 24px/1.35 var(--body); font-style: normal; }
 
 /* ---------- 11 Visitor ---------- */
-.visitor { margin-top: 64px; display: grid; grid-template-columns: 560px minmax(0, 1fr); grid-template-rows: auto auto; gap: 48px 72px; }
-.visitor-num { grid-row: 1 / 3; display: flex; flex-direction: column; gap: 20px; font: 800 220px/0.95 var(--display); color: var(--green); }
-.visitor-unit { font: 500 38px/1.2 var(--body); color: var(--ink); }
-.visitor-find { display: flex; flex-direction: column; gap: 14px; border-left: 10px solid var(--green); padding-left: 34px; }
-.visitor-text { font: 700 56px/1.15 var(--display); }
 
 /* ---------- 12 Product ---------- */
 .s-product { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 80px; padding-bottom: 104px; }
@@ -411,7 +442,7 @@ html.js .slide.is-active [data-in][data-steps].is-dim { opacity: 0.32; }
 .chips .chip-free { background: var(--yellow); border-color: var(--yellow); color: var(--ink); }
 .s-product .phone { --ph: 840px; }
 
-/* Slide 12: splash do app, com o nome escrito à mão */
+/* Slide 11: splash do app, com o nome escrito à mão */
 .phone-seq .splash-screen { background: var(--cream); }
 .splash-svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; stroke: none; }
 .splash-svg .sp-status { font: 600 26px var(--body); fill: var(--ink); }
@@ -431,7 +462,7 @@ html.js .slide.is-active .sp-tap { animation: sp-fade 0.6s 5s var(--ease) forwar
 @keyframes sp-breathe { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
 
 /* ---------- 13 Rules ---------- */
-.rules { margin-top: 72px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; }
+.rules { margin-top: 72px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; }
 .rules li { display: flex; flex-direction: column; gap: 20px; border-top: 8px solid var(--green); padding-top: 40px; }
 .rule-ico { width: 96px; height: 96px; color: var(--green); stroke-width: 1.5; }
 .rule-head { font: 800 64px/1.02 var(--display); color: var(--ink); font-variant-numeric: tabular-nums; }
@@ -683,6 +714,8 @@ html.js .slide.is-active .sp-tap { animation: sp-fade 0.6s 5s var(--ease) forwar
   html.js .slide [data-in], html.js .slide.is-active [data-in] { opacity: 1; transform: none; transition: none; }
   .phone-seq .scr, .phone-seq .cap { transition: none; }
   .tap.is-tapping, .tap-swipe.is-tapping { animation: none; }
+  html.js .phone-seq .scr[data-enter="unlock"], html.js .phone-seq .scr[data-enter="unlock"].is-on { transition: none; }
+  .scr[data-enter="unlock"].is-on ~ .lock-fx { animation: none; opacity: 0; }
   html.js .sp-stroke, html.js .sp-icon, html.js .sp-tag, html.js .sp-tap, html.js .slide.is-active .sp-stroke, html.js .slide.is-active .sp-icon, html.js .slide.is-active .sp-tag, html.js .slide.is-active .sp-tap { animation: none; opacity: 1; transform: none; stroke-dashoffset: 0; }
 }
 

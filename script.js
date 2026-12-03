@@ -95,7 +95,7 @@
     });
   }
 
-  /* ---------- Telas em sequência (slides 14 a 18) ---------- */
+  /* ---------- Telas em sequência (slides 13 a 17) ---------- */
   const TAP_MS = 420;
   slides.forEach((s) => {
     const steps = Array.from(s.querySelectorAll('[data-step]')).map((el) => +el.dataset.step);
@@ -115,6 +115,7 @@
     s._step = k;
     s.querySelectorAll('.phone-seq').forEach((fig) => {
       fig.classList.toggle('is-instant', !!instant);
+      fig.classList.toggle('is-settled', !!instant);
       const scr = Array.from(fig.querySelectorAll('.scr'));
       const cur = lastUpTo(scr, k);
       scr.forEach((im) => {
