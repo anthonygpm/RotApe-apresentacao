@@ -61,30 +61,34 @@
   function finalText(el) {
     return fmt(parseFloat(el.dataset.count), +(el.dataset.dec || 0), el.hasAttribute('data-plain'));
   }
+  function runCount(el, delay) {
+    cancelAnimationFrame(el._raf);
+    clearTimeout(el._wait);
+    const target = parseFloat(el.dataset.count);
+    const dec = +(el.dataset.dec || 0);
+    const plain = el.hasAttribute('data-plain');
+    if (reduced.matches || target === 0) { el.textContent = finalText(el); return; }
+    const from = plain ? target - 30 : 0;
+    const dur = 1300;
+    el.textContent = fmt(from, dec, plain);
+    el._wait = setTimeout(() => {
+      const t0 = performance.now();
+      const step = (now) => {
+        const p = Math.min(1, (now - t0) / dur);
+        const e = 1 - Math.pow(1 - p, 3);
+        el.textContent = fmt(from + (target - from) * e, dec, plain);
+        if (p < 1) el._raf = requestAnimationFrame(step);
+        else el.textContent = finalText(el);
+      };
+      el._raf = requestAnimationFrame(step);
+    }, delay);
+  }
   function runCounts(slide) {
     slide.querySelectorAll('[data-count]').forEach((el) => {
-      cancelAnimationFrame(el._raf);
-      clearTimeout(el._wait);
-      const target = parseFloat(el.dataset.count);
-      const dec = +(el.dataset.dec || 0);
-      const plain = el.hasAttribute('data-plain');
-      if (reduced.matches || target === 0) { el.textContent = finalText(el); return; }
-      const from = plain ? target - 30 : 0;
+      if (el.closest('[data-reveal]')) return;
       const host = el.closest('[data-in]');
       const delay = host ? (parseFloat(host.style.getPropertyValue('--i')) || 0) * STEP_MS + BASE_MS : 0;
-      const dur = 1300;
-      el.textContent = fmt(from, dec, plain);
-      el._wait = setTimeout(() => {
-        const t0 = performance.now();
-        const step = (now) => {
-          const p = Math.min(1, (now - t0) / dur);
-          const e = 1 - Math.pow(1 - p, 3);
-          el.textContent = fmt(from + (target - from) * e, dec, plain);
-          if (p < 1) el._raf = requestAnimationFrame(step);
-          else el.textContent = finalText(el);
-        };
-        el._raf = requestAnimationFrame(step);
-      }, delay);
+      runCount(el, delay);
     });
   }
   function settleCounts(slide) {
@@ -129,6 +133,17 @@
     });
     s.querySelectorAll('[data-steps]').forEach((el) => {
       el.classList.toggle('is-dim', !el.dataset.steps.split(' ').includes(String(k)));
+    });
+    s.querySelectorAll('[data-reveal]').forEach((el) => {
+      const show = +el.dataset.step <= k;
+      const wasShown = el.classList.contains('is-shown');
+      el.classList.toggle('is-shown', show);
+      if (show && !wasShown) {
+        el.querySelectorAll('[data-count]').forEach((c) => {
+          if (instant) { cancelAnimationFrame(c._raf); clearTimeout(c._wait); c.textContent = finalText(c); }
+          else runCount(c, 120);
+        });
+      }
     });
     renderPresenter();
   }

@@ -132,6 +132,19 @@ html.js .slide.is-active [data-in] {
   transition-delay: calc(var(--i, 0) * 130ms + 220ms);
 }
 
+/* step-by-step reveal (controlled by keyboard / clicks) */
+html.js .slide [data-reveal] {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 600ms var(--ease), transform 600ms var(--ease);
+  pointer-events: none;
+}
+html.js .slide.is-active [data-reveal].is-shown {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+
 .notes { display: none; }
 
 /* footer chrome (added by script.js) */
@@ -730,6 +743,7 @@ html.js .slide.is-active .sp-tap { animation: sp-fade 0.6s 5s var(--ease) forwar
 @media (prefers-reduced-motion: reduce) {
   html.js .slide, html.js .slide.is-active, html.js .slide.is-before, .progress-bar { transition: none; transform: none; }
   html.js .slide [data-in], html.js .slide.is-active [data-in] { opacity: 1; transform: none; transition: none; }
+  html.js .slide [data-reveal], html.js .slide.is-active [data-reveal].is-shown { transform: none; transition: none; }
   .phone-seq .scr, .phone-seq .cap { transition: none; }
   .tap.is-tapping, .tap-swipe.is-tapping { animation: none; }
   html.js .phone-seq .scr[data-enter="unlock"], html.js .phone-seq .scr[data-enter="unlock"].is-on { transition: none; }
@@ -783,7 +797,7 @@ html.js .slide.is-active .sp-tap { animation: sp-fade 0.6s 5s var(--ease) forwar
 .pr-preview { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 10px; background: var(--ink); box-shadow: 0 0 0 2px var(--line-dark); }
 .pr-preview-stage { position: absolute; top: 0; left: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
 .pr-preview-stage .slide { opacity: 1; visibility: visible; transform: none; transition: none; }
-.pr-preview-stage .slide [data-in] { opacity: 1 !important; transform: none !important; transition: none !important; }
+.pr-preview-stage .slide [data-in], .pr-preview-stage .slide [data-reveal] { opacity: 1 !important; transform: none !important; transition: none !important; }
 .pr-next-who { font: 600 18px/1.2 var(--display); color: var(--yellow); min-height: 1.2em; }
 .pr-board { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 16px; margin-top: 6px; font: 500 17px/1.3 var(--body); font-variant-numeric: tabular-nums; }
 .pr-board dt { color: var(--muted-dark); }
