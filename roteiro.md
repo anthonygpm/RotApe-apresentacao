@@ -164,22 +164,17 @@ Essa foi a pergunta da consultora do Sebrae: quem paga, quem ganha e qual percen
 A resposta: zero de comissão.
 O visitante baixa de graça. A agência e o guia pagam uma assinatura mensal.
 A agência lucra sem dividir a venda, e o guia ganha vitrine e renda.
-*Palavras-chave:* **zero comissão · visitante grátis · assinatura**
 
 **[Slide 21 · Planos]**
 São quatro planos.
-Guia autônomo, quarenta e cinco reais.
-Essencial, cento e noventa e nove, para até cinco guias e cinco trilhas.
-Profissional, duzentos e noventa e nove, para até dez.
-E Regional, quinhentos e noventa e nove, sem limite.
-*Palavras-chave:* **45 · 199 · 299 · 599**
+Guia autônomo, quarenta e cinco reais, com opção.
+E as empresas com uma faixa de valor entre 199 e 599 reais.
 
 **[Slide 22 · Quanto sobra]**
 Na conta: com dez agências no Essencial, sobram mil seiscentos e oitenta e dois reais por mês.
 Com vinte e cinco no Profissional, sobram seis mil e oitocentos.
 E para crescer, muda o cadastro de trilhas, não a tecnologia: Murici, depois a Zona da Mata, depois outras regiões.
 Para fechar, a Anna mostra o impacto.
-*Palavras-chave:* **1.682 · 6.801 · muda o cadastro · Anna**
 
 ---
 
