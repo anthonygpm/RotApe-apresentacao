@@ -106,14 +106,14 @@ O cliente é o gestor, que pode ser a agência ou o guia autônomo. O visitante 
 
 **[Slide 13 · Quem pode ser guia]**
 Qualquer um pode ser guia? Não.
-Só entra quem tem Cadastur ativo, o cadastro oficial do Ministério do Turismo.
-Primeiros socorros vira um selo no perfil, que todo mundo vê.
+Só entra quem tem Cadastur ativo.
+Além disso, primeiros socorros vira um selo no perfil, que todo mundo vê.
 E toda turma segue a regra: um profissional de segurança para cada dez visitantes.
 *Palavras-chave:* **Cadastur obrigatório · selo de socorros · 1 a cada 10**
 
 **[Slide 14 · Dois painéis]**
-O gestor cadastra a trilha com suas características.
-(→) Ela entra tanto no painel da agência, 
+O gestor cadastra a trilha com suas características e envia para validação.
+(→) Após validada, ela entra tanto no painel da agência, 
 (→) Quanto no painel do guia, com turmas e limite.
 *Palavras-chave:* **agência e guia · capacidade · limite**
 
