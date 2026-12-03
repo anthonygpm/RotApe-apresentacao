@@ -141,19 +141,19 @@ E por que isso é diferente do que já existe?
 
 **[Slide 18 · Feitos para quem pratica]**
 A gente não começou do zero.
-Strava, AllTrails e Wikiloc são ótimos, mas foram feitos para quem pratica a trilha.
-O FareHarbor gerencia o passeio, mas não tem mapa nem foco ambiental.
-*Palavras-chave:* **não do zero · quem pratica · FareHarbor sem mapa**
+Nos inspiramos no Strava, no AllTrails e no Wikiloc, que guiam o visitante durante a trilha, e no FareHarbor, que faz a gestão das reservas.
+Mas nenhum deles olha para o meio ambiente, e nenhum inclui o guia local. Esses são os nossos diferenciais.
+*Palavras-chave:* **inspiração · guiam o visitante · FareHarbor gestão · nenhum ambiental · inclui o guia**
 
 **[Slide 19 · Só o RotApé faz]**
-O RotApé foi feito para quem gere. Quatro coisas que só ele junta:
+O RotApé junta os dois mundos: a navegação com a gestão das trilhas. Ele se apoia em quatro pilares:
 capacidade por turma, com limite de verdade;
 mapa que só abre com aprovação, funciona offline e expira;
 segurança, com um profissional para cada dez e a ficha de saúde;
 e foco ambiental: alerta a duzentos metros da ESEC e aviso de descanso da trilha.
 Não é levar mais gente. É levar melhor.
 E quem paga por isso? O Arthur mostra.
-*Palavras-chave:* **capacidade · mapa com aprovação · segurança · ESEC · levar melhor**
+*Palavras-chave:* **dois mundos · quatro pilares · capacidade · mapa com aprovação · segurança · ESEC · levar melhor**
 
 ---
 
