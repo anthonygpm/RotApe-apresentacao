@@ -314,14 +314,14 @@ Obrigado!
 (Pedro ou Arthur) Essa foi a principal lição da conversa com o Alexandre, do SENAC: a agência compara a nossa mensalidade com o mesmo dinheiro em anúncio, e só paga se o app trouxer cliente. Por isso o piloto é grátis por seis meses, e o relatório mostra quantas pessoas viram, clicaram e reservaram pelo app. Quando começarmos a cobrar, a agência já vai ter seis meses de dados na mão. Visitante e comércio local não pagam, e não cobramos comissão: o visitante compra direto da agência.
 *Slide de apoio A14.*
 
-**Quanto custa construir esse app do zero?**
-(Pedro) Estimamos dois desenvolvedores plenos por seis meses, um para o app e outro para o servidor, mais design e testes em meio período. Pela mediana nacional de salário da Robert Half, dá cerca de 158 mil reais, umas 2.300 horas. Contratar uma empresa por hora, pelo valor de referência de um pregão público, sairia perto de 195 mil. O protótipo já pronto encurta a fase de design.
-*Slide de apoio A15. Detalhes em `estimativa-custos.md`.*
+**Quem vai desenvolver o app? Quanto custa construir?**
+(Pedro) O próprio grupo, em seis meses, sem contratar ninguém: o app do visitante e do guia, o painel da agência, o servidor e as páginas das trilhas para o Google. Por isso a construção não custa dinheiro, só o nosso tempo.
+*Slide de apoio A15.*
 
 **E quanto vocês gastam até começar a ganhar dinheiro?**
-(Pedro) Contratando a equipe, cerca de 220 mil reais em doze meses: seis meses construindo e seis de piloto grátis, pagando servidor, suporte, um desenvolvedor em meio período e 1.500 reais por mês de tráfego pago. Mas se o próprio grupo construir e der suporte, sem contratar ninguém, o gasto cai para 17 mil: os custos únicos, como a revisão jurídica da ficha de saúde, mais servidor e tráfego nos seis meses grátis.
-*Slide de apoio A16.*
+(Pedro) Cerca de 17 mil reais em doze meses: seis construindo e seis de piloto grátis. É o tráfego pago, 1.500 reais por mês entre Google e Instagram, servidor e mapas durante o piloto, e alguns custos únicos, como a revisão jurídica da ficha de saúde.
+*Slide de apoio A15.*
 
 **Em quanto tempo isso se paga?**
-(Pedro) Depois do piloto, com 25 agências e 100 guias, entram quase 12 mil reais por mês. Contratando desenvolvedor e suporte, o custo mensal passa de 9 mil e o investimento leva uns oito anos para voltar. Com o grupo construindo e mantendo, só pagamos servidor, mapas e tráfego, pouco mais de 2 mil por mês, e os 17 mil voltam em uns dois meses. Por isso a proposta é o grupo construir, buscar fomento como o programa Centelha e ter a Secretaria de Turismo como parceira.
-*Slide de apoio A17. O número de guias é um exemplo: diga isso se perguntarem.*
+(Pedro) Depois do piloto, com 25 agências e 100 guias, entram quase 12 mil reais por mês. Como o grupo mantém o app, só pagamos servidor, mapas e tráfego, pouco mais de 2 mil por mês, e os 17 mil voltam em uns dois meses. Oito agências já pagam o custo do mês. Para começar, vamos buscar fomento, como o programa Centelha, e ter a Secretaria de Turismo como parceira.
+*Slide de apoio A16. O número de guias é um exemplo: diga isso se perguntarem.*
