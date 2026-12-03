@@ -693,7 +693,7 @@ html.js .slide.is-active .sp-tap { animation: sp-fade 0.6s 5s var(--ease) forwar
 
 .breakeven-base { font: 500 28px/1.3 var(--body); }
 .breakeven-base b { color: var(--green); }
-.breakeven-cols { margin-top: 6px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px; }
+.breakeven-cols { margin-top: 6px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px; align-items: center; }
 .be-card { border: 3px solid var(--line-light); border-radius: 26px; padding: 24px 34px; display: flex; flex-direction: column; gap: 4px; }
 .be-card.is-good { border-color: var(--green); background: var(--olive); }
 .be-head { font: 700 34px/1.1 var(--display); color: var(--green); margin-bottom: 4px; }
