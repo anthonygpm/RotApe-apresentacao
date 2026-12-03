@@ -28,47 +28,58 @@ As trocas de slide e de microfone somam cerca de 40 segundos. Com elas, a aprese
 *(A capa já está na tela quando a banca chama. Respire, olhe para a banca e só então avance.)*
 
 **[Slide 2 · 300 pessoas]**
-Trezentas pessoas. Numa cachoeira. Dentro de uma área de preservação.
-Isso aconteceu aqui em Alagoas. Quem nos contou foi uma guia com vinte e três anos de trilha.
+
+Trezentos. 'pausa'
+Esse foi o número de pessoas de uma vez uma cachoeira, dentro de uma área de preservação.
+Isso aconteceu aqui em Alagoas. 
 Ninguém contou essas pessoas. Ninguém disse que a mata tinha limite.
+
 *Palavras-chave:* **300 pessoas · cachoeira · ninguém contou**
 
-**[Slide 3 · Equipe RotApé]**
-Nós somos a equipe RotApé: Felipe, Fernando, Anthony, Pedro, Arthur e Anna. E viemos falar de Murici.
+**[Slide 3 · Equipe Apé]**
+
+Nós somos a equipe Apé: E viemos falar de Murici.
+
 *Palavras-chave:* **equipe RotApé · seis nomes · Murici**
 
 **[Slide 4 · Murici em números]**
+
 Murici tem IDHM de 0,527. É baixo.
-A economia sempre girou em torno da cana.
-Murici tem só 4 antenas de celular, todas na cidade. Na mata, onde ficam as trilhas, o sinal não chega. E não existe acolhimento nem sinalização para quem visita.
-Mas Murici guarda uma coisa rara: a maior área contínua de Mata Atlântica ao norte do Rio São Francisco.
-*Palavras-chave:* **0,527 · cana · 4 antenas · maior mata**
+Sua economia sempre girou em torno da cana-de-açucar.
+No município, não existe uma estrutura de acolhimento nem de sinalização para quem visita. E sinal de celular? só existe na área urbana. Na mata, onde ficam as trilhas, o sinal some.
+
+Mas Murici possui uma grande patrimônio: a maior área contínua de Mata Atlântica ao norte do Rio São Francisco.
+
+*Palavras-chave:* **0,527 · cana · o sinal some · maior mata**
 
 **[Slide 5 · A mata em risco]**
-E essa mata é pouca.
-Da Mata Atlântica original, restam só 24%.
-Na Estação Ecológica de Murici, há registro de pelo menos 34 aves ameaçadas de extinção. Provavelmente a maior concentração do país.
+
+E essa mata? só resta 24% cobertura original
+Na Estação Ecológica de Murici, é o lar de diversas espécies endemicas ameaçadas de extinção.
+
 *Palavras-chave:* **24% · 34 aves · maior concentração**
 
 **[Slide 6 · Como a trilha se degrada]**
 Então, onde entra o turismo?
-O ecoturismo gera renda. Mas visitação sem gestão vira pisoteio, erosão e lixo. Vira gente entrando onde não pode.
+O ecoturismo gera renda. Mas visitação sem gestão vira destruição.
 A trilha se degrada, e o IBAMA pode fechar. Aí perde a mata e perde a renda.
-Os cortes em amarelo mostram onde o RotApé quebra essa corrente. A gente volta neles já já.
+
 *Palavras-chave:* **sem gestão · pisoteio · IBAMA fecha · cortes**
 
 **[Slide 7 · A pergunta]**
 Por isso, a nossa pergunta é:
 *como atrair mais visitantes para uma trilha sem gerar degradação ambiental?*
-Antes de responder, fomos a campo. Quem conta o que a gente ouviu é o Fernando.
-*Palavras-chave:* **pergunta · fomos a campo · Fernando**
+
+*Palavras-chave:* **pergunta**
 
 ---
 
 ## 2 · Fernando: validação, dor e persona (~1:30)
 
 **[Slide 8 · Quem ouvimos]**
-A gente levou o protótipo e ouviu três pessoas que conhecem o setor.
+
+Para enteder essa questão, fomos atrás de de quem atua no setor. 
+
 Uma dona de agência com vinte e três anos de trilha, que coordena o trecho alagoano da Rede Brasileira de Trilhas.
 Uma consultora do Sebrae que planejou seis das sete regiões turísticas de Alagoas, incluindo Murici.
 E um guia, professor do SENAC e ex-presidente do sindicato nacional dos guias.
@@ -141,19 +152,19 @@ E por que isso é diferente do que já existe?
 
 **[Slide 18 · Feitos para quem pratica]**
 A gente não começou do zero.
-Nos inspiramos no Strava, no AllTrails e no Wikiloc, que guiam o visitante durante a trilha, e no FareHarbor, que faz a gestão das reservas.
-Mas nenhum deles olha para o meio ambiente, e nenhum inclui o guia local. Esses são os nossos diferenciais.
-*Palavras-chave:* **inspiração · guiam o visitante · FareHarbor gestão · nenhum ambiental · inclui o guia**
+Strava, AllTrails e Wikiloc são ótimos, mas foram feitos para quem pratica a trilha.
+O FareHarbor gerencia o passeio, mas não tem mapa nem foco ambiental.
+*Palavras-chave:* **não do zero · quem pratica · FareHarbor sem mapa**
 
 **[Slide 19 · Só o RotApé faz]**
-O RotApé junta os dois mundos: a navegação com a gestão das trilhas. Ele se apoia em quatro pilares:
+O RotApé foi feito para quem gere. Quatro coisas que só ele junta:
 capacidade por turma, com limite de verdade;
 mapa que só abre com aprovação, funciona offline e expira;
 segurança, com um profissional para cada dez e a ficha de saúde;
 e foco ambiental: alerta a duzentos metros da ESEC e aviso de descanso da trilha.
 Não é levar mais gente. É levar melhor.
 E quem paga por isso? O Arthur mostra.
-*Palavras-chave:* **dois mundos · quatro pilares · capacidade · mapa com aprovação · segurança · ESEC · levar melhor**
+*Palavras-chave:* **capacidade · mapa com aprovação · segurança · ESEC · levar melhor**
 
 ---
 
@@ -164,17 +175,22 @@ Essa foi a pergunta da consultora do Sebrae: quem paga, quem ganha e qual percen
 A resposta: zero de comissão.
 O visitante baixa de graça. A agência e o guia pagam uma assinatura mensal.
 A agência lucra sem dividir a venda, e o guia ganha vitrine e renda.
+*Palavras-chave:* **zero comissão · visitante grátis · assinatura**
 
 **[Slide 21 · Planos]**
 São quatro planos.
-Guia autônomo, quarenta e cinco reais, com opção.
-E as empresas com uma faixa de valor entre 199 e 599 reais.
+Guia autônomo, quarenta e cinco reais.
+Essencial, cento e noventa e nove, para até cinco guias e cinco trilhas.
+Profissional, duzentos e noventa e nove, para até dez.
+E Regional, quinhentos e noventa e nove, sem limite.
+*Palavras-chave:* **45 · 199 · 299 · 599**
 
 **[Slide 22 · Quanto sobra]**
 Na conta: com dez agências no Essencial, sobram mil seiscentos e oitenta e dois reais por mês.
 Com vinte e cinco no Profissional, sobram seis mil e oitocentos.
 E para crescer, muda o cadastro de trilhas, não a tecnologia: Murici, depois a Zona da Mata, depois outras regiões.
 Para fechar, a Anna mostra o impacto.
+*Palavras-chave:* **1.682 · 6.801 · muda o cadastro · Anna**
 
 ---
 
@@ -309,14 +325,14 @@ Obrigado!
 (Pedro ou Arthur) Essa foi a principal lição da conversa com o Alexandre, do SENAC: a agência compara a nossa mensalidade com o mesmo dinheiro em anúncio, e só paga se o app trouxer cliente. Por isso o piloto é grátis por seis meses, e o relatório mostra quantas pessoas viram, clicaram e reservaram pelo app. Quando começarmos a cobrar, a agência já vai ter seis meses de dados na mão. Visitante e comércio local não pagam, e não cobramos comissão: o visitante compra direto da agência.
 *Slide de apoio A14.*
 
-**Quem vai desenvolver o app? Quanto custa construir?**
-(Pedro) O próprio grupo, em seis meses, sem contratar ninguém: o app do visitante e do guia, o painel da agência, o servidor e as páginas das trilhas para o Google. Por isso a construção não custa dinheiro, só o nosso tempo.
-*Slide de apoio A15.*
+**Quanto custa construir esse app do zero?**
+(Pedro) Estimamos dois desenvolvedores plenos por seis meses, um para o app e outro para o servidor, mais design e testes em meio período. Pela mediana nacional de salário da Robert Half, dá cerca de 158 mil reais, umas 2.300 horas. Contratar uma empresa por hora, pelo valor de referência de um pregão público, sairia perto de 195 mil. O protótipo já pronto encurta a fase de design.
+*Slide de apoio A15. Detalhes em `estimativa-custos.md`.*
 
 **E quanto vocês gastam até começar a ganhar dinheiro?**
-(Pedro) Cerca de 17 mil reais em doze meses: seis construindo e seis de piloto grátis. É o tráfego pago, 1.500 reais por mês entre Google e Instagram, servidor e mapas durante o piloto, e alguns custos únicos, como a revisão jurídica da ficha de saúde.
-*Slide de apoio A15.*
+(Pedro) Contratando a equipe, cerca de 220 mil reais em doze meses: seis meses construindo e seis de piloto grátis, pagando servidor, suporte, um desenvolvedor em meio período e 1.500 reais por mês de tráfego pago. Mas se o próprio grupo construir e der suporte, sem contratar ninguém, o gasto cai para 17 mil: os custos únicos, como a revisão jurídica da ficha de saúde, mais servidor e tráfego nos seis meses grátis.
+*Slide de apoio A16.*
 
 **Em quanto tempo isso se paga?**
-(Pedro) Depois do piloto, com 25 agências e 100 guias, entram quase 12 mil reais por mês. Como o grupo mantém o app, só pagamos servidor, mapas e tráfego, pouco mais de 2 mil por mês, e os 17 mil voltam em uns dois meses. Oito agências já pagam o custo do mês. Para começar, vamos buscar fomento, como o programa Centelha, e ter a Secretaria de Turismo como parceira.
-*Slide de apoio A16. O número de guias é um exemplo: diga isso se perguntarem.*
+(Pedro) Depois do piloto, com 25 agências e 100 guias, entram quase 12 mil reais por mês. Contratando desenvolvedor e suporte, o custo mensal passa de 9 mil e o investimento leva uns oito anos para voltar. Com o grupo construindo e mantendo, só pagamos servidor, mapas e tráfego, pouco mais de 2 mil por mês, e os 17 mil voltam em uns dois meses. Por isso a proposta é o grupo construir, buscar fomento como o programa Centelha e ter a Secretaria de Turismo como parceira.
+*Slide de apoio A17. O número de guias é um exemplo: diga isso se perguntarem.*
