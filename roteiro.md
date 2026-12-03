@@ -121,7 +121,7 @@ O gestor cadastra a trilha com suas características e envia para validação.
 *Palavras-chave:* **cadastra a trilha · validação · mesmo painel**
 
 **[Slide 14 · Calendário]**
-As turmas ficam num calendário semanal.
+As turmas ficam num calendário semanal, dividas por blocos.
 Cada bloco mostra a lotação e o status.
 (→) E uma bolinha vermelha na turma avisa: falta profissional de segurança.
 *Palavras-chave:* **calendário · lotação · bolinha vermelha**

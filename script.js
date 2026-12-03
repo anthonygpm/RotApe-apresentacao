@@ -217,6 +217,14 @@
     touchX = null;
   });
 
+  /* Clique do mouse: esquerdo avança, com Shift volta. Links e botões continuam funcionando. */
+  document.addEventListener('click', (e) => {
+    if (e.button !== 0 || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.target.closest && e.target.closest('a, button, input, select, textarea, summary')) return;
+    if (String(window.getSelection ? window.getSelection() : '').length) return;
+    if (e.shiftKey) prev(); else next();
+  });
+
   /* ---------- Cronômetro ---------- */
   const T = { running: false, started: false, last: 0, total: 0, per: {} };
   SPEAKERS.forEach((s) => { T.per[s.name] = 0; });
