@@ -147,13 +147,25 @@
     });
     renderPresenter();
   }
+  function clearAuto(s) {
+    if (s) clearTimeout(s._autoWait);
+  }
+  function scheduleAuto(s) {
+    clearAuto(s);
+    if (!s || s._step >= s._max) return;
+    const nextEl = s.querySelector('[data-reveal][data-step="' + (s._step + 1) + '"][data-auto]');
+    if (!nextEl) return;
+    const ms = +nextEl.dataset.auto;
+    if (ms > 0) s._autoWait = setTimeout(() => { if (slides[idx] === s) stepTo(s, s._step + 1); }, ms);
+  }
   function stepTo(s, k) {
     clearTimeout(s._tapWait);
+    clearAuto(s);
     const taps = s.querySelectorAll('.tap[data-step="' + k + '"]');
     s._step = k;
-    if (!taps.length || reduced.matches) { applyStep(s, k); return; }
+    if (!taps.length || reduced.matches) { applyStep(s, k); scheduleAuto(s); return; }
     taps.forEach((t) => { t.classList.remove('is-tapping'); void t.offsetWidth; t.classList.add('is-tapping'); });
-    s._tapWait = setTimeout(() => applyStep(s, k), TAP_MS);
+    s._tapWait = setTimeout(() => { applyStep(s, k); scheduleAuto(s); }, TAP_MS);
     renderPresenter();
   }
   function next() {
@@ -163,7 +175,7 @@
   }
   function prev() {
     const s = slides[idx];
-    if (s && s._step > 0) { clearTimeout(s._tapWait); applyStep(s, s._step - 1); }
+    if (s && s._step > 0) { clearTimeout(s._tapWait); clearAuto(s); applyStep(s, s._step - 1); }
     else userGo(idx - 1);
   }
 
@@ -171,9 +183,9 @@
   function go(n) {
     n = Math.max(0, Math.min(slides.length - 1, n));
     if (n === idx) return;
-    if (idx >= 0) settleCounts(slides[idx]);
+    if (idx >= 0) { settleCounts(slides[idx]); clearAuto(slides[idx]); }
     const back = n === idx - 1;
-    if (slides[n]._max) { clearTimeout(slides[n]._tapWait); applyStep(slides[n], back ? slides[n]._max : 0, true); }
+    if (slides[n]._max) { clearTimeout(slides[n]._tapWait); clearAuto(slides[n]); applyStep(slides[n], back ? slides[n]._max : 0, true); }
     idx = n;
     slides.forEach((s, i) => {
       s.classList.toggle('is-active', i === n);
@@ -181,6 +193,7 @@
       s.setAttribute('aria-hidden', i === n ? 'false' : 'true');
     });
     runCounts(slides[n]);
+    if (!back) scheduleAuto(slides[n]);
     const p = n < mainCount ? n / (mainCount - 1) : 1;
     progressBar.style.setProperty('--p', p);
     try { history.replaceState(null, '', '#' + slides[n].dataset.label); } catch (err) { /* file:// sem histórico */ }
