@@ -31,6 +31,7 @@
     <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21.5v-18"/><path d="M5 4h12l-2.5 4 2.5 4H5"/></symbol>
     <symbol id="i-ear" viewBox="0 0 24 24"><path d="M7 9a5 5 0 0 1 10 0c0 3-3 4-3 7a3 3 0 0 1-5.5 1.6"/><path d="M10 9.5a2 2 0 0 1 4 0c0 1.2-1 1.6-1.6 2.5"/></symbol>
     <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3.5 12.5V4.5a1 1 0 0 1 1-1h8l8 8-9 9z"/><circle cx="8" cy="8" r="1.5"/></symbol>
+    <symbol id="i-folha" viewBox="0 0 24 24"><path class="leaf-blade" d="M12 1.5C5.5 6.5 5 15 12 22.5 19 15 18.5 6.5 12 1.5Z"/><path class="leaf-vein" d="M12 4.5V21M12 10 9 7.5M12 14l3.2-2.7M12 17.5l-2.8-2.2"/></symbol>
   </defs>
 </svg>
 
@@ -43,7 +44,7 @@
 
 <section class="slide theme-dark s-cover" data-speaker="Felipe" data-title="Capa">
   <div class="cover-panel">
-    <img class="cover-logo" data-in src="assets/logos/web/horizontal-negativa.png" alt="RotApé">
+    <span class="logo-tap cover-logo-tap" data-in style="--px: 15.7%; --py: 33.3%"><img class="cover-logo" src="assets/logos/web/horizontal-negativa.png" alt="RotApé"><span class="tap-glow"></span><span class="tap-ring"></span><span class="tap-ring"></span><span class="tap-ring"></span><span class="tap-pulse"></span><span class="tap-finger"></span></span>
     <p class="cover-line" data-in>Gestão de trilhas para quem gere e conserva.</p>
     <p class="cover-meta" data-in>Equipe Apé, programa Discovery<br>UFAL e Edge Academy</p>
   </div>
@@ -56,6 +57,14 @@
 <section class="slide theme-photo s-hook" data-speaker="Felipe" data-title="300 pessoas">
   <img class="bg" src="assets/fotos/IMAGEM-02_APA-DE-MURICI.jpeg" alt="">
   <div class="shade shade-left"></div>
+  <div class="leaf-fall" aria-hidden="true">
+    <i class="lf-olive" style="--x: 11%; --d: 0.8s; --t: 12.8s; --s: 31px; --r: 176deg"><svg><use href="#i-folha"/></svg></i>
+    <i class="lf-yellow" style="--x: 36%; --d: 5.5s; --t: 14.0s; --s: 44px; --r: 148deg"><svg><use href="#i-folha"/></svg></i>
+    <i class="lf-cream" style="--x: 59%; --d: 5.7s; --t: 15.0s; --s: 42px; --r: -10deg"><svg><use href="#i-folha"/></svg></i>
+    <i class="lf-cream" style="--x: 68%; --d: 2.4s; --t: 11.2s; --s: 26px; --r: -14deg"><svg><use href="#i-folha"/></svg></i>
+    <i class="lf-yellow" style="--x: 44%; --d: 8.2s; --t: 13.1s; --s: 42px; --r: -116deg"><svg><use href="#i-folha"/></svg></i>
+    <i class="lf-olive" style="--x: 34%; --d: 2.1s; --t: 11.9s; --s: 31px; --r: -131deg"><svg><use href="#i-folha"/></svg></i>
+  </div>
   <div class="hook">
     <p class="mega" data-in><span data-count="300">300</span></p>
     <p class="mega-sub" data-reveal data-step="1">pessoas numa cachoeira</p>
@@ -507,6 +516,14 @@
 <section class="slide theme-photo s-smart" data-speaker="Anna" data-title="Cidade inteligente">
   <img class="bg" src="assets/fotos/IMAGEM-05_APA-DE-MURICI.jpeg" alt="">
   <div class="shade shade-full"></div>
+  <div class="leaf-fall" aria-hidden="true">
+    <i class="lf-cream" style="--x: 41%; --d: 8.0s; --t: 11.4s; --s: 44px; --r: -43deg"><svg><use href="#i-folha"/></svg></i>
+    <i class="lf-cream" style="--x: 52%; --d: 4.8s; --t: 11.7s; --s: 32px; --r: -64deg"><svg><use href="#i-folha"/></svg></i>
+    <i class="lf-olive" style="--x: 5%; --d: 2.0s; --t: 13.3s; --s: 26px; --r: -146deg"><svg><use href="#i-folha"/></svg></i>
+    <i class="lf-cream" style="--x: 94%; --d: 4.5s; --t: 11.1s; --s: 46px; --r: 175deg"><svg><use href="#i-folha"/></svg></i>
+    <i class="lf-olive" style="--x: 49%; --d: 6.9s; --t: 12.0s; --s: 27px; --r: 101deg"><svg><use href="#i-folha"/></svg></i>
+    <i class="lf-olive" style="--x: 88%; --d: 1.5s; --t: 12.1s; --s: 37px; --r: 89deg"><svg><use href="#i-folha"/></svg></i>
+  </div>
   <div class="smart">
     <h2 class="title" data-in>Cidade inteligente, sem sensor caro</h2>
     <ul class="smart-list">
@@ -524,6 +541,13 @@
 
 <section class="slide theme-green s-ods" data-speaker="Anna" data-title="ODS 15">
   <div class="ods-badge" data-in>
+    <svg class="ods-sprig" viewBox="0 0 120 120" aria-hidden="true">
+      <path class="sprig-stem" d="M28,112 C40,86 52,62 80,22"/>
+      <path class="sprig-stem" d="M46,78 C36,70 28,62 22,50"/>
+      <use class="sprig-leaf" style="--d: 1.5s" href="#i-folha" x="66" y="4" width="34" height="34" transform="rotate(32 83 21)"/>
+      <use class="sprig-leaf" style="--d: 1.7s" href="#i-folha" x="8" y="26" width="30" height="30" transform="rotate(-38 23 41)"/>
+      <use class="sprig-leaf" style="--d: 1.9s" href="#i-folha" x="58" y="44" width="28" height="28" transform="rotate(64 72 58)"/>
+    </svg>
     <span class="ods-num"><span data-count="15">15</span></span>
     <span class="ods-name">Vida terrestre</span>
   </div>
@@ -543,9 +567,9 @@
 <section class="slide theme-light s-next" data-speaker="Anna" data-title="Próximos passos">
   <h2 class="title" data-in>Próximos passos</h2>
   <ol class="steps">
-    <li data-in><span class="step-n">1</span><svg class="ico" aria-hidden="true"><use href="#i-flag"/></svg><span class="step-head">Piloto gratuito em Murici</span><span class="step-text">Com a Secretaria de Turismo</span></li>
-    <li data-in><span class="step-n">2</span><svg class="ico" aria-hidden="true"><use href="#i-ear"/></svg><span class="step-head">Ouvir mais visitantes</span><span class="step-text">Dentro do piloto, na trilha</span></li>
-    <li data-in><span class="step-n">3</span><svg class="ico" aria-hidden="true"><use href="#i-tag"/></svg><span class="step-head">Testar planos e preços</span><span class="step-text">Sebrae e cerca de 25 agências</span></li>
+    <li data-in><svg class="sprout" viewBox="0 0 80 90" aria-hidden="true"><path class="sprout-stem" d="M40,88 C40,70 41,56 40,40"/><path class="sprout-leaf" d="M40,44 C50,26 68,24 76,28 C72,44 56,50 40,44Z"/><path class="sprout-leaf sprout-leaf-2" d="M40,58 C30,42 12,40 4,44 C8,58 26,64 40,58Z"/></svg><span class="step-n">1</span><svg class="ico" aria-hidden="true"><use href="#i-flag"/></svg><span class="step-head">Piloto gratuito em Murici</span><span class="step-text">Com a Secretaria de Turismo</span></li>
+    <li data-in><svg class="sprout" viewBox="0 0 80 90" aria-hidden="true"><path class="sprout-stem" d="M40,88 C40,70 41,56 40,40"/><path class="sprout-leaf" d="M40,44 C50,26 68,24 76,28 C72,44 56,50 40,44Z"/><path class="sprout-leaf sprout-leaf-2" d="M40,58 C30,42 12,40 4,44 C8,58 26,64 40,58Z"/></svg><span class="step-n">2</span><svg class="ico" aria-hidden="true"><use href="#i-ear"/></svg><span class="step-head">Ouvir mais visitantes</span><span class="step-text">Dentro do piloto, na trilha</span></li>
+    <li data-in><svg class="sprout" viewBox="0 0 80 90" aria-hidden="true"><path class="sprout-stem" d="M40,88 C40,70 41,56 40,40"/><path class="sprout-leaf" d="M40,44 C50,26 68,24 76,28 C72,44 56,50 40,44Z"/><path class="sprout-leaf sprout-leaf-2" d="M40,58 C30,42 12,40 4,44 C8,58 26,64 40,58Z"/></svg><span class="step-n">3</span><svg class="ico" aria-hidden="true"><use href="#i-tag"/></svg><span class="step-head">Testar planos e preços</span><span class="step-text">Sebrae e cerca de 25 agências</span></li>
   </ol>
   <aside class="notes" data-keys="piloto em Murici|visitantes|Sebrae e agências">
     <p>E o próximo passo já tem endereço: um piloto gratuito em Murici, com a Secretaria de Turismo.</p>
@@ -557,10 +581,363 @@
 <section class="slide theme-photo s-close" data-speaker="Anna" data-title="Fechamento">
   <img class="bg" src="assets/fotos/IMAGEM-02_APA-DE-MURICI.jpeg" alt="">
   <div class="shade shade-full shade-deep"></div>
+  <div class="close-tree" aria-hidden="true">
+    <svg viewBox="0 0 400 720">
+      <path class="tree-ground" d="M40,702 H360"/>
+      <g class="tree-wood">
+        <path pathLength="1" style="--d: 0.6s; --t: 1s" d="M200,700 C198,610 206,530 200,450 C196,390 204,330 200,280 C198,240 202,200 200,160"/>
+        <path pathLength="1" style="--d: 0.6s; --t: 0.5s" d="M200,698 C180,700 160,704 140,706"/>
+        <path pathLength="1" style="--d: 0.65s; --t: 0.5s" d="M200,698 C222,700 245,704 262,706"/>
+        <path pathLength="1" style="--d: 1.15s; --t: 0.6s" d="M200,470 C170,440 130,420 95,380"/>
+        <path pathLength="1" style="--d: 1.25s; --t: 0.6s" d="M201,430 C235,400 275,380 310,340"/>
+        <path pathLength="1" style="--d: 1.4s; --t: 0.5s" d="M200,350 C175,320 150,290 130,250"/>
+        <path pathLength="1" style="--d: 1.5s; --t: 0.5s" d="M200,330 C225,300 250,270 265,225"/>
+        <path pathLength="1" style="--d: 1.6s; --t: 0.35s" d="M130,412 C120,395 112,380 108,360"/>
+        <path pathLength="1" style="--d: 1.65s; --t: 0.35s" d="M270,370 C285,355 295,335 298,315"/>
+        <path pathLength="1" style="--d: 1.55s; --t: 0.4s" d="M200,300 C180,280 165,255 160,225"/>
+        <path pathLength="1" style="--d: 1.6s; --t: 0.4s" d="M200,290 C222,270 236,248 240,215"/>
+        <path pathLength="1" style="--d: 1.7s; --t: 0.35s" d="M200,200 C185,185 175,165 172,140"/>
+        <path pathLength="1" style="--d: 1.75s; --t: 0.35s" d="M200,190 C215,175 226,158 232,135"/>
+      </g>
+      <g class="tree-leaves">
+        <use class="tl lf-deep" style="--d: 1.73s" href="#i-folha" x="188" y="317" width="42" height="42" transform="rotate(145 209 338)"/>
+        <use class="tl lf-deep" style="--d: 1.9s" href="#i-folha" x="158" y="296" width="54" height="54" transform="rotate(-85 185 323)"/>
+        <use class="tl lf-deep" style="--d: 1.92s" href="#i-folha" x="189" y="295" width="58" height="58" transform="rotate(-133 218 324)"/>
+        <use class="tl lf-deep" style="--d: 1.8s" href="#i-folha" x="156" y="291" width="51" height="51" transform="rotate(24 181 317)"/>
+        <use class="tl lf-deep" style="--d: 1.86s" href="#i-folha" x="205" y="295" width="53" height="53" transform="rotate(-87 232 322)"/>
+        <use class="tl lf-deep" style="--d: 1.98s" href="#i-folha" x="128" y="311" width="55" height="55" transform="rotate(-81 156 338)"/>
+        <use class="tl lf-deep" style="--d: 2.02s" href="#i-folha" x="219" y="330" width="41" height="41" transform="rotate(-67 240 351)"/>
+        <use class="tl lf-deep" style="--d: 1.94s" href="#i-folha" x="214" y="281" width="46" height="46" transform="rotate(169 237 304)"/>
+        <use class="tl lf-deep" style="--d: 1.94s" href="#i-folha" x="132" y="298" width="41" height="41" transform="rotate(-49 153 318)"/>
+        <use class="tl lf-deep" style="--d: 2.08s" href="#i-folha" x="206" y="267" width="57" height="57" transform="rotate(-84 234 296)"/>
+        <use class="tl lf-deep" style="--d: 1.99s" href="#i-folha" x="139" y="271" width="50" height="50" transform="rotate(-109 164 296)"/>
+        <use class="tl lf-deep" style="--d: 2.0s" href="#i-folha" x="227" y="281" width="52" height="52" transform="rotate(121 253 307)"/>
+        <use class="tl lf-deep" style="--d: 1.9s" href="#i-folha" x="211" y="347" width="54" height="54" transform="rotate(105 238 374)"/>
+        <use class="tl lf-deep" style="--d: 1.95s" href="#i-folha" x="121" y="335" width="51" height="51" transform="rotate(-112 146 361)"/>
+        <use class="tl lf-deep" style="--d: 2.03s" href="#i-folha" x="235" y="319" width="56" height="56" transform="rotate(-130 263 347)"/>
+        <use class="tl lf-deep" style="--d: 2.04s" href="#i-folha" x="113" y="330" width="52" height="52" transform="rotate(-117 139 356)"/>
+        <use class="tl lf-deep" style="--d: 2.06s" href="#i-folha" x="102" y="300" width="56" height="56" transform="rotate(-178 130 328)"/>
+        <use class="tl lf-deep" style="--d: 2.13s" href="#i-folha" x="117" y="264" width="56" height="56" transform="rotate(29 145 292)"/>
+        <use class="tl lf-deep" style="--d: 2.07s" href="#i-folha" x="105" y="292" width="48" height="48" transform="rotate(-159 129 316)"/>
+        <use class="tl lf-deep" style="--d: 2.21s" href="#i-folha" x="138" y="254" width="43" height="43" transform="rotate(41 159 275)"/>
+        <use class="tl lf-deep" style="--d: 2.05s" href="#i-folha" x="231" y="256" width="51" height="51" transform="rotate(167 256 281)"/>
+        <use class="tl lf-deep" style="--d: 2.09s" href="#i-folha" x="256" y="283" width="46" height="46" transform="rotate(-162 279 306)"/>
+        <use class="tl lf-deep" style="--d: 2.09s" href="#i-folha" x="131" y="367" width="40" height="40" transform="rotate(86 151 387)"/>
+        <use class="tl lf-deep" style="--d: 2.1s" href="#i-folha" x="258" y="313" width="51" height="51" transform="rotate(-111 284 338)"/>
+        <use class="tl lf-deep" style="--d: 2.05s" href="#i-folha" x="256" y="339" width="42" height="42" transform="rotate(-111 277 360)"/>
+        <use class="tl lf-deep" style="--d: 2.27s" href="#i-folha" x="262" y="314" width="48" height="48" transform="rotate(-106 286 338)"/>
+        <use class="tl lf-deep" style="--d: 2.3s" href="#i-folha" x="87" y="280" width="57" height="57" transform="rotate(-79 116 308)"/>
+        <use class="tl lf-deep" style="--d: 2.29s" href="#i-folha" x="237" y="252" width="47" height="47" transform="rotate(-25 261 275)"/>
+        <use class="tl lf-deep" style="--d: 2.29s" href="#i-folha" x="266" y="312" width="47" height="47" transform="rotate(-60 290 336)"/>
+        <use class="tl lf-deep" style="--d: 2.11s" href="#i-folha" x="156" y="383" width="40" height="40" transform="rotate(155 176 403)"/>
+        <use class="tl lf-deep" style="--d: 2.29s" href="#i-folha" x="245" y="356" width="47" height="47" transform="rotate(104 269 380)"/>
+        <use class="tl lf-deep" style="--d: 2.2s" href="#i-folha" x="97" y="346" width="50" height="50" transform="rotate(56 122 371)"/>
+        <use class="tl lf-deep" style="--d: 2.35s" href="#i-folha" x="201" y="233" width="40" height="40" transform="rotate(-10 221 253)"/>
+        <use class="tl lf-deep" style="--d: 2.15s" href="#i-folha" x="188" y="222" width="58" height="58" transform="rotate(85 217 251)"/>
+        <use class="tl lf-deep" style="--d: 2.27s" href="#i-folha" x="248" y="252" width="40" height="40" transform="rotate(-15 268 272)"/>
+        <use class="tl lf-deep" style="--d: 2.38s" href="#i-folha" x="123" y="242" width="43" height="43" transform="rotate(-50 145 263)"/>
+        <use class="tl lf-deep" style="--d: 2.22s" href="#i-folha" x="97" y="354" width="53" height="53" transform="rotate(162 123 380)"/>
+        <use class="tl lf-deep" style="--d: 2.26s" href="#i-folha" x="75" y="268" width="55" height="55" transform="rotate(-66 102 295)"/>
+        <use class="tl lf-deep" style="--d: 2.27s" href="#i-folha" x="285" y="302" width="46" height="46" transform="rotate(-40 308 325)"/>
+        <use class="tl lf-deep" style="--d: 2.43s" href="#i-folha" x="81" y="249" width="54" height="54" transform="rotate(134 108 276)"/>
+        <use class="tl lf-deep" style="--d: 2.33s" href="#i-folha" x="130" y="221" width="47" height="47" transform="rotate(0 154 245)"/>
+        <use class="tl lf-deep" style="--d: 2.39s" href="#i-folha" x="123" y="227" width="42" height="42" transform="rotate(-145 144 248)"/>
+        <use class="tl lf-deep" style="--d: 2.41s" href="#i-folha" x="62" y="317" width="47" height="47" transform="rotate(-46 86 341)"/>
+        <use class="tl lf-deep" style="--d: 2.49s" href="#i-folha" x="116" y="227" width="43" height="43" transform="rotate(63 138 249)"/>
+        <use class="tl lf-deep" style="--d: 2.39s" href="#i-folha" x="70" y="257" width="55" height="55" transform="rotate(-145 97 284)"/>
+        <use class="tl lf-deep" style="--d: 2.33s" href="#i-folha" x="228" y="219" width="47" height="47" transform="rotate(-169 252 242)"/>
+        <use class="tl lf-deep" style="--d: 2.53s" href="#i-folha" x="270" y="244" width="48" height="48" transform="rotate(-4 294 268)"/>
+        <use class="tl lf-deep" style="--d: 2.36s" href="#i-folha" x="296" y="329" width="48" height="48" transform="rotate(108 320 353)"/>
+        <use class="tl lf-deep" style="--d: 2.4s" href="#i-folha" x="303" y="310" width="51" height="51" transform="rotate(27 328 335)"/>
+        <use class="tl lf-deep" style="--d: 2.54s" href="#i-folha" x="76" y="236" width="46" height="46" transform="rotate(44 99 259)"/>
+        <use class="tl lf-deep" style="--d: 2.67s" href="#i-folha" x="45" y="279" width="48" height="48" transform="rotate(-59 69 303)"/>
+        <use class="tl lf-deep" style="--d: 2.69s" href="#i-folha" x="301" y="266" width="56" height="56" transform="rotate(-41 329 294)"/>
+        <use class="tl lf-deep" style="--d: 2.55s" href="#i-folha" x="38" y="290" width="53" height="53" transform="rotate(-179 64 316)"/>
+        <use class="tl lf-deep" style="--d: 2.68s" href="#i-folha" x="235" y="202" width="48" height="48" transform="rotate(50 259 226)"/>
+        <use class="tl lf-deep" style="--d: 2.54s" href="#i-folha" x="268" y="220" width="44" height="44" transform="rotate(21 290 242)"/>
+        <use class="tl lf-deep" style="--d: 2.82s" href="#i-folha" x="37" y="265" width="40" height="40" transform="rotate(19 57 285)"/>
+        <use class="tl lf-deep" style="--d: 2.76s" href="#i-folha" x="242" y="191" width="47" height="47" transform="rotate(-119 265 215)"/>
+        <use class="tl lf-deep" style="--d: 2.81s" href="#i-folha" x="328" y="304" width="55" height="55" transform="rotate(22 356 331)"/>
+        <use class="tl lf-deep" style="--d: 2.76s" href="#i-folha" x="84" y="194" width="50" height="50" transform="rotate(15 109 219)"/>
+        <use class="tl lf-deep" style="--d: 2.8s" href="#i-folha" x="197" y="169" width="56" height="56" transform="rotate(38 225 197)"/>
+        <use class="tl lf-deep" style="--d: 2.85s" href="#i-folha" x="171" y="173" width="46" height="46" transform="rotate(138 194 196)"/>
+        <use class="tl lf-deep" style="--d: 2.91s" href="#i-folha" x="79" y="200" width="42" height="42" transform="rotate(83 100 221)"/>
+        <use class="tl lf-deep" style="--d: 2.91s" href="#i-folha" x="15" y="321" width="40" height="40" transform="rotate(-44 35 341)"/>
+        <use class="tl lf-deep" style="--d: 2.93s" href="#i-folha" x="256" y="183" width="47" height="47" transform="rotate(-92 279 206)"/>
+        <use class="tl lf-deep" style="--d: 2.82s" href="#i-folha" x="323" y="236" width="46" height="46" transform="rotate(-33 346 259)"/>
+        <use class="tl lf-deep" style="--d: 2.96s" href="#i-folha" x="23" y="248" width="42" height="42" transform="rotate(178 44 269)"/>
+        <use class="tl lf-deep" style="--d: 3.08s" href="#i-folha" x="76" y="189" width="45" height="45" transform="rotate(95 98 212)"/>
+        <use class="tl lf-deep" style="--d: 3.03s" href="#i-folha" x="181" y="157" width="56" height="56" transform="rotate(-161 209 185)"/>
+        <use class="tl lf-deep" style="--d: 2.93s" href="#i-folha" x="348" y="298" width="54" height="54" transform="rotate(113 375 325)"/>
+        <use class="tl lf-deep" style="--d: 3.01s" href="#i-folha" x="146" y="160" width="49" height="49" transform="rotate(41 170 184)"/>
+        <use class="tl lf-deep" style="--d: 3.08s" href="#i-folha" x="71" y="187" width="46" height="46" transform="rotate(-114 94 210)"/>
+        <use class="tl lf-deep" style="--d: 3.04s" href="#i-folha" x="238" y="165" width="46" height="46" transform="rotate(-172 261 188)"/>
+        <use class="tl lf-deep" style="--d: 3.05s" href="#i-folha" x="281" y="182" width="49" height="49" transform="rotate(-109 305 206)"/>
+        <use class="tl lf-deep" style="--d: 3.19s" href="#i-folha" x="149" y="156" width="48" height="48" transform="rotate(150 173 180)"/>
+        <use class="tl lf-deep" style="--d: 3.23s" href="#i-folha" x="170" y="149" width="51" height="51" transform="rotate(-73 195 175)"/>
+        <use class="tl lf-deep" style="--d: 3.01s" href="#i-folha" x="239" y="159" width="48" height="48" transform="rotate(179 263 183)"/>
+        <use class="tl lf-deep" style="--d: 3.26s" href="#i-folha" x="108" y="158" width="50" height="50" transform="rotate(-65 133 183)"/>
+        <use class="tl lf-deep" style="--d: 3.15s" href="#i-folha" x="115" y="158" width="42" height="42" transform="rotate(-78 136 179)"/>
+        <use class="tl lf-deep" style="--d: 3.29s" href="#i-folha" x="142" y="142" width="58" height="58" transform="rotate(61 171 171)"/>
+        <use class="tl lf-deep" style="--d: 3.1s" href="#i-folha" x="155" y="148" width="44" height="44" transform="rotate(-77 177 170)"/>
+        <use class="tl lf-deep" style="--d: 3.23s" href="#i-folha" x="299" y="182" width="42" height="42" transform="rotate(-98 320 203)"/>
+        <use class="tl lf-deep" style="--d: 3.15s" href="#i-folha" x="190" y="142" width="55" height="55" transform="rotate(-77 217 169)"/>
+        <use class="tl lf-deep" style="--d: 3.26s" href="#i-folha" x="245" y="152" width="54" height="54" transform="rotate(58 272 179)"/>
+        <use class="tl lf-deep" style="--d: 3.3s" href="#i-folha" x="22" y="197" width="54" height="54" transform="rotate(81 49 224)"/>
+        <use class="tl lf-deep" style="--d: 3.24s" href="#i-folha" x="225" y="141" width="42" height="42" transform="rotate(-163 246 162)"/>
+        <use class="tl lf-deep" style="--d: 3.22s" href="#i-folha" x="252" y="138" width="52" height="52" transform="rotate(-162 278 164)"/>
+        <use class="tl lf-deep" style="--d: 3.4s" href="#i-folha" x="128" y="125" width="58" height="58" transform="rotate(-57 157 154)"/>
+        <use class="tl lf-deep" style="--d: 3.36s" href="#i-folha" x="82" y="150" width="40" height="40" transform="rotate(-39 102 170)"/>
+        <use class="tl lf-deep" style="--d: 3.27s" href="#i-folha" x="85" y="140" width="51" height="51" transform="rotate(-103 110 165)"/>
+        <use class="tl lf-deep" style="--d: 3.21s" href="#i-folha" x="78" y="149" width="41" height="41" transform="rotate(-10 98 170)"/>
+        <use class="tl lf-deep" style="--d: 3.46s" href="#i-folha" x="185" y="126" width="45" height="45" transform="rotate(52 208 149)"/>
+        <use class="tl lf-deep" style="--d: 3.41s" href="#i-folha" x="97" y="130" width="52" height="52" transform="rotate(24 123 156)"/>
+        <use class="tl lf-deep" style="--d: 3.41s" href="#i-folha" x="168" y="122" width="45" height="45" transform="rotate(-20 191 144)"/>
+        <use class="tl lf-deep" style="--d: 3.42s" href="#i-folha" x="276" y="137" width="48" height="48" transform="rotate(-128 300 161)"/>
+        <use class="tl lf-deep" style="--d: 3.37s" href="#i-folha" x="269" y="135" width="43" height="43" transform="rotate(56 290 157)"/>
+        <use class="tl lf-deep" style="--d: 3.38s" href="#i-folha" x="87" y="128" width="50" height="50" transform="rotate(-116 112 153)"/>
+        <use class="tl lf-deep" style="--d: 3.61s" href="#i-folha" x="138" y="112" width="43" height="43" transform="rotate(-138 159 134)"/>
+        <use class="tl lf-deep" style="--d: 3.55s" href="#i-folha" x="237" y="107" width="55" height="55" transform="rotate(128 264 134)"/>
+        <use class="tl lf-deep" style="--d: 3.67s" href="#i-folha" x="192" y="96" width="55" height="55" transform="rotate(-96 219 124)"/>
+        <use class="tl lf-deep" style="--d: 3.63s" href="#i-folha" x="284" y="119" width="49" height="49" transform="rotate(20 309 143)"/>
+        <use class="tl lf-deep" style="--d: 3.47s" href="#i-folha" x="263" y="109" width="53" height="53" transform="rotate(-35 289 136)"/>
+        <use class="tl lf-deep" style="--d: 3.56s" href="#i-folha" x="282" y="116" width="51" height="51" transform="rotate(34 308 142)"/>
+        <use class="tl lf-deep" style="--d: 3.5s" href="#i-folha" x="214" y="102" width="43" height="43" transform="rotate(174 235 123)"/>
+        <use class="tl lf-deep" style="--d: 3.51s" href="#i-folha" x="259" y="107" width="52" height="52" transform="rotate(-90 285 133)"/>
+        <use class="tl lf-deep" style="--d: 3.73s" href="#i-folha" x="91" y="110" width="44" height="44" transform="rotate(155 113 132)"/>
+        <use class="tl lf-deep" style="--d: 3.69s" href="#i-folha" x="63" y="105" width="57" height="57" transform="rotate(97 91 134)"/>
+        <use class="tl lf-deep" style="--d: 3.62s" href="#i-folha" x="227" y="91" width="54" height="54" transform="rotate(7 254 118)"/>
+        <use class="tl lf-deep" style="--d: 3.58s" href="#i-folha" x="243" y="73" width="51" height="51" transform="rotate(-46 268 98)"/>
+        <use class="tl lf-olive" style="--d: 1.89s" href="#i-folha" x="174" y="305" width="46" height="46" transform="rotate(-38 197 328)"/>
+        <use class="tl lf-olive" style="--d: 1.91s" href="#i-folha" x="175" y="308" width="36" height="36" transform="rotate(-141 193 326)"/>
+        <use class="tl lf-yellow" style="--d: 1.78s" href="#i-folha" x="188" y="324" width="36" height="36" transform="rotate(-147 206 342)"/>
+        <use class="tl lf-olive" style="--d: 1.95s" href="#i-folha" x="165" y="320" width="36" height="36" transform="rotate(149 183 338)"/>
+        <use class="tl lf-olive" style="--d: 1.96s" href="#i-folha" x="192" y="298" width="32" height="32" transform="rotate(-61 208 314)"/>
+        <use class="tl lf-olive" style="--d: 1.82s" href="#i-folha" x="201" y="319" width="44" height="44" transform="rotate(-130 223 341)"/>
+        <use class="tl lf-olive" style="--d: 1.95s" href="#i-folha" x="174" y="291" width="36" height="36" transform="rotate(-146 192 309)"/>
+        <use class="tl lf-olive" style="--d: 1.82s" href="#i-folha" x="197" y="340" width="32" height="32" transform="rotate(153 213 356)"/>
+        <use class="tl lf-olive" style="--d: 1.85s" href="#i-folha" x="215" y="313" width="37" height="37" transform="rotate(77 234 331)"/>
+        <use class="tl lf-olive" style="--d: 2.02s" href="#i-folha" x="159" y="292" width="35" height="35" transform="rotate(-41 176 310)"/>
+        <use class="tl lf-olive" style="--d: 1.96s" href="#i-folha" x="202" y="285" width="45" height="45" transform="rotate(171 225 308)"/>
+        <use class="tl lf-olive" style="--d: 1.95s" href="#i-folha" x="179" y="340" width="41" height="41" transform="rotate(-145 199 360)"/>
+        <use class="tl lf-yellow" style="--d: 1.92s" href="#i-folha" x="164" y="344" width="32" height="32" transform="rotate(51 180 360)"/>
+        <use class="tl lf-yellow" style="--d: 1.92s" href="#i-folha" x="151" y="335" width="45" height="45" transform="rotate(131 174 358)"/>
+        <use class="tl lf-olive" style="--d: 2.02s" href="#i-folha" x="193" y="347" width="39" height="39" transform="rotate(-72 213 366)"/>
+        <use class="tl lf-olive" style="--d: 2.04s" href="#i-folha" x="162" y="345" width="45" height="45" transform="rotate(-39 184 368)"/>
+        <use class="tl lf-olive" style="--d: 2.03s" href="#i-folha" x="233" y="311" width="30" height="30" transform="rotate(-167 248 326)"/>
+        <use class="tl lf-olive" style="--d: 1.97s" href="#i-folha" x="121" y="312" width="39" height="39" transform="rotate(78 141 331)"/>
+        <use class="tl lf-olive" style="--d: 1.93s" href="#i-folha" x="114" y="307" width="46" height="46" transform="rotate(72 137 330)"/>
+        <use class="tl lf-olive" style="--d: 2.1s" href="#i-folha" x="237" y="338" width="42" height="42" transform="rotate(105 258 359)"/>
+        <use class="tl lf-olive" style="--d: 1.96s" href="#i-folha" x="228" y="347" width="43" height="43" transform="rotate(-131 250 368)"/>
+        <use class="tl lf-olive" style="--d: 2.0s" href="#i-folha" x="211" y="261" width="31" height="31" transform="rotate(91 227 277)"/>
+        <use class="tl lf-olive" style="--d: 2.19s" href="#i-folha" x="258" y="320" width="30" height="30" transform="rotate(149 273 335)"/>
+        <use class="tl lf-yellow" style="--d: 2.06s" href="#i-folha" x="120" y="347" width="35" height="35" transform="rotate(-40 137 364)"/>
+        <use class="tl lf-yellow" style="--d: 1.99s" href="#i-folha" x="115" y="341" width="37" height="37" transform="rotate(-74 134 360)"/>
+        <use class="tl lf-olive" style="--d: 2.19s" href="#i-folha" x="248" y="283" width="42" height="42" transform="rotate(-39 269 304)"/>
+        <use class="tl lf-yellow" style="--d: 1.97s" href="#i-folha" x="106" y="315" width="35" height="35" transform="rotate(-146 123 332)"/>
+        <use class="tl lf-olive" style="--d: 1.99s" href="#i-folha" x="254" y="335" width="42" height="42" transform="rotate(-89 275 356)"/>
+        <use class="tl lf-olive" style="--d: 2.15s" href="#i-folha" x="195" y="244" width="36" height="36" transform="rotate(-49 213 262)"/>
+        <use class="tl lf-olive" style="--d: 2.16s" href="#i-folha" x="138" y="250" width="40" height="40" transform="rotate(36 158 270)"/>
+        <use class="tl lf-olive" style="--d: 2.21s" href="#i-folha" x="187" y="385" width="32" height="32" transform="rotate(103 203 401)"/>
+        <use class="tl lf-yellow" style="--d: 2.14s" href="#i-folha" x="93" y="295" width="45" height="45" transform="rotate(143 116 317)"/>
+        <use class="tl lf-olive" style="--d: 2.25s" href="#i-folha" x="269" y="334" width="29" height="29" transform="rotate(-158 284 348)"/>
+        <use class="tl lf-olive" style="--d: 2.13s" href="#i-folha" x="101" y="277" width="42" height="42" transform="rotate(60 122 298)"/>
+        <use class="tl lf-olive" style="--d: 2.1s" href="#i-folha" x="245" y="261" width="44" height="44" transform="rotate(-3 267 283)"/>
+        <use class="tl lf-olive" style="--d: 2.29s" href="#i-folha" x="259" y="350" width="34" height="34" transform="rotate(75 276 367)"/>
+        <use class="tl lf-olive" style="--d: 2.09s" href="#i-folha" x="180" y="383" width="41" height="41" transform="rotate(151 201 404)"/>
+        <use class="tl lf-olive" style="--d: 2.31s" href="#i-folha" x="247" y="261" width="34" height="34" transform="rotate(-35 264 278)"/>
+        <use class="tl lf-olive" style="--d: 2.12s" href="#i-folha" x="123" y="368" width="42" height="42" transform="rotate(171 144 389)"/>
+        <use class="tl lf-olive" style="--d: 2.24s" href="#i-folha" x="268" y="341" width="36" height="36" transform="rotate(119 286 359)"/>
+        <use class="tl lf-olive" style="--d: 2.21s" href="#i-folha" x="265" y="270" width="30" height="30" transform="rotate(-128 280 285)"/>
+        <use class="tl lf-olive" style="--d: 2.29s" href="#i-folha" x="90" y="286" width="33" height="33" transform="rotate(-45 107 303)"/>
+        <use class="tl lf-olive" style="--d: 2.18s" href="#i-folha" x="254" y="362" width="43" height="43" transform="rotate(-87 275 383)"/>
+        <use class="tl lf-olive" style="--d: 2.34s" href="#i-folha" x="212" y="229" width="43" height="43" transform="rotate(121 234 250)"/>
+        <use class="tl lf-olive" style="--d: 2.3s" href="#i-folha" x="266" y="264" width="43" height="43" transform="rotate(78 287 286)"/>
+        <use class="tl lf-yellow" style="--d: 2.24s" href="#i-folha" x="247" y="248" width="28" height="28" transform="rotate(-100 261 262)"/>
+        <use class="tl lf-olive" style="--d: 2.31s" href="#i-folha" x="272" y="268" width="29" height="29" transform="rotate(-43 286 282)"/>
+        <use class="tl lf-olive" style="--d: 2.4s" href="#i-folha" x="83" y="271" width="46" height="46" transform="rotate(-83 106 294)"/>
+        <use class="tl lf-olive" style="--d: 2.27s" href="#i-folha" x="284" y="330" width="36" height="36" transform="rotate(135 302 348)"/>
+        <use class="tl lf-olive" style="--d: 2.28s" href="#i-folha" x="284" y="320" width="44" height="44" transform="rotate(104 306 342)"/>
+        <use class="tl lf-yellow" style="--d: 2.28s" href="#i-folha" x="74" y="307" width="37" height="37" transform="rotate(-130 92 325)"/>
+        <use class="tl lf-olive" style="--d: 2.34s" href="#i-folha" x="278" y="356" width="34" height="34" transform="rotate(166 295 373)"/>
+        <use class="tl lf-olive" style="--d: 2.31s" href="#i-folha" x="69" y="300" width="44" height="44" transform="rotate(-84 91 322)"/>
+        <use class="tl lf-olive" style="--d: 2.44s" href="#i-folha" x="214" y="226" width="33" height="33" transform="rotate(110 230 242)"/>
+        <use class="tl lf-olive" style="--d: 2.34s" href="#i-folha" x="89" y="360" width="36" height="36" transform="rotate(91 107 378)"/>
+        <use class="tl lf-olive" style="--d: 2.29s" href="#i-folha" x="264" y="363" width="46" height="46" transform="rotate(126 287 386)"/>
+        <use class="tl lf-olive" style="--d: 2.3s" href="#i-folha" x="113" y="237" width="34" height="34" transform="rotate(18 130 254)"/>
+        <use class="tl lf-yellow" style="--d: 2.37s" href="#i-folha" x="69" y="322" width="31" height="31" transform="rotate(66 85 337)"/>
+        <use class="tl lf-olive" style="--d: 2.3s" href="#i-folha" x="274" y="253" width="36" height="36" transform="rotate(-80 292 271)"/>
+        <use class="tl lf-olive" style="--d: 2.33s" href="#i-folha" x="296" y="320" width="42" height="42" transform="rotate(4 317 341)"/>
+        <use class="tl lf-olive" style="--d: 2.34s" href="#i-folha" x="63" y="286" width="40" height="40" transform="rotate(-132 83 306)"/>
+        <use class="tl lf-olive" style="--d: 2.4s" href="#i-folha" x="63" y="318" width="30" height="30" transform="rotate(-58 78 333)"/>
+        <use class="tl lf-olive" style="--d: 2.4s" href="#i-folha" x="60" y="326" width="36" height="36" transform="rotate(-66 78 344)"/>
+        <use class="tl lf-olive" style="--d: 2.53s" href="#i-folha" x="61" y="337" width="38" height="38" transform="rotate(-169 80 356)"/>
+        <use class="tl lf-olive" style="--d: 2.6s" href="#i-folha" x="207" y="210" width="37" height="37" transform="rotate(-157 226 229)"/>
+        <use class="tl lf-olive" style="--d: 2.42s" href="#i-folha" x="60" y="321" width="30" height="30" transform="rotate(-158 75 336)"/>
+        <use class="tl lf-olive" style="--d: 2.45s" href="#i-folha" x="192" y="205" width="42" height="42" transform="rotate(129 213 226)"/>
+        <use class="tl lf-olive" style="--d: 2.48s" href="#i-folha" x="54" y="316" width="37" height="37" transform="rotate(36 73 335)"/>
+        <use class="tl lf-olive" style="--d: 2.4s" href="#i-folha" x="293" y="259" width="31" height="31" transform="rotate(56 309 274)"/>
+        <use class="tl lf-yellow" style="--d: 2.48s" href="#i-folha" x="63" y="276" width="33" height="33" transform="rotate(29 80 293)"/>
+        <use class="tl lf-olive" style="--d: 2.42s" href="#i-folha" x="241" y="214" width="42" height="42" transform="rotate(-22 262 235)"/>
+        <use class="tl lf-olive" style="--d: 2.42s" href="#i-folha" x="57" y="339" width="32" height="32" transform="rotate(56 73 355)"/>
+        <use class="tl lf-olive" style="--d: 2.54s" href="#i-folha" x="74" y="257" width="30" height="30" transform="rotate(-177 89 272)"/>
+        <use class="tl lf-olive" style="--d: 2.52s" href="#i-folha" x="266" y="226" width="40" height="40" transform="rotate(-21 286 246)"/>
+        <use class="tl lf-yellow" style="--d: 2.44s" href="#i-folha" x="152" y="198" width="46" height="46" transform="rotate(165 175 221)"/>
+        <use class="tl lf-olive" style="--d: 2.61s" href="#i-folha" x="219" y="204" width="41" height="41" transform="rotate(23 240 224)"/>
+        <use class="tl lf-yellow" style="--d: 2.69s" href="#i-folha" x="146" y="210" width="28" height="28" transform="rotate(-118 160 224)"/>
+        <use class="tl lf-yellow" style="--d: 2.48s" href="#i-folha" x="69" y="250" width="37" height="37" transform="rotate(-154 87 269)"/>
+        <use class="tl lf-olive" style="--d: 2.46s" href="#i-folha" x="232" y="210" width="30" height="30" transform="rotate(27 247 225)"/>
+        <use class="tl lf-olive" style="--d: 2.63s" href="#i-folha" x="238" y="209" width="37" height="37" transform="rotate(34 257 227)"/>
+        <use class="tl lf-olive" style="--d: 2.72s" href="#i-folha" x="69" y="376" width="39" height="39" transform="rotate(49 88 396)"/>
+        <use class="tl lf-olive" style="--d: 2.52s" href="#i-folha" x="232" y="207" width="29" height="29" transform="rotate(-89 247 222)"/>
+        <use class="tl lf-olive" style="--d: 2.68s" href="#i-folha" x="140" y="205" width="31" height="31" transform="rotate(150 155 220)"/>
+        <use class="tl lf-yellow" style="--d: 2.73s" href="#i-folha" x="53" y="255" width="45" height="45" transform="rotate(-18 75 278)"/>
+        <use class="tl lf-olive" style="--d: 2.68s" href="#i-folha" x="157" y="198" width="33" height="33" transform="rotate(-58 174 215)"/>
+        <use class="tl lf-olive" style="--d: 2.6s" href="#i-folha" x="49" y="266" width="41" height="41" transform="rotate(-148 69 286)"/>
+        <use class="tl lf-olive" style="--d: 2.79s" href="#i-folha" x="321" y="288" width="39" height="39" transform="rotate(125 340 307)"/>
+        <use class="tl lf-yellow" style="--d: 2.66s" href="#i-folha" x="54" y="260" width="35" height="35" transform="rotate(-15 72 277)"/>
+        <use class="tl lf-olive" style="--d: 2.8s" href="#i-folha" x="232" y="196" width="45" height="45" transform="rotate(-175 255 218)"/>
+        <use class="tl lf-olive" style="--d: 2.7s" href="#i-folha" x="279" y="221" width="44" height="44" transform="rotate(160 301 243)"/>
+        <use class="tl lf-yellow" style="--d: 2.62s" href="#i-folha" x="280" y="223" width="33" height="33" transform="rotate(-105 297 240)"/>
+        <use class="tl lf-olive" style="--d: 2.71s" href="#i-folha" x="173" y="189" width="40" height="40" transform="rotate(-128 193 209)"/>
+        <use class="tl lf-olive" style="--d: 2.72s" href="#i-folha" x="65" y="235" width="41" height="41" transform="rotate(20 86 255)"/>
+        <use class="tl lf-olive" style="--d: 2.73s" href="#i-folha" x="42" y="279" width="36" height="36" transform="rotate(-128 60 297)"/>
+        <use class="tl lf-olive" style="--d: 2.81s" href="#i-folha" x="321" y="341" width="40" height="40" transform="rotate(19 341 361)"/>
+        <use class="tl lf-olive" style="--d: 2.81s" href="#i-folha" x="169" y="187" width="42" height="42" transform="rotate(107 190 208)"/>
+        <use class="tl lf-olive" style="--d: 2.76s" href="#i-folha" x="324" y="346" width="36" height="36" transform="rotate(69 342 364)"/>
+        <use class="tl lf-olive" style="--d: 2.76s" href="#i-folha" x="330" y="292" width="33" height="33" transform="rotate(142 347 308)"/>
+        <use class="tl lf-yellow" style="--d: 2.67s" href="#i-folha" x="42" y="357" width="37" height="37" transform="rotate(114 61 375)"/>
+        <use class="tl lf-yellow" style="--d: 2.84s" href="#i-folha" x="32" y="345" width="44" height="44" transform="rotate(-69 54 367)"/>
+        <use class="tl lf-olive" style="--d: 2.71s" href="#i-folha" x="317" y="249" width="35" height="35" transform="rotate(61 334 267)"/>
+        <use class="tl lf-yellow" style="--d: 2.66s" href="#i-folha" x="278" y="211" width="30" height="30" transform="rotate(-43 293 226)"/>
+        <use class="tl lf-olive" style="--d: 2.68s" href="#i-folha" x="335" y="300" width="41" height="41" transform="rotate(-176 355 321)"/>
+        <use class="tl lf-yellow" style="--d: 2.86s" href="#i-folha" x="185" y="176" width="46" height="46" transform="rotate(16 208 199)"/>
+        <use class="tl lf-olive" style="--d: 2.84s" href="#i-folha" x="331" y="272" width="39" height="39" transform="rotate(102 351 291)"/>
+        <use class="tl lf-olive" style="--d: 2.9s" href="#i-folha" x="331" y="357" width="35" height="35" transform="rotate(70 349 374)"/>
+        <use class="tl lf-yellow" style="--d: 2.87s" href="#i-folha" x="69" y="215" width="41" height="41" transform="rotate(151 89 236)"/>
+        <use class="tl lf-olive" style="--d: 2.78s" href="#i-folha" x="34" y="264" width="35" height="35" transform="rotate(125 52 282)"/>
+        <use class="tl lf-olive" style="--d: 2.91s" href="#i-folha" x="281" y="205" width="45" height="45" transform="rotate(69 303 228)"/>
+        <use class="tl lf-olive" style="--d: 2.72s" href="#i-folha" x="92" y="192" width="46" height="46" transform="rotate(40 115 215)"/>
+        <use class="tl lf-olive" style="--d: 2.89s" href="#i-folha" x="79" y="200" width="45" height="45" transform="rotate(148 102 223)"/>
+        <use class="tl lf-olive" style="--d: 2.81s" href="#i-folha" x="25" y="290" width="30" height="30" transform="rotate(-171 40 305)"/>
+        <use class="tl lf-olive" style="--d: 2.96s" href="#i-folha" x="181" y="171" width="46" height="46" transform="rotate(-158 204 194)"/>
+        <use class="tl lf-olive" style="--d: 2.85s" href="#i-folha" x="313" y="231" width="41" height="41" transform="rotate(-179 333 251)"/>
+        <use class="tl lf-olive" style="--d: 2.97s" href="#i-folha" x="285" y="205" width="43" height="43" transform="rotate(-20 306 226)"/>
+        <use class="tl lf-yellow" style="--d: 2.84s" href="#i-folha" x="24" y="356" width="43" height="43" transform="rotate(33 45 378)"/>
+        <use class="tl lf-olive" style="--d: 2.91s" href="#i-folha" x="107" y="191" width="34" height="34" transform="rotate(165 124 208)"/>
+        <use class="tl lf-olive" style="--d: 2.97s" href="#i-folha" x="52" y="218" width="45" height="45" transform="rotate(-100 74 241)"/>
+        <use class="tl lf-olive" style="--d: 2.89s" href="#i-folha" x="345" y="279" width="29" height="29" transform="rotate(165 360 294)"/>
+        <use class="tl lf-olive" style="--d: 2.96s" href="#i-folha" x="166" y="173" width="38" height="38" transform="rotate(-5 185 192)"/>
+        <use class="tl lf-olive" style="--d: 3.0s" href="#i-folha" x="230" y="176" width="44" height="44" transform="rotate(-180 252 198)"/>
+        <use class="tl lf-yellow" style="--d: 2.95s" href="#i-folha" x="145" y="174" width="36" height="36" transform="rotate(-10 163 192)"/>
+        <use class="tl lf-olive" style="--d: 2.84s" href="#i-folha" x="141" y="177" width="32" height="32" transform="rotate(148 157 193)"/>
+        <use class="tl lf-yellow" style="--d: 2.93s" href="#i-folha" x="357" y="318" width="28" height="28" transform="rotate(-114 371 332)"/>
+        <use class="tl lf-olive" style="--d: 2.95s" href="#i-folha" x="247" y="177" width="43" height="43" transform="rotate(158 268 199)"/>
+        <use class="tl lf-olive" style="--d: 2.88s" href="#i-folha" x="109" y="188" width="28" height="28" transform="rotate(-165 123 202)"/>
+        <use class="tl lf-olive" style="--d: 2.93s" href="#i-folha" x="93" y="194" width="30" height="30" transform="rotate(-87 108 209)"/>
+        <use class="tl lf-yellow" style="--d: 2.88s" href="#i-folha" x="200" y="165" width="45" height="45" transform="rotate(146 223 187)"/>
+        <use class="tl lf-olive" style="--d: 2.99s" href="#i-folha" x="226" y="173" width="33" height="33" transform="rotate(101 243 190)"/>
+        <use class="tl lf-olive" style="--d: 2.94s" href="#i-folha" x="87" y="193" width="33" height="33" transform="rotate(-63 104 210)"/>
+        <use class="tl lf-olive" style="--d: 3.07s" href="#i-folha" x="354" y="333" width="38" height="38" transform="rotate(102 373 352)"/>
+        <use class="tl lf-olive" style="--d: 2.98s" href="#i-folha" x="23" y="258" width="31" height="31" transform="rotate(-166 39 274)"/>
+        <use class="tl lf-olive" style="--d: 2.93s" href="#i-folha" x="98" y="182" width="38" height="38" transform="rotate(-14 117 201)"/>
+        <use class="tl lf-olive" style="--d: 2.99s" href="#i-folha" x="67" y="193" width="43" height="43" transform="rotate(159 88 215)"/>
+        <use class="tl lf-olive" style="--d: 3.01s" href="#i-folha" x="23" y="247" width="33" height="33" transform="rotate(83 40 264)"/>
+        <use class="tl lf-olive" style="--d: 2.99s" href="#i-folha" x="277" y="185" width="34" height="34" transform="rotate(-38 294 202)"/>
+        <use class="tl lf-olive" style="--d: 3.0s" href="#i-folha" x="72" y="188" width="41" height="41" transform="rotate(-55 93 208)"/>
+        <use class="tl lf-olive" style="--d: 2.95s" href="#i-folha" x="256" y="175" width="33" height="33" transform="rotate(-52 272 191)"/>
+        <use class="tl lf-olive" style="--d: 3.1s" href="#i-folha" x="155" y="156" width="45" height="45" transform="rotate(135 177 178)"/>
+        <use class="tl lf-olive" style="--d: 3.04s" href="#i-folha" x="222" y="160" width="40" height="40" transform="rotate(-11 242 180)"/>
+        <use class="tl lf-olive" style="--d: 3.02s" href="#i-folha" x="141" y="156" width="44" height="44" transform="rotate(-151 163 178)"/>
+        <use class="tl lf-olive" style="--d: 3.03s" href="#i-folha" x="142" y="158" width="39" height="39" transform="rotate(70 161 177)"/>
+        <use class="tl lf-olive" style="--d: 3.24s" href="#i-folha" x="74" y="184" width="37" height="37" transform="rotate(-163 92 202)"/>
+        <use class="tl lf-yellow" style="--d: 3.19s" href="#i-folha" x="166" y="153" width="42" height="42" transform="rotate(-40 187 174)"/>
+        <use class="tl lf-yellow" style="--d: 3.23s" href="#i-folha" x="106" y="174" width="28" height="28" transform="rotate(-113 120 188)"/>
+        <use class="tl lf-olive" style="--d: 3.24s" href="#i-folha" x="118" y="163" width="38" height="38" transform="rotate(-106 137 182)"/>
+        <use class="tl lf-olive" style="--d: 3.15s" href="#i-folha" x="94" y="168" width="42" height="42" transform="rotate(107 115 189)"/>
+        <use class="tl lf-olive" style="--d: 3.18s" href="#i-folha" x="243" y="161" width="39" height="39" transform="rotate(175 262 180)"/>
+        <use class="tl lf-olive" style="--d: 3.26s" href="#i-folha" x="187" y="148" width="41" height="41" transform="rotate(116 208 169)"/>
+        <use class="tl lf-olive" style="--d: 3.12s" href="#i-folha" x="205" y="151" width="36" height="36" transform="rotate(-34 223 169)"/>
+        <use class="tl lf-yellow" style="--d: 3.14s" href="#i-folha" x="95" y="160" width="44" height="44" transform="rotate(179 117 182)"/>
+        <use class="tl lf-olive" style="--d: 3.16s" href="#i-folha" x="126" y="154" width="38" height="38" transform="rotate(-49 145 173)"/>
+        <use class="tl lf-olive" style="--d: 3.33s" href="#i-folha" x="113" y="160" width="32" height="32" transform="rotate(175 129 176)"/>
+        <use class="tl lf-olive" style="--d: 3.3s" href="#i-folha" x="161" y="149" width="34" height="34" transform="rotate(135 178 166)"/>
+        <use class="tl lf-yellow" style="--d: 3.16s" href="#i-folha" x="216" y="147" width="41" height="41" transform="rotate(-133 237 167)"/>
+        <use class="tl lf-yellow" style="--d: 3.31s" href="#i-folha" x="171" y="150" width="30" height="30" transform="rotate(-150 186 165)"/>
+        <use class="tl lf-olive" style="--d: 3.3s" href="#i-folha" x="178" y="141" width="45" height="45" transform="rotate(-147 201 164)"/>
+        <use class="tl lf-olive" style="--d: 3.16s" href="#i-folha" x="210" y="147" width="35" height="35" transform="rotate(6 227 164)"/>
+        <use class="tl lf-olive" style="--d: 3.27s" href="#i-folha" x="225" y="149" width="35" height="35" transform="rotate(-124 243 166)"/>
+        <use class="tl lf-olive" style="--d: 3.39s" href="#i-folha" x="296" y="167" width="46" height="46" transform="rotate(-54 319 190)"/>
+        <use class="tl lf-yellow" style="--d: 3.25s" href="#i-folha" x="116" y="150" width="35" height="35" transform="rotate(-8 134 167)"/>
+        <use class="tl lf-olive" style="--d: 3.24s" href="#i-folha" x="264" y="151" width="42" height="42" transform="rotate(138 285 172)"/>
+        <use class="tl lf-olive" style="--d: 3.17s" href="#i-folha" x="87" y="147" width="46" height="46" transform="rotate(-45 110 170)"/>
+        <use class="tl lf-olive" style="--d: 3.19s" href="#i-folha" x="285" y="155" width="35" height="35" transform="rotate(-74 303 173)"/>
+        <use class="tl lf-olive" style="--d: 3.41s" href="#i-folha" x="281" y="152" width="36" height="36" transform="rotate(98 299 170)"/>
+        <use class="tl lf-olive" style="--d: 3.28s" href="#i-folha" x="307" y="165" width="32" height="32" transform="rotate(43 323 181)"/>
+        <use class="tl lf-olive" style="--d: 3.33s" href="#i-folha" x="277" y="151" width="29" height="29" transform="rotate(-149 291 165)"/>
+        <use class="tl lf-olive" style="--d: 3.39s" href="#i-folha" x="36" y="174" width="40" height="40" transform="rotate(-36 56 194)"/>
+        <use class="tl lf-olive" style="--d: 3.39s" href="#i-folha" x="189" y="127" width="35" height="35" transform="rotate(68 207 145)"/>
+        <use class="tl lf-olive" style="--d: 3.36s" href="#i-folha" x="267" y="141" width="32" height="32" transform="rotate(56 283 157)"/>
+        <use class="tl lf-yellow" style="--d: 3.34s" href="#i-folha" x="288" y="145" width="44" height="44" transform="rotate(22 310 167)"/>
+        <use class="tl lf-olive" style="--d: 3.37s" href="#i-folha" x="327" y="170" width="36" height="36" transform="rotate(8 345 188)"/>
+        <use class="tl lf-olive" style="--d: 3.39s" href="#i-folha" x="254" y="135" width="33" height="33" transform="rotate(84 271 152)"/>
+        <use class="tl lf-olive" style="--d: 3.45s" href="#i-folha" x="283" y="142" width="43" height="43" transform="rotate(28 305 163)"/>
+        <use class="tl lf-olive" style="--d: 3.51s" href="#i-folha" x="244" y="130" width="35" height="35" transform="rotate(-17 262 148)"/>
+        <use class="tl lf-olive" style="--d: 3.42s" href="#i-folha" x="248" y="127" width="46" height="46" transform="rotate(-100 271 150)"/>
+        <use class="tl lf-olive" style="--d: 3.38s" href="#i-folha" x="200" y="119" width="45" height="45" transform="rotate(-58 222 141)"/>
+        <use class="tl lf-olive" style="--d: 3.42s" href="#i-folha" x="281" y="141" width="35" height="35" transform="rotate(-155 299 158)"/>
+        <use class="tl lf-olive" style="--d: 3.55s" href="#i-folha" x="102" y="127" width="46" height="46" transform="rotate(118 125 150)"/>
+        <use class="tl lf-olive" style="--d: 3.54s" href="#i-folha" x="242" y="125" width="44" height="44" transform="rotate(-42 264 147)"/>
+        <use class="tl lf-yellow" style="--d: 3.58s" href="#i-folha" x="152" y="123" width="34" height="34" transform="rotate(162 169 140)"/>
+        <use class="tl lf-olive" style="--d: 3.49s" href="#i-folha" x="305" y="150" width="34" height="34" transform="rotate(116 322 167)"/>
+        <use class="tl lf-yellow" style="--d: 3.55s" href="#i-folha" x="236" y="122" width="35" height="35" transform="rotate(-47 254 139)"/>
+        <use class="tl lf-olive" style="--d: 3.39s" href="#i-folha" x="136" y="117" width="40" height="40" transform="rotate(128 156 137)"/>
+        <use class="tl lf-olive" style="--d: 3.45s" href="#i-folha" x="135" y="123" width="30" height="30" transform="rotate(83 150 138)"/>
+        <use class="tl lf-olive" style="--d: 3.58s" href="#i-folha" x="191" y="110" width="46" height="46" transform="rotate(-149 214 133)"/>
+        <use class="tl lf-yellow" style="--d: 3.48s" href="#i-folha" x="131" y="119" width="35" height="35" transform="rotate(-153 149 137)"/>
+        <use class="tl lf-olive" style="--d: 3.43s" href="#i-folha" x="219" y="113" width="39" height="39" transform="rotate(-57 238 132)"/>
+        <use class="tl lf-olive" style="--d: 3.43s" href="#i-folha" x="278" y="127" width="37" height="37" transform="rotate(-67 297 146)"/>
+        <use class="tl lf-yellow" style="--d: 3.48s" href="#i-folha" x="123" y="119" width="28" height="28" transform="rotate(-71 137 133)"/>
+        <use class="tl lf-olive" style="--d: 3.43s" href="#i-folha" x="232" y="111" width="38" height="38" transform="rotate(85 251 130)"/>
+        <use class="tl lf-olive" style="--d: 3.51s" href="#i-folha" x="134" y="111" width="37" height="37" transform="rotate(169 152 129)"/>
+        <use class="tl lf-olive" style="--d: 3.49s" href="#i-folha" x="279" y="123" width="41" height="41" transform="rotate(-84 300 143)"/>
+        <use class="tl lf-olive" style="--d: 3.54s" href="#i-folha" x="205" y="108" width="30" height="30" transform="rotate(86 220 123)"/>
+        <use class="tl lf-olive" style="--d: 3.53s" href="#i-folha" x="291" y="123" width="43" height="43" transform="rotate(-180 313 145)"/>
+        <use class="tl lf-olive" style="--d: 3.69s" href="#i-folha" x="283" y="119" width="37" height="37" transform="rotate(-88 302 138)"/>
+        <use class="tl lf-yellow" style="--d: 3.49s" href="#i-folha" x="287" y="121" width="33" height="33" transform="rotate(26 303 138)"/>
+        <use class="tl lf-olive" style="--d: 3.6s" href="#i-folha" x="75" y="122" width="32" height="32" transform="rotate(-111 91 138)"/>
+        <use class="tl lf-olive" style="--d: 3.6s" href="#i-folha" x="237" y="101" width="40" height="40" transform="rotate(-156 257 121)"/>
+        <use class="tl lf-olive" style="--d: 3.52s" href="#i-folha" x="272" y="112" width="32" height="32" transform="rotate(-167 288 128)"/>
+        <use class="tl lf-olive" style="--d: 3.75s" href="#i-folha" x="103" y="108" width="33" height="33" transform="rotate(-63 120 124)"/>
+        <use class="tl lf-olive" style="--d: 3.64s" href="#i-folha" x="72" y="113" width="40" height="40" transform="rotate(126 92 133)"/>
+        <use class="tl lf-olive" style="--d: 3.64s" href="#i-folha" x="143" y="95" width="37" height="37" transform="rotate(24 162 114)"/>
+        <use class="tl lf-olive" style="--d: 3.55s" href="#i-folha" x="213" y="92" width="41" height="41" transform="rotate(-71 233 113)"/>
+        <use class="tl lf-olive" style="--d: 3.55s" href="#i-folha" x="82" y="111" width="28" height="28" transform="rotate(-81 96 125)"/>
+        <use class="tl lf-yellow" style="--d: 3.6s" href="#i-folha" x="269" y="96" width="46" height="46" transform="rotate(45 292 119)"/>
+        <use class="tl lf-olive" style="--d: 3.59s" href="#i-folha" x="203" y="86" width="35" height="35" transform="rotate(-84 221 104)"/>
+        <use class="tl lf-olive" style="--d: 3.6s" href="#i-folha" x="217" y="81" width="43" height="43" transform="rotate(-11 239 102)"/>
+        <use class="tl lf-yellow" style="--d: 3.59s" href="#i-folha" x="128" y="72" width="46" height="46" transform="rotate(54 151 95)"/>
+        <use class="tl lf-olive" style="--d: 3.82s" href="#i-folha" x="102" y="78" width="36" height="36" transform="rotate(-150 120 96)"/>
+        <use class="tl lf-yellow" style="--d: 3.67s" href="#i-folha" x="236" y="68" width="43" height="43" transform="rotate(163 258 90)"/>
+        <use class="tl lf-olive" style="--d: 3.63s" href="#i-folha" x="180" y="55" width="34" height="34" transform="rotate(79 197 72)"/>
+      </g>
+    </svg>
+    <div class="leaf-fall leaf-fall-tree" aria-hidden="true">
+      <i class="lf-olive" style="--x: 37%; --d: 3.5s; --t: 7.8s; --s: 37px; --r: -8deg"><svg><use href="#i-folha"/></svg></i>
+      <i class="lf-olive" style="--x: 70%; --d: 5.9s; --t: 7.3s; --s: 31px; --r: -157deg"><svg><use href="#i-folha"/></svg></i>
+      <i class="lf-olive" style="--x: 75%; --d: 1.5s; --t: 7.5s; --s: 40px; --r: 100deg"><svg><use href="#i-folha"/></svg></i>
+      <i class="lf-yellow" style="--x: 50%; --d: 6.4s; --t: 7.9s; --s: 26px; --r: -219deg"><svg><use href="#i-folha"/></svg></i>
+      <i class="lf-yellow" style="--x: 14%; --d: 2.7s; --t: 6.6s; --s: 36px; --r: -62deg"><svg><use href="#i-folha"/></svg></i>
+      <i class="lf-olive" style="--x: 58%; --d: 5.2s; --t: 7.2s; --s: 38px; --r: 30deg"><svg><use href="#i-folha"/></svg></i>
+      <i class="lf-olive" style="--x: 47%; --d: 2.4s; --t: 5.4s; --s: 34px; --r: -138deg"><svg><use href="#i-folha"/></svg></i>
+      <i class="lf-olive" style="--x: 36%; --d: 2.1s; --t: 6.7s; --s: 27px; --r: 27deg"><svg><use href="#i-folha"/></svg></i>
+      <i class="lf-olive" style="--x: 24%; --d: 5.6s; --t: 6.6s; --s: 39px; --r: -165deg"><svg><use href="#i-folha"/></svg></i>
+    </div>
+  </div>
   <div class="close">
     <p class="close-line" data-in><span class="w" style="--w: 0">Cada</span> <span class="w" style="--w: 1">trilha</span> <span class="w" style="--w: 2">bem</span> <span class="w" style="--w: 3">gerida,</span> <span class="hl"><span class="w" style="--w: 4">uma</span> <span class="w" style="--w: 5">árvore</span> <span class="w" style="--w: 6">em</span> <span class="w" style="--w: 7">pé.</span></span></p>
     <p class="close-thanks" data-in>Obrigado!</p>
-    <img class="close-logo" data-in src="assets/logos/web/empilhada-negativa.png" alt="RotApé">
+    <span class="logo-tap close-logo-tap" data-in style="--px: 50%; --py: 18%"><img class="close-logo" src="assets/logos/web/empilhada-negativa.png" alt="RotApé"><span class="tap-glow"></span><span class="tap-ring"></span><span class="tap-ring"></span><span class="tap-ring"></span><span class="tap-pulse"></span><span class="tap-finger"></span></span>
   </div>
   <aside class="notes" data-keys="controle|sem sinal|árvore em pé">
     <p>Voltando à pergunta: como atrair visitantes sem degradar?</p>
@@ -916,11 +1293,22 @@
   </aside>
 </section>
 
+<div class="trail" id="trail" aria-hidden="true">
+  <svg class="trail-svg" viewBox="0 0 1920 1080">
+    <path class="trail-ahead" d="M420,1016 C520,1016 560,996 660,997 S820,1030 940,1028 S1110,999 1220,1000 S1390,1030 1470,1026 S1560,1012 1590,1010"/>
+    <path class="trail-walked" d="M420,1016 C520,1016 560,996 660,997 S820,1030 940,1028 S1110,999 1220,1000 S1390,1030 1470,1026 S1560,1012 1590,1010"/>
+    <g class="trail-pins"></g>
+    <g class="trail-end"><path class="trail-flag-pole" d="M1590,1010V972"/><path class="trail-flag" d="M1590,973h22l-5,7 5,7h-22z"/></g>
+  </svg>
+  <span class="trail-walker"><svg class="ico"><use href="#i-hiker"/></svg></span>
+  <div class="trail-gust"></div>
+</div>
 </div>
 </main>
 
 <noscript><p class="noscript">Sem JavaScript, os slides aparecem em sequência. Para navegar com o teclado, ative o JavaScript.</p></noscript>
 
 <script src="script.js"></script>
+<script src="trilha.js"></script>
 </body>
 </html>
