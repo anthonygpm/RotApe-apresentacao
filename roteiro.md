@@ -284,7 +284,7 @@ Obrigado!
 ## Perguntas prováveis e respostas curtas
 
 **Quem são os entrevistados? O que é a Rede Brasileira de Trilhas?**
-(Fernando) São três: uma dona de agência com 23 anos de trilha, uma consultora do Sebrae que planejou 6 das 7 regiões turísticas de Alagoas e um guia e professor do SENAC que já presidiu o sindicato nacional dos guias de turismo. A RedeTrilhas é uma política pública do Ministério do Meio Ambiente, do Turismo e do ICMBio, de 2018, que liga trilhas de longo curso pelo país. A nossa entrevistada coordena o trecho de Alagoas. `[conferir se é a RedeTrilhas oficial ou a associação civil]`
+(Fernando) São três: uma dona de agência com 23 anos de trilha, uma consultora do Sebrae que planejou 6 das 7 regiões turísticas de Alagoas e um guia e professor do SENAC que já presidiu o sindicato nacional dos guias de turismo. A Rede Brasileira de Trilhas é uma associação civil que liga trilhas de longo curso pelo país, e a nossa entrevistada coordena o trecho de Alagoas. Ela não é a RedeTrilhas, que é a política pública do Ministério do Meio Ambiente, do Turismo e do ICMBio, de 2018.
 *Slide de apoio A1.*
 
 **Por que não cobrar comissão? Não seria mais lucrativo?**
@@ -341,8 +341,8 @@ Obrigado!
 *Slide de apoio A10.*
 
 **E quanto vocês gastam até começar a ganhar dinheiro?**
-(Pedro) Cerca de 17 mil reais em doze meses: seis construindo e seis de piloto grátis. É o tráfego pago, 1.500 reais por mês entre Google e Instagram, servidor e mapas durante o piloto, e alguns custos únicos, como a revisão jurídica da ficha de saúde.
-*Palavras-chave:* **R$ 17 mil · tráfego R$ 1.500 · servidor e mapas · revisão jurídica**
+(Pedro) Cerca de 17 mil reais em doze meses: seis construindo e seis de piloto grátis. É o tráfego pago, 1.500 reais por mês entre Google e Instagram, servidor e mapas durante o piloto, e alguns custos únicos, como a revisão jurídica da ficha de saúde. Esse dinheiro viria de editais de fomento, como o programa Centelha.
+*Palavras-chave:* **R$ 17 mil · tráfego R$ 1.500 · servidor e mapas · revisão jurídica · editais, Centelha**
 *Slide de apoio A10.*
 
 **Em quanto tempo isso se paga?**

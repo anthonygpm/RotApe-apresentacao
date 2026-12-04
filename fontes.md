@@ -66,7 +66,7 @@ O **IDHM 0,527** veio do briefing; fonte: Atlas do Desenvolvimento Humano (PNUD/
 |---|---|---|---|
 | Cadastro no **Cadastur** é obrigatório para exercer a profissão de guia de turismo (Lei 8.623/1993). O cadastro vale 5 anos. | gov.br, "Cadastrar-se como guia de turismo": <https://www.gov.br/pt-br/servicos/cadastrar-se-como-guia-de-turismo> | — | Usar |
 | A **RedeTrilhas** (Rede Nacional de Trilhas de Longo Curso e Conectividade) é uma política pública do MMA, do MTur e do ICMBio, criada pela Portaria Conjunta nº 407, de 19/10/2018. Os critérios de adesão estão na Portaria Conjunta nº 500/2020. | MTur: <https://www.gov.br/turismo/pt-br/centrais-de-conteudo-/publicacoes/atos-normativos-2/2018/portaria-conjunta-no-407-de-19-de-outubro-de-2018> | 2018 | Usar |
-| Existe também a **Associação Rede Brasileira de Trilhas de Longo Curso**, da sociedade civil. É separada da política pública. | Resultado de busca | — | Conferir qual das duas a entrevistada coordena em AL |
+| Existe também a **Associação Rede Brasileira de Trilhas de Longo Curso**, da sociedade civil. É separada da política pública. | Resultado de busca | — | Usar: é a que a entrevistada coordena em AL (confirmado pela equipe) |
 
 ## Dados que vêm das entrevistas da equipe (não precisam de fonte externa)
 
