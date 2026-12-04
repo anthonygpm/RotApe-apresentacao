@@ -1,4 +1,4 @@
-# Roteiro de fala: RotApé (Equipe RotApé)
+# Roteiro de fala: RotApé (Equipe Apé)
 
 > **Rascunho para aprovação.** O tempo de cada bloco foi calculado a 140 palavras por minuto. Os campos em `[colchetes]` ainda precisam ser preenchidos. Falas marcadas com **[conferir na gravação]** só entram depois de alguém ouvir a entrevista.
 
@@ -50,8 +50,8 @@ As trocas de slide e de microfone somam cerca de 40 segundos. Com elas, a aprese
 
 **[Slide 2 · 300 pessoas]**
 
-Trezentos. 'pausa'
-Esse foi o número de pessoas de uma vez uma cachoeira, dentro de uma área de preservação.
+Trezentos. *(pausa)*
+(→) Esse foi o número de pessoas de uma vez uma cachoeira, dentro de uma área de preservação.
 Isso aconteceu aqui em Alagoas. 
 Ninguém contou essas pessoas. Ninguém disse que a mata tinha limite.
 
@@ -61,7 +61,7 @@ Ninguém contou essas pessoas. Ninguém disse que a mata tinha limite.
 
 Nós somos a equipe Apé: E viemos falar de Murici.
 
-*Palavras-chave:* **equipe RotApé · seis nomes · Murici**
+*Palavras-chave:* **equipe Apé · seis nomes · Murici**
 
 **[Slide 4 · Murici em números]**
 
@@ -76,7 +76,7 @@ Mas Murici possui uma grande patrimônio: a maior área contínua de Mata Atlân
 **[Slide 5 · A mata em risco]**
 
 E essa mata? só resta 24% cobertura original
-Na Estação Ecológica de Murici, é o lar de diversas espécies endemicas ameaçadas de extinção.
+Na Estação Ecológica de Murici, é o lar de diversas espécies endemicas, pelo menos 34 ameaçadas de extinção.
 
 *Palavras-chave:* **24% · 34 aves · maior concentração**
 
@@ -85,7 +85,7 @@ Então, onde entra o turismo?
 O ecoturismo gera renda. Mas visitação sem gestão vira destruição.
 A trilha se degrada, e o IBAMA pode fechar. Aí perde a mata e perde a renda.
 
-*Palavras-chave:* **sem gestão · pisoteio · IBAMA fecha · cortes**
+*Palavras-chave:* **sem gestão · pisoteio · IBAMA fecha**
 
 **[Slide 7 · A pergunta]**
 Por isso, a nossa pergunta é:

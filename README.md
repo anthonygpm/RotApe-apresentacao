@@ -1,6 +1,6 @@
 # RotApé: apresentação final
 
-Apresentação da **Equipe RotApé** no programa Discovery (UFAL / Edge Academy). Ela é feita em HTML, CSS e JavaScript puro, então não precisa instalar nada nem estar com internet.
+Apresentação da **Equipe Apé** no programa Discovery (UFAL / Edge Academy). Ela é feita em HTML, CSS e JavaScript puro, então não precisa instalar nada nem estar com internet.
 
 ## Como abrir
 

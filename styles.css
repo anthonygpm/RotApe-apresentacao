@@ -356,6 +356,7 @@ html.js .slide.is-active [data-in][data-steps].is-dim { opacity: 0.32; }
 .team-topic { font: 500 34px/1.2 var(--body); color: var(--green); }
 .s-team .team { row-gap: 64px; }
 .team-title { max-width: none; white-space: nowrap; }
+.team-brand { color: var(--green); }
 .title-logo { display: inline-block; height: 1.5em; width: auto; vertical-align: -0.36em; margin-left: 0.12em; }
 
 /* ---------- 4, 5 Split ---------- */
@@ -374,7 +375,7 @@ html.js .slide.is-active [data-in][data-steps].is-dim { opacity: 0.32; }
 
 /* ---------- 6 Chain ---------- */
 .s-chain .chain {
-  position: absolute; left: var(--pad-x); top: 430px;
+  position: absolute; left: var(--pad-x); top: 480px;
   display: grid; grid-template-columns: 460px 150px 460px 150px 460px; align-items: center;
 }
 .chain-node {
@@ -387,21 +388,6 @@ html.js .slide.is-active [data-in][data-steps].is-dim { opacity: 0.32; }
 .chain-node-alert { background: var(--ink); color: var(--cream); box-shadow: inset 0 0 0 5px var(--coral); }
 .chain-link { display: flex; justify-content: center; color: var(--green); }
 .chain-arrow { width: 96px; height: 96px; stroke-width: 2.2; }
-.cuts .cut {
-  position: absolute;
-  display: inline-flex; align-items: center; gap: 14px;
-  font: 700 32px/1 var(--display);
-  background: var(--yellow); color: var(--ink);
-  padding: 18px 26px; border-radius: 999px;
-  translate: -50% 0;
-  white-space: nowrap;
-  box-shadow: 0 14px 30px -14px var(--ink-shadow);
-}
-.cut .ico { width: 36px; height: 36px; stroke-width: 2.2; }
-.cut-1 { left: 655px; top: 320px; }
-.cut-3 { left: 1265px; top: 320px; }
-.cut-2 { left: 960px; top: 702px; }
-.cuts-legend { position: absolute; left: var(--pad-x); top: 812px; font: 500 32px/1.3 var(--body); color: var(--green); }
 .s-chain .source { position: absolute; left: var(--pad-x); bottom: 112px; }
 
 /* ---------- 7 Question ---------- */
