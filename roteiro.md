@@ -25,21 +25,21 @@ As trocas de slide e de microfone somam cerca de 40 segundos. Com elas, a aprese
 | Slide | Assunto | Quem responde |
 |---|---|---|
 | A1 | Quem ouvimos | Fernando |
-| A2 | Como a turma sai do papel | Anthony |
-| A3 | Segurança na trilha | Anthony |
-| A4 | Saúde e LGPD | Fernando ou Anthony |
-| A5 | Área da ESEC | Anna |
-| A6 | Funcionamento offline | Anthony |
-| A7 | Mais dados de degradação | Felipe |
-| A8 | Benchmark: o que pegamos de cada um | Pedro |
-| A9 | Strava x RotApé | Pedro |
-| A10 | AllTrails x RotApé | Pedro |
-| A11 | Wikiloc x RotApé | Pedro |
-| A12 | FareHarbor x RotApé | Pedro |
-| A13 | Como o RotApé escala | Pedro |
-| A14 | Modelo de negócio: por que a agência pagaria | Arthur |
-| A15 | Do zero até a primeira cobrança | Pedro |
-| A16 | Quando se paga | Pedro |
+| A2 | Mais dados de degradação | Felipe |
+| A3 | Benchmark: o que pegamos de cada um | Pedro |
+| A4 | Strava x RotApé | Pedro |
+| A5 | AllTrails x RotApé | Pedro |
+| A6 | Wikiloc x RotApé | Pedro |
+| A7 | FareHarbor x RotApé | Pedro |
+| A8 | Como o RotApé escala | Pedro |
+| A9 | Modelo de negócio: por que a agência pagaria | Arthur |
+| A10 | Do zero até a primeira cobrança | Pedro |
+| A11 | Quando se paga | Pedro |
+| A12 | Como a turma sai do papel | Anthony |
+| A13 | Segurança na trilha | Anthony |
+| A14 | Saúde e LGPD | Fernando ou Anthony |
+| A15 | Área da ESEC | Anna |
+| A16 | Funcionamento offline | Anthony |
 
 ---
 
@@ -287,26 +287,6 @@ Obrigado!
 (Fernando) São três: uma dona de agência com 23 anos de trilha, uma consultora do Sebrae que planejou 6 das 7 regiões turísticas de Alagoas e um guia e professor do SENAC que já presidiu o sindicato nacional dos guias de turismo. A RedeTrilhas é uma política pública do Ministério do Meio Ambiente, do Turismo e do ICMBio, de 2018, que liga trilhas de longo curso pelo país. A nossa entrevistada coordena o trecho de Alagoas. `[conferir se é a RedeTrilhas oficial ou a associação civil]`
 *Slide de apoio A1.*
 
-**Como a turma sai do papel?**
-(Anthony) A turma fica "em formação" até ter gente e segurança suficientes. Quando atinge o mínimo e tem um profissional para cada dez, ela fica "pronta". O gestor confirma, e o visitante é avisado.
-*Slide de apoio A2 (prints a1 e a2).*
-
-**Qualquer um pode ser guia? E primeiros socorros?**
-(Anthony) Só entra quem tem Cadastur ativo, que é obrigatório por lei para guia de turismo. Primeiros socorros é recomendado e aparece como selo no perfil. A regra de um profissional para cada dez vale para toda turma, e o app avisa quando falta alguém.
-*Slide de apoio A3 (prints b1 a b3).*
-
-**E os dados de saúde? Isso não fere a LGPD?**
-(Fernando ou Anthony) A ficha só aparece para o guia daquela turma, e o acesso termina depois da trilha. O visitante vê isso antes de preencher. São dados de saúde, então coletamos só o que serve para a segurança: condições, alergias, medicamentos, tipo sanguíneo e contato de emergência.
-*Slide de apoio A4 (prints c1 e c2).*
-
-**O que é a ESEC? O visitante pode entrar?**
-(Anna) A Estação Ecológica de Murici foi criada em 2001 e tem cerca de 6 mil hectares. É de proteção integral: a lei proíbe visitação pública, só pesquisa e educação. Por isso o GPS avisa a 200 metros do limite e mostra as trilhas liberadas na APA e nas RPPNs.
-*Slide de apoio A5 (prints d1 e d2).*
-
-**E sem internet, funciona?**
-(Anthony) Funciona. O mapa é baixado antes, a navegação é offline, e o que acontece na trilha entra numa fila e sincroniza quando o sinal volta.
-*Slide de apoio A6 (prints e1 a e3).*
-
 **Por que não cobrar comissão? Não seria mais lucrativo?**
 (Arthur) A agência já vende o pacote dela e não quer dividir a venda. Com comissão, ela teria motivo para vender por fora e deixar o app. Com assinatura, a receita é previsível para nós e para ela.
 
@@ -315,7 +295,7 @@ Obrigado!
 
 **Vocês têm mais dados sobre a degradação?**
 (Felipe) Três aves endêmicas da Mata Atlântica do Nordeste estão provavelmente extintas, e uma delas foi descoberta em Murici, em 1979. Na região ao norte do São Francisco, resta cerca de 12% da floresta original. E o próprio ICMBio tem um roteiro para controlar os impactos da visitação, que são erosão, compactação do solo e lixo. As fontes estão no arquivo `fontes.md`.
-*Slide de apoio A7.*
+*Slide de apoio A2.*
 
 **Por que a prefeitura ou a Secretaria usaria isso?**
 (Anna) Porque hoje ninguém sabe quantas pessoas entram em cada trilha. O RotApé entrega esse número sem custo de sensor, e o gestor pode compartilhar com a gestão pública. O piloto em Murici é gratuito justamente para provar isso.
@@ -323,49 +303,69 @@ Obrigado!
 **Quais funcionalidades vocês pegaram dos concorrentes?**
 (Pedro) Estudamos quatro aplicativos e pegamos uma ideia de cada. Do Strava, o rastreio do percurso e as conquistas. Do AllTrails, a segurança na navegação. Do Wikiloc, os pontos de interesse e o mapa offline. Do FareHarbor, as reservas com controle de vagas e as métricas. Os três primeiros foram feitos para quem pratica a trilha; o FareHarbor gerencia o passeio, mas não tem mapa nem foco ambiental. O RotApé junta as duas coisas para quem gere a trilha.
 *Palavras-chave:* **uma ideia de cada · quem pratica · não conhece a trilha · juntamos**
-*Slide de apoio A8. Se pedirem para ver as telas, siga para A9 a A12.*
+*Slide de apoio A3. Se pedirem para ver as telas, siga para A4 a A7.*
 
 **O que vocês pegaram do Strava?**
 (Pedro) O rastreio: o RotApé grava o percurso com distância, tempo e altitude, mesmo sem sinal. E as conquistas: no passaporte digital, o visitante ganha um carimbo por trilha visitada e medalhas como Primeira Trilha, Cachoeiras e Guardião. A diferença é que cruzamos GPS, horário e velocidade antes de confirmar a medalha, para garantir que a trilha foi feita a pé. E não tem ranking de velocidade, porque trilha em área de preservação não é competição.
 *Palavras-chave:* **rastreio · passaporte e medalhas · confirmada pelo GPS · sem ranking**
-*Slide de apoio A9.*
+*Slide de apoio A4.*
 
 **E do AllTrails?**
 (Pedro) A segurança na navegação: o app mostra onde você está e avisa quando sai da rota. No RotApé, além disso, o mapa avisa quando a área de risco está perto, e o GPS alerta a 200 metros do limite da ESEC, onde a visitação é proibida.
 *Palavras-chave:* **sair da rota · área de risco · 200 m da ESEC**
-*Slide de apoio A10.*
+*Slide de apoio A5.*
 
 **E do Wikiloc?**
 (Pedro) Os pontos de interesse e o mapa offline. No RotApé, o mapa marca o mirante e a área de risco, e é baixado antes da trilha, porque em Murici quase não tem sinal. A diferença: no Wikiloc qualquer pessoa baixa qualquer trilha. No RotApé, o mapa só abre depois que a turma é aprovada, e expira depois do passeio.
 *Palavras-chave:* **pontos de interesse · offline · só com aprovação**
-*Slide de apoio A11.*
+*Slide de apoio A6.*
 
 **E do FareHarbor?**
 (Pedro) A parte de gestão: reservas, controle de vagas e métricas. Só que o FareHarbor conta vaga como num passeio de barco: não tem mapa da trilha nem foco ambiental. No RotApé, a vaga respeita o limite da trilha e a proporção de um profissional para cada dez. E o relatório não mostra só quanto vendeu: avisa quando a trilha ficou acima de 80% da capacidade e precisa descansar.
 *Palavras-chave:* **reservas · vagas · métricas · sem mapa · descanso**
-*Slide de apoio A12.*
+*Slide de apoio A7.*
 
 **Como o app escala? Não fica caro levar para outras cidades?**
 (Pedro) Crescemos em três fases. Primeiro, seis meses grátis em Murici, com apoio da Secretaria de Turismo, parceiros escolhidos a dedo para não lotar o app de quem não tem a ver com trilha, tráfego pago e presença no Google. A partir do sétimo mês começamos a cobrar e abrimos para a Região dos Quilombos, que tem onze municípios, incluindo a Serra da Barriga. Depois, o resto da Zona da Mata. Escalar é barato porque quem opera alimenta o app: o guia ou a agência mapeia as próprias trilhas e cadastra os pontos de apoio, e o comércio local pede para entrar e passa por moderação.
 *Palavras-chave:* **piloto grátis · Secretaria · Região dos Quilombos · quem opera mapeia**
-*Slide de apoio A13.*
+*Slide de apoio A8.*
 
 **Por que a agência pagaria, se pode anunciar no Instagram?**
 (Arthur) Essa foi a principal lição da conversa com o Alexandre, do SENAC: a agência compara a nossa mensalidade com o mesmo dinheiro em anúncio, e só paga se o app trouxer cliente. Por isso o piloto é grátis por seis meses, e o relatório mostra quantas pessoas viram, clicaram e reservaram pelo app. Quando começarmos a cobrar, a agência já vai ter seis meses de dados na mão. Visitante e comércio local não pagam, e não cobramos comissão: o visitante compra direto da agência.
 *Palavras-chave:* **quem opera paga · sem comissão · 6 meses grátis · retorno maior que anúncio**
-*Slide de apoio A14.*
+*Slide de apoio A9.*
 
 **Quem vai desenvolver o app? Quanto custa construir?**
 (Pedro) O próprio grupo, em seis meses, sem contratar ninguém: o app do visitante e do guia, o painel da agência, o servidor e as páginas das trilhas para o Google. Por isso a construção não custa dinheiro, só o nosso tempo.
 *Palavras-chave:* **o grupo constrói · 6 meses · sem contratar · R$ 0**
-*Slide de apoio A15.*
+*Slide de apoio A10.*
 
 **E quanto vocês gastam até começar a ganhar dinheiro?**
 (Pedro) Cerca de 17 mil reais em doze meses: seis construindo e seis de piloto grátis. É o tráfego pago, 1.500 reais por mês entre Google e Instagram, servidor e mapas durante o piloto, e alguns custos únicos, como a revisão jurídica da ficha de saúde.
 *Palavras-chave:* **R$ 17 mil · tráfego R$ 1.500 · servidor e mapas · revisão jurídica**
-*Slide de apoio A15.*
+*Slide de apoio A10.*
 
 **Em quanto tempo isso se paga?**
 (Pedro) Depois do piloto, com 25 agências e 100 guias, entram quase 12 mil reais por mês. Como o grupo mantém o app, só pagamos servidor, mapas e tráfego, pouco mais de 2 mil por mês, e os 17 mil voltam em uns dois meses. Oito agências já pagam o custo do mês. Para começar, vamos buscar fomento, como o programa Centelha, e ter a Secretaria de Turismo como parceira.
 *Palavras-chave:* **R$ 11.975 · R$ 2.174 por mês · 2 meses · 8 agências**
-*Slide de apoio A16. Os 100 guias são um exemplo: ainda não sabemos quantos há na região. Diga isso se perguntarem.*
+*Slide de apoio A11. Os 100 guias são um exemplo: ainda não sabemos quantos há na região. Diga isso se perguntarem.*
+
+**Como a turma sai do papel?**
+(Anthony) A turma fica "em formação" até ter gente e segurança suficientes. Quando atinge o mínimo e tem um profissional para cada dez, ela fica "pronta". O gestor confirma, e o visitante é avisado.
+*Slide de apoio A12 (prints a1 e a2).*
+
+**Qualquer um pode ser guia? E primeiros socorros?**
+(Anthony) Só entra quem tem Cadastur ativo, que é obrigatório por lei para guia de turismo. Primeiros socorros é recomendado e aparece como selo no perfil. A regra de um profissional para cada dez vale para toda turma, e o app avisa quando falta alguém.
+*Slide de apoio A13 (prints b1 a b3).*
+
+**E os dados de saúde? Isso não fere a LGPD?**
+(Fernando ou Anthony) A ficha só aparece para o guia daquela turma, e o acesso termina depois da trilha. O visitante vê isso antes de preencher. São dados de saúde, então coletamos só o que serve para a segurança: condições, alergias, medicamentos, tipo sanguíneo e contato de emergência.
+*Slide de apoio A14 (prints c1 e c2).*
+
+**O que é a ESEC? O visitante pode entrar?**
+(Anna) A Estação Ecológica de Murici foi criada em 2001 e tem cerca de 6 mil hectares. É de proteção integral: a lei proíbe visitação pública, só pesquisa e educação. Por isso o GPS avisa a 200 metros do limite e mostra as trilhas liberadas na APA e nas RPPNs.
+*Slide de apoio A15 (prints d1 e d2).*
+
+**E sem internet, funciona?**
+(Anthony) Funciona. O mapa é baixado antes, a navegação é offline, e o que acontece na trilha entra numa fila e sincroniza quando o sinal volta.
+*Slide de apoio A16 (prints e1 a e3).*

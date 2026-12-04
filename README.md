@@ -24,7 +24,7 @@ Todos os arquivos usados ficam na pasta `assets/`: fontes, logos e fotos.
 
 Com o mouse, clique em qualquer lugar do slide para avançar; o botão direito (ou Shift + clique) volta. No celular ou tablet, arraste para o lado para trocar de slide.
 
-Também dá para abrir direto num slide pelo endereço. `index.html#12` abre o slide 12, e `index.html#A1` a `#A16` abrem os slides de apoio (A8 a A12: benchmark; A13 a A16: escala, modelo de negócio e custos).
+Também dá para abrir direto num slide pelo endereço. `index.html#12` abre o slide 12, e `index.html#A1` a `#A16` abrem os slides de apoio (A3 a A7: benchmark; A8 a A11: escala, modelo de negócio e custos; A12 a A16: telas do protótipo).
 
 ## Modo apresentador (tecla N)
 
