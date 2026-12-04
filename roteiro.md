@@ -11,14 +11,14 @@
 | # | Quem | Slides | Palavras | Tempo estimado | Limite |
 |---|---|---|---|---|---|
 | 1 | Felipe | 1 a 7 | 224 | 1:36 | 1:45 |
-| 2 | Fernando | 8 a 10 | 210 | 1:30 | 1:45 |
+| 2 | Fernando | 8 a 10 | 185 | 1:19 | 1:45 |
 | 3 | Anthony | 11 a 17 | 269 | 1:55 | 2:00 |
 | 4 | Pedro | 18 e 19 | 147 | 1:03 | 1:00 |
 | 5 | Arthur | 20 a 22 | 151 | 1:05 | 1:15 |
 | 6 | Anna | 23 a 26 | 159 | 1:08 | 1:15 |
-| | **Total** | **26 slides** | **1.160** | **8:17 de fala** | **10:00** |
+| | **Total** | **26 slides** | **1.135** | **8:06 de fala** | **10:00** |
 
-As trocas de slide e de microfone somam cerca de 40 segundos. Com elas, a apresentação fica perto de 8:57, abaixo da meta de 9:00.
+As trocas de slide e de microfone somam cerca de 40 segundos. Com elas, a apresentação fica perto de 8:46, abaixo da meta de 9:00.
 
 **Slides de apoio (só nas perguntas)**
 
@@ -95,7 +95,7 @@ Por isso, a nossa pergunta é:
 
 ---
 
-## 2 · Fernando: validação, dor e persona (~1:30)
+## 2 · Fernando: validação, dor e persona (~1:19)
 
 **[Slide 8 · Quem ouvimos]**
 
@@ -110,8 +110,7 @@ E um guia, professor do SENAC e ex-presidente do sindicato nacional dos guias.
 Dessas conversas saíram dois perfis de cliente.
 O primeiro é a agência. Ela vende pacote: trilha, transporte e almoço.
 A dor principal: ninguém padroniza nem fiscaliza a trilha. Então ela não sabe quanto cabe.
-No dia a dia, a turma fecha no improviso, sem saber se tem segurança suficiente. E a regra é um profissional para cada dez visitantes.
-*Palavras-chave:* **agência · ninguém fiscaliza · quanto cabe · 1 a cada 10**
+*Palavras-chave:* **agência · ninguém fiscaliza · quanto cabe**
 
 **[Slide 10 · Persona: guia autônomo]**
 O segundo é o guia autônomo. Ele trabalha sozinho e vive do boca a boca.

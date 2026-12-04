@@ -428,6 +428,13 @@ html.js .slide.is-active [data-in][data-steps].is-dim { opacity: 0.32; }
 }
 .evidence p { font: 600 44px/1.18 var(--display); }
 .evidence cite { font: 500 24px/1.35 var(--body); font-style: normal; }
+.s-persona-single .persona-pains { gap: 56px; }
+.s-persona-single .pain { padding: 10px 0 10px 40px; gap: 14px; }
+.s-persona-single .pain-label { font-size: 32px; }
+.s-persona-single .pain-text { font-size: 76px; }
+.s-persona-single .evidence { padding: 52px 56px; gap: 20px; }
+.s-persona-single .evidence p { font-size: 56px; }
+.s-persona-single .evidence cite { font-size: 28px; }
 
 /* ---------- 11 Visitor ---------- */
 

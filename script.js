@@ -245,12 +245,18 @@
     touchX = null;
   });
 
-  /* Clique do mouse: esquerdo avança, com Shift volta. Links e botões continuam funcionando. */
+  /* Clique do mouse: esquerdo avança (com Shift volta), direito volta. Links e botões continuam funcionando. */
   document.addEventListener('click', (e) => {
     if (e.button !== 0 || e.ctrlKey || e.metaKey || e.altKey) return;
     if (e.target.closest && e.target.closest('a, button, input, select, textarea, summary')) return;
     if (String(window.getSelection ? window.getSelection() : '').length) return;
     if (e.shiftKey) prev(); else next();
+  });
+  document.addEventListener('contextmenu', (e) => {
+    if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+    if (e.target.closest && e.target.closest('a, button, input, select, textarea, summary')) return;
+    e.preventDefault();
+    prev();
   });
 
   /* ---------- Cronômetro ---------- */
