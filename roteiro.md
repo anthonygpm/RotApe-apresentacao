@@ -40,9 +40,6 @@ As trocas de slide e de microfone somam cerca de 40 segundos. Com elas, a aprese
 | A14 | Modelo de negócio: por que a agência pagaria | Arthur |
 | A15 | Do zero até a primeira cobrança | Pedro |
 | A16 | Quando se paga | Pedro |
-| Sem slide | Por que não cobrar comissão | Arthur |
-| Sem slide | QR Code no interior | Anthony ou Arthur |
-| Sem slide | Por que a prefeitura ou a Secretaria usaria | Anna |
 
 ---
 
